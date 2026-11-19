@@ -77,7 +77,7 @@ screen; it stops listening as soon as you pause or leave the app. Android asks f
   was right.
 - Some devices can recognize a language only online. Then wörds asks you first and names the recognition service
   your device uses (for example, Google's). Only if you allow it does the audio of your answers go to that service,
-  under its own privacy policy; we receive nothing. You can take this back at any time in Settings › Audio. In kid
+  under its own privacy policy; we receive nothing. You can take this back at any time in Settings › Pronunciation. In kid
   mode the online recognition is never used.
 
 ## Pronunciation and biometrics

@@ -84,7 +84,7 @@ Mikrofon-Berechtigung.
 - Manche Geräte können eine Sprache nur online erkennen. Dann fragt wörds dich vorher und nennt den Erkennungsdienst,
   den dein Gerät verwendet (zum Beispiel den von Google). Nur wenn du zustimmst, geht das Audio deiner Antworten an
   diesen Dienst, nach dessen eigener Datenschutzerklärung; wir erhalten nichts. Du kannst das jederzeit unter
-  Einstellungen › Audio zurücknehmen. Im Schulkind-Modus wird die Online-Erkennung nie genutzt.
+  Einstellungen › Aussprache zurücknehmen. Im Schulkind-Modus wird die Online-Erkennung nie genutzt.
 
 ## Aussprache und Biometrie
 
