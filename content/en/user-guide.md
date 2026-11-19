@@ -8,7 +8,7 @@ wörds works offline, needs no account and shows no ads. It comes with Italian f
 120 everyday words); more language packs can be added from a file or from GitHub, and you can make your own,
 also from photos of a word list.
 
-This guide describes wörds 0.22.1. The screenshots show the Terracotta color scheme; your app may use other colors.
+This guide describes wörds 0.22.2. The screenshots show the Terracotta color scheme; your app may use other colors.
 
 ## Getting started
 
@@ -37,7 +37,8 @@ divided into sections (lessons), and each section into items: a verb with all it
 - **Search** finds words and verb forms in the selected pack.
 - A second row of chips appears when a pack holds more than one kind of content: *Wortschatz* (vocabulary),
   *Verbkonjugation* (verbs) and **Articles** once the pack has at least five nouns with their article. The library
-  remembers the last one per pack.
+  remembers the last one per pack, and the next time you open wörds it shows the pack you used last, scrolled to where
+  you were.
 - The **button under the chips** follows that choice: **Continue …** when a session of it is still open (it picks up
   exactly where you left off), **Next cards** for up to 20 cards you have not studied yet, today's portion when you
   have a [study plan](#study-plans), or **Practise articles** (see
@@ -100,8 +101,8 @@ Before a session starts, a sheet lets you decide how to practise:
 
 - **Direction**: from your language to the learned one (*German → Italian*: you are shown "ich bin" and say
   "io sono"), the other way round, or **Both**.
-- **Order** (only with *Both*): **One after the other** practises all cards of an item in one direction, then in
-  the other. **Alternating** asks each card in both directions in turn.
+- **Order** (only with *Both*): **One after the other** asks all cards in one direction first, then all in the other.
+  **Alternating** asks each card in the other direction right after it.
 - **Tenses** (verbs only): choose which tenses to practise.
 - **Answer**: **Flip** the card and grade yourself, or **Type** the answer (see [Typing the answer](#typing-the-answer)).
   wörds remembers your choice for each language pair.
@@ -199,8 +200,10 @@ Typing works in both directions. For today's review, turn it on in **Settings �
 
 ## End of a session
 
-A session is split into groups: one per verb and tense, or a handful of words. After each group wörds shows how it went and what comes
-next. At the end you see the result of the whole session.
+Every session asks its cards in mixed order, so you cannot guess a word from the one before it. A session you
+continue keeps its order. The cards come in blocks of 20; each card shows the lesson or verb and tense it belongs to.
+After each block wörds shows how it went and what comes next. At the end you see the result of the whole session, per
+lesson or verb and tense.
 
 ![A finished group](../../images/en/06-group-done.png) ![The session summary](../../images/en/07-session-complete.png)
 
@@ -343,8 +346,8 @@ button practises all of them, a lesson's **▶** that lesson, and ticked nouns j
 ![Practising articles](../../images/en/27-articles.png) ![A wrong article](../../images/en/28-articles-wrong.png)
 
 A round has up to 20 nouns. After a right answer the next noun follows by itself; after a wrong one, wörds shows the
-right article until you tap **Continue**, and asks that noun once more at the end of the round. The next round starts
-with the nouns you got wrong.
+right article until you tap **Continue**, and asks that noun once more at the end of the round. The nouns of a round come
+in mixed order, and the next round includes the nouns you got wrong.
 
 Practising articles does not change your schedule or today's review, but its answers count in the calendar.
 

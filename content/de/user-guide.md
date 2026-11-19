@@ -8,7 +8,7 @@ wörds funktioniert offline, braucht kein Konto und zeigt keine Werbung. Mitgeli
 Deutschsprachige (Verben A1 und 120 Wörter des Alltags); weitere Sprachpakete lassen sich aus einer Datei oder von
 GitHub hinzufügen, und du kannst eigene erstellen, auch aus Fotos einer Wortliste.
 
-Dieses Handbuch beschreibt wörds 0.22.1. Die Bildschirmfotos zeigen das Farbschema Terrakotta; deine App kann
+Dieses Handbuch beschreibt wörds 0.22.2. Die Bildschirmfotos zeigen das Farbschema Terrakotta; deine App kann
 andere Farben haben.
 
 ## Erste Schritte
@@ -38,7 +38,7 @@ Abschnitte (Lektionen) gegliedert, jeder Abschnitt in Einträge: ein Verb mit al
 - **Suchen** findet Wörter und Verbformen im ausgewählten Paket.
 - Eine zweite Reihe Chips erscheint, wenn ein Paket mehrere Arten von Inhalten hat: *Wortschatz*, *Verbkonjugation*
   und **Artikel**, sobald das Paket mindestens fünf Nomen mit Artikel hat. Die Bibliothek merkt sich die letzte Wahl
-  pro Paket.
+  pro Paket, und beim nächsten Öffnen zeigt wörds das zuletzt genutzte Paket an der Stelle, an der du warst.
 - Der **Knopf unter den Chips** folgt dieser Wahl: **… fortsetzen**, solange eine Sitzung davon offen ist (sie geht
   genau dort weiter, wo du aufgehört hast), **Nächste Karten** für bis zu 20 Karten, die du noch nicht gelernt hast, die
   Tagesportion, wenn du einen [Lernplan](#lernpläne) hast, oder **Artikel üben** (siehe
@@ -104,8 +104,8 @@ Bevor eine Sitzung beginnt, legst du in einem Blatt fest, wie du üben willst:
 
 - **Richtung**: von deiner Sprache in die Lernsprache (*Deutsch → Italienisch*: du siehst „ich bin" und sagst
   „io sono"), umgekehrt oder **Beide**.
-- **Reihenfolge** (nur bei *Beide*): **nacheinander** übt alle Karten eines Eintrags erst in der einen, dann in der
-  anderen Richtung. **abwechselnd** fragt jede Karte im Wechsel in beiden Richtungen ab.
+- **Reihenfolge** (nur bei *Beide*): **nacheinander** fragt erst alle Karten in der einen Richtung ab, dann alle in der
+  anderen. **abwechselnd** fragt jede Karte gleich danach in der anderen Richtung ab.
 - **Zeiten** (nur bei Verben): welche Zeitformen du üben willst.
 - **Antwort**: die Karte **Umdrehen** und dich selbst bewerten, oder die Antwort **Eintippen** (siehe
   [Die Antwort eintippen](#die-antwort-eintippen)). wörds merkt sich deine Wahl für jedes Sprachpaar.
@@ -207,8 +207,10 @@ Wiederholung → Antworten eintippen** ein.
 
 ## Ende einer Sitzung
 
-Eine Sitzung ist in Gruppen aufgeteilt: eine pro Verb und Zeit oder eine Handvoll Wörter. Nach jeder Gruppe zeigt
-wörds, wie es lief und was als Nächstes kommt. Am Ende siehst du das Ergebnis der ganzen Sitzung.
+Jede Sitzung fragt ihre Karten in gemischter Reihenfolge ab, damit du ein Wort nicht vom vorigen ableiten kannst. Eine
+Sitzung, die du fortsetzt, behält ihre Reihenfolge. Die Karten kommen in Blöcken zu 20; jede Karte zeigt, zu welcher
+Lektion oder welchem Verb und welcher Zeit sie gehört. Nach jedem Block zeigt wörds, wie es lief und was als Nächstes
+kommt. Am Ende siehst du das Ergebnis der ganzen Sitzung, aufgeteilt nach Lektion oder Verb und Zeit.
 
 ![Eine Gruppe ist geschafft](../../images/de/06-group-done.png) ![Die Zusammenfassung der Sitzung](../../images/de/07-session-complete.png)
 
@@ -358,7 +360,7 @@ Nomen nach Lektionen: Der Knopf übt alle, das **▶** einer Lektion diese Lekti
 
 Eine Runde hat bis zu 20 Nomen. Nach einer richtigen Antwort folgt das nächste Nomen von selbst; nach einer falschen
 zeigt wörds den richtigen Artikel, bis du auf **Weiter** tippst, und fragt das Nomen am Ende der Runde noch einmal. Die
-nächste Runde beginnt mit den Nomen, die falsch waren.
+Nomen einer Runde kommen in gemischter Reihenfolge, und die nächste Runde enthält die Nomen, die falsch waren.
 
 Das Artikeltraining ändert weder deinen Plan noch die heutige Wiederholung, aber seine Antworten zählen im Kalender.
 
