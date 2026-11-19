@@ -213,10 +213,11 @@ prompt *"ich mache / tue"* in the present tense is read *"ich mache, tue. Präse
   the screen.
 - If you do not answer twice, wörds pauses. When you leave the app, it stops listening at once.
 
-The first time, wörds asks for the microphone. It records nothing and stores nothing; what it understood stays in
+The first time a round can run, wörds asks for the microphone. It records nothing and stores nothing; what it understood stays in
 memory only until the next card. Recognition runs on the device. If the speech model of the language is missing,
 wörds offers to download it (Android downloads about 60 MB). If your device can recognize the language only online,
-wörds asks first and names the service that would then receive the audio; in kid mode this never happens.
+wörds asks first and names the service that would then receive the audio; in kid mode this never happens. If speaking
+is not possible, or you would rather not allow something, **Flip instead** answers the rest of the session by flipping.
 
 Speaking is available for lessons and your own selections; today's review keeps flipping or typing.
 

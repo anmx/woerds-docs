@@ -222,10 +222,11 @@ sagt dir, ob sie stimmt, und macht von selbst mit der nächsten Karte weiter. Be
   Bildschirm.
 - Antwortest du zweimal nicht, macht wörds eine Pause. Verlässt du die App, hört es sofort auf zuzuhören.
 
-Beim ersten Mal fragt wörds nach dem Mikrofon. Es nimmt nichts auf und speichert nichts; was es verstanden hat, bleibt
+Sobald eine Sprechrunde laufen kann, fragt wörds beim ersten Mal nach dem Mikrofon. Es nimmt nichts auf und speichert nichts; was es verstanden hat, bleibt
 nur bis zur nächsten Karte im Speicher. Die Erkennung läuft auf dem Gerät. Fehlt das Sprachpaket der Lernsprache,
 bietet wörds an, es zu laden (Android lädt etwa 60 MB). Kann dein Gerät die Sprache nur online erkennen, fragt wörds
-vorher und nennt den Dienst, der das Audio dann bekäme; im Schulkind-Modus gibt es das nie.
+vorher und nennt den Dienst, der das Audio dann bekäme; im Schulkind-Modus gibt es das nie. Geht Sprechen nicht oder
+möchtest du etwas nicht erlauben, beantwortest du mit **Stattdessen umdrehen** den Rest der Sitzung durch Umdrehen.
 
 Die Abfrage per Sprache gibt es für Lektionen und eigene Auswahlen; die heutige Wiederholung fragt weiter mit Umdrehen
 oder Eintippen ab.
