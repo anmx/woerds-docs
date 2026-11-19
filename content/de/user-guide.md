@@ -205,6 +205,31 @@ Karte auf; sie zählt dann als nicht gewusst. Was du eintippst, wird nie gespeic
 Eintippen geht in beiden Richtungen. Für die heutige Wiederholung schaltest du es unter **Einstellungen → Tägliche
 Wiederholung → Antworten eintippen** ein.
 
+## Per Sprache abfragen lassen
+
+Mit **Antwort: Sprechen** fragt dich wörds ab wie eine andere Person: Die App liest die Karte vor, hört deine Antwort,
+sagt dir, ob sie stimmt, und macht von selbst mit der nächsten Karte weiter. Bei Verben liest sie die Zeit mit vor
+(*„ich mache, tue. Präsens“*).
+
+- Ein kurzer Ton zeigt an, dass wörds zuhört. Sag die Antwort mit Artikel, wie du sie eintippen würdest.
+- **Richtig** bestätigt ein heller Ton. Bei einer falschen Antwort sagt wörds die Lösung.
+- Hat wörds dich womöglich falsch verstanden, sagt es die Lösung und fragt: *„Hattest du das?“* Antworte mit **ja**
+  oder **nein**.
+- Das Gehörte und die Lösung stehen auch auf dem Bildschirm. **Ich hatte recht** zählt eine abgelehnte Antwort als
+  gewusst.
+- Befehle kannst du sagen oder tippen: **Weiß nicht**, **Nochmal**, **Pause** und **Weiter**. Während du antwortest,
+  versteht wörds sie in der Lernsprache (etwa *„non lo so“*, *„ripeti“*, *„pausa“*); die Wörter stehen auf dem
+  Bildschirm.
+- Antwortest du zweimal nicht, macht wörds eine Pause. Verlässt du die App, hört es sofort auf zuzuhören.
+
+Beim ersten Mal fragt wörds nach dem Mikrofon. Es nimmt nichts auf und speichert nichts; was es verstanden hat, bleibt
+nur bis zur nächsten Karte im Speicher. Die Erkennung läuft auf dem Gerät. Fehlt das Sprachpaket der Lernsprache,
+bietet wörds an, es zu laden (Android lädt etwa 60 MB). Kann dein Gerät die Sprache nur online erkennen, fragt wörds
+vorher und nennt den Dienst, der das Audio dann bekäme; im Schulkind-Modus gibt es das nie.
+
+Die Abfrage per Sprache gibt es für Lektionen und eigene Auswahlen; die heutige Wiederholung fragt weiter mit Umdrehen
+oder Eintippen ab.
+
 ## Ende einer Sitzung
 
 Jede Sitzung fragt ihre Karten in gemischter Reihenfolge ab, damit du ein Wort nicht vom vorigen ableiten kannst. Eine
@@ -589,6 +614,8 @@ Ergebnis hell und dunkel.
 - **Automatisch abspielen** spricht die Antwort, sobald eine Karte umgedreht wird.
 - **Lernsprache beim Anzeigen abspielen** spricht die Lernsprache, sobald eine Karte sie auf der Vorderseite zeigt.
 - **Sprechtempo** macht die Stimme langsamer oder schneller.
+- **Online-Spracherkennung** erscheint nur, wenn du sie für die Abfrage per Sprache erlaubt hast, mit dem Dienst und
+  **Zurücknehmen**.
 
 ### Schulkind-Modus
 

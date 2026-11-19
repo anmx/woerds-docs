@@ -198,6 +198,28 @@ counts as not known. What you type is never stored.
 
 Typing works in both directions. For today's review, turn it on in **Settings → Daily review → Type answers**.
 
+## Being quizzed by voice
+
+With **Answer: Speak**, wörds quizzes you like another person would: it reads the card aloud, listens to your answer,
+tells you whether it is right and moves on to the next card by itself. For verbs it reads the tense too (a German
+prompt *"ich mache / tue"* in the present tense is read *"ich mache, tue. Präsens"*).
+
+- A short tone tells you that wörds is listening. Say the answer with its article, as you would type it.
+- A bright tone confirms a **right** answer. After a wrong one, wörds says the solution.
+- If wörds may have misheard you, it says the solution and asks: *"Did you have that?"* Answer **yes** or **no**.
+- What it heard and the solution are on the screen too. **I was right** counts a rejected answer as known.
+- You can say or tap the commands **I don't know**, **Again**, **Pause** and **Continue**. While you answer, wörds
+  understands them in the language you are learning (such as *"non lo so"*, *"ripeti"*, *"pausa"*); the words are on
+  the screen.
+- If you do not answer twice, wörds pauses. When you leave the app, it stops listening at once.
+
+The first time, wörds asks for the microphone. It records nothing and stores nothing; what it understood stays in
+memory only until the next card. Recognition runs on the device. If the speech model of the language is missing,
+wörds offers to download it (Android downloads about 60 MB). If your device can recognize the language only online,
+wörds asks first and names the service that would then receive the audio; in kid mode this never happens.
+
+Speaking is available for lessons and your own selections; today's review keeps flipping or typing.
+
 ## End of a session
 
 Every session asks its cards in mixed order, so you cannot guess a word from the one before it. A session you
@@ -555,6 +577,8 @@ light and dark.
 - **Play automatically** speaks the answer when a card is flipped.
 - **Play the learned language when shown** speaks it as soon as a card appears with it on the front.
 - **Speech rate** makes the voice slower or faster.
+- **Online speech recognition** appears only once you allowed it for being quizzed by voice, with the service and
+  **Take back**.
 
 ### Kid mode
 

@@ -1,13 +1,14 @@
 # Privacy policy for wörds
 
-Last updated: 2026-10-31
+Last updated: 2026-11-19
 
 wörds is a flashcard app for learning languages, provided by anmx, anmx-dev _at_ pm _dot_ me ("we").
 
 ## In short
 
-wörds does not collect personal data. Everything you do in the app stays on your device. There is no account, no
-advertising, no analytics and no crash reporting.
+wörds does not collect personal data. Everything you do in the app stays on your device, unless you allow online
+speech recognition for being quizzed by voice (see below). There is no account, no advertising, no analytics and no
+crash reporting.
 
 ## Data stored on your device
 
@@ -63,6 +64,21 @@ If you add no GitHub source, the app makes no internet connections at all.
 If backup is enabled on your device, Android includes your learning progress, settings and the packs you made
 (with their pictures) in your device backup. Access tokens, the media of installed packs and photos of an open
 import are excluded. Backups are managed by your device and your Google account, not by us.
+
+## Being quizzed by voice
+
+When you choose to answer by speaking, wörds uses your device's microphone, and only while a voice round runs on the
+screen; it stops listening as soon as you pause or leave the app. Android asks for the microphone permission first.
+
+- The speech recognition of your device turns your answer into text. By default it runs on the device, so the audio
+  does not leave it.
+- wörds does not record or store the audio. The recognized text is compared with the solution and kept in memory
+  only until the next card; it is not saved, not even in your learning history, which notes only whether the answer
+  was right.
+- Some devices can recognize a language only online. Then wörds asks you first and names the recognition service
+  your device uses (for example, Google's). Only if you allow it does the audio of your answers go to that service,
+  under its own privacy policy; we receive nothing. You can take this back at any time in Settings › Audio. In kid
+  mode the online recognition is never used.
 
 ## Pronunciation and biometrics
 

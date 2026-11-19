@@ -1,13 +1,14 @@
 # Datenschutzerklärung für wörds
 
-Stand: 2026-10-31
+Stand: 2026-11-19
 
 wörds ist eine Lernkarten-App zum Sprachenlernen, angeboten von anmx, anmx-dev _at_ pm _dot_ me („wir“).
 
 ## Kurz gesagt
 
-wörds erhebt keine personenbezogenen Daten. Alles, was du in der App tust, bleibt auf deinem Gerät. Es gibt kein
-Konto, keine Werbung, keine Analyse und keine Absturzberichte.
+wörds erhebt keine personenbezogenen Daten. Alles, was du in der App tust, bleibt auf deinem Gerät, es sei denn, du
+erlaubst für die Abfrage per Sprache die Online-Spracherkennung (siehe unten). Es gibt kein Konto, keine Werbung, keine
+Analyse und keine Absturzberichte.
 
 ## Daten auf deinem Gerät
 
@@ -68,6 +69,22 @@ Wenn die Sicherung auf deinem Gerät eingeschaltet ist, nimmt Android deinen Ler
 deine selbst erstellten Pakete (mit ihren Bildern) in die Gerätesicherung auf. Zugriffstoken, die Medien installierter
 Pakete und die Fotos eines offenen Imports sind davon ausgenommen. Sicherungen verwaltet dein Gerät bzw. dein
 Google-Konto, nicht wir.
+
+## Abfrage per Sprache
+
+Wenn du dich per Sprache abfragen lässt, nutzt wörds das Mikrofon deines Geräts, und nur, solange eine Sprechrunde auf
+dem Bildschirm läuft; sobald du pausierst oder die App verlässt, hört es auf zuzuhören. Android fragt vorher nach der
+Mikrofon-Berechtigung.
+
+- Die Spracherkennung deines Geräts macht aus deiner Antwort Text. Standardmäßig läuft sie auf dem Gerät, das Audio
+  verlässt es also nicht.
+- wörds nimmt das Audio weder auf noch speichert es es. Der erkannte Text wird mit der Lösung verglichen und nur bis zur
+  nächsten Karte im Arbeitsspeicher gehalten; er wird nicht gespeichert, auch nicht in deinem Lernverlauf, der nur
+  festhält, ob die Antwort richtig war.
+- Manche Geräte können eine Sprache nur online erkennen. Dann fragt wörds dich vorher und nennt den Erkennungsdienst,
+  den dein Gerät verwendet (zum Beispiel den von Google). Nur wenn du zustimmst, geht das Audio deiner Antworten an
+  diesen Dienst, nach dessen eigener Datenschutzerklärung; wir erhalten nichts. Du kannst das jederzeit unter
+  Einstellungen › Audio zurücknehmen. Im Schulkind-Modus wird die Online-Erkennung nie genutzt.
 
 ## Aussprache und Biometrie
 
