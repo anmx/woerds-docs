@@ -8,7 +8,7 @@ wörds funktioniert offline, braucht kein Konto und zeigt keine Werbung. Mitgeli
 Deutschsprachige (Verben A1 und 120 Wörter des Alltags); weitere Sprachpakete lassen sich aus einer Datei oder von
 GitHub hinzufügen, und du kannst eigene erstellen, auch aus Fotos einer Wortliste.
 
-Dieses Handbuch beschreibt wörds 2.0.0. Die Bildschirmfotos zeigen das Farbschema Terrakotta; deine App kann
+Dieses Handbuch beschreibt wörds 2.1.0. Die Bildschirmfotos zeigen das Farbschema Terrakotta; deine App kann
 andere Farben haben.
 
 ## Erste Schritte
@@ -124,14 +124,17 @@ Eine Karte zeigt eine Aufgabe. Sag oder denk die Antwort, dann tippe auf die Kar
 
 ![Die Vorderseite einer Karte](../../images/de/04-card-front.png) ![Die Antwort](../../images/de/05-card-answer.png)
 
-Dann bewertest du dich:
+Unter der Karte steht **Antwort zeigen** (ein Tipp auf die Karte dreht sie genauso um). An derselben Stelle
+erscheinen dann die Bewertungen; nichts auf dem Bildschirm verrutscht:
 
-- **Gewusst** – oder die Karte nach rechts wischen.
 - **Nicht gewusst** – oder die Karte nach links wischen.
+- **Gewusst** – oder die Karte nach rechts wischen.
+- **Kann ich** – oder die Karte nach oben wischen. Damit sagst du wörds, dass du die Karte sicher kannst: Sie kommt
+  ab jetzt nur noch ab und an.
 
-Sei ehrlich: wörds plant deine Wiederholungen nach diesen Antworten. Deshalb ist **Gewusst** auch erst möglich,
-wenn die Antwort zu sehen ist. Tippst du vor dem Umdrehen auf **Nicht gewusst**, zeigt die Karte zuerst die
-Antwort; ein zweites Tippen auf **Nicht gewusst** geht weiter.
+Sei ehrlich: wörds plant deine Wiederholungen nach diesen Antworten. Deshalb kannst du erst bewerten, wenn die
+Antwort zu sehen ist. Die Karte gleitet danach in die Richtung der Bewertung hinaus: grün nach rechts, rot nach
+links, nach oben bei **Kann ich**. Im Schulkind-Modus gibt es nur **Nicht gewusst** und **Gewusst**.
 
 Außerdem auf dem Kartenbildschirm:
 
@@ -139,10 +142,8 @@ Außerdem auf dem Kartenbildschirm:
   47*. Der Balken darunter zeigt, wie viele du schon bewertet hast.
 - Der **Lautsprecher** spielt die Aussprache mit der Sprachausgabe deines Geräts ab. Fehlt die Stimme für die
   Sprache, bietet wörds an, sie zu installieren.
-- **Kann ich – seltener abfragen** steht unter den Bewertungen, sobald du die Karte gewusst hast (und nach einer
-  richtig getippten Antwort). Damit sagst du wörds, dass du die Karte sicher kannst: Sie kommt ab jetzt nur noch ab
-  und an. Die Meldung unten macht das rückgängig.
-- **Rückgängig** (der Pfeil oben rechts oder die Meldung unten) nimmt die letzte Antwort zurück.
+- **Rückgängig** (der Pfeil oben rechts) nimmt die letzte Antwort zurück. Nach jeder Bewertung pulsiert er kurz,
+  damit du ihn findest; mit TalkBack hörst du die Bewertung und den Hinweis darauf.
 - Die **Pfeile** an den Seiten der Karte führen zu früheren Karten und wieder vor; siehe
   [Zurückblättern und korrigieren](#zurückblättern-und-korrigieren).
 - Das Schild oben links zeigt die Richtung, zum Beispiel *DE → IT*.
@@ -199,13 +200,18 @@ Alternativen an (*lui/lei è*), ist jede davon richtig, und ein Subjektpronomen,
 (*sono* für *io sono*). Unter dem Ergebnis zeigt die Lösung, was gefehlt hat oder anders war, und deine Eingabe, was
 falsch war.
 
-Liegt wörds daneben, tippe auf **Ich hatte recht**, dann zählt die Antwort als gewusst. **Lösung zeigen** gibt eine
+Liegt wörds daneben, tippe auf **Ich hatte recht**, dann zählt die Antwort als gewusst. Nach einer richtigen Antwort
+steht an derselben Stelle **Kann ich**: Damit markierst du die Karte als sicher gewusst. **Lösung zeigen** gibt eine
 Karte auf; sie zählt dann als nicht gewusst. Was du eintippst, wird nie gespeichert.
 
 Eintippen geht in beiden Richtungen. Für die heutige Wiederholung schaltest du es unter **Einstellungen → Tägliche
 Wiederholung → Antworten eintippen** ein.
 
-## Per Sprache abfragen lassen
+## Per Sprache abfragen lassen (experimentell)
+
+Die Sprachabfrage ist experimentell und anfangs aus: Schalte sie unter **Einstellungen → Experimentell →
+Sprachabfrage** ein. Erst dann bietet der Start einer Sitzung **Sprechen** an; eine damit begonnene Sitzung geht nach
+dem Ausschalten mit Umdrehen weiter.
 
 Mit **Antwort: Sprechen** fragt dich wörds ab wie eine andere Person: Die App liest die Karte vor, hört deine Antwort,
 sagt dir, ob sie stimmt, und macht von selbst mit der nächsten Karte weiter. Bei Verben liest sie die Zeit mit vor
@@ -233,8 +239,9 @@ oder Eintippen ab.
 
 ## Ende einer Sitzung
 
-Jede Sitzung fragt ihre Karten in gemischter Reihenfolge ab, damit du ein Wort nicht vom vorigen ableiten kannst. Eine
-Sitzung, die du fortsetzt, behält ihre Reihenfolge. Die Karten kommen in Blöcken zu 20; jede Karte zeigt, zu welcher
+Jede Sitzung fragt ihre Karten in gemischter Reihenfolge ab, damit du ein Wort nicht vom vorigen ableiten kannst. Fragt
+eine Sitzung beide Richtungen ab – etwa die heutige Wiederholung –, kommt erst jede Karte aus deiner Sprache, dann jede
+in der anderen Richtung, jede Runde für sich gemischt. Eine Sitzung, die du fortsetzt, behält ihre Reihenfolge. Die Karten kommen in Blöcken zu 20; jede Karte zeigt, zu welcher
 Lektion oder welchem Verb und welcher Zeit sie gehört. Nach jedem Block zeigt wörds, wie es lief und was als Nächstes
 kommt. Am Ende siehst du das Ergebnis der ganzen Sitzung, aufgeteilt nach Lektion oder Verb und Zeit.
 
@@ -629,6 +636,9 @@ Ergebnis hell und dunkel.
 Diese Zeile öffnet direkt die [Paketverwaltung](#sprachpakete).
 
 ### Experimentell
+
+**Sprachabfrage** bietet beim Start einer Sitzung **Sprechen** als Antwortart an (siehe
+[Per Sprache abfragen lassen](#per-sprache-abfragen-lassen-experimentell)). Sie ist anfangs aus.
 
 **Pakete in der Nähe teilen** schaltet das [Teilen mit jemandem neben dir](#eigene-pakete) ein. Es ist anfangs aus. Beim
 Einschalten sagt wörds, was das bedeutet: Dein Gerät kann dann über Bluetooth Verbindungen mit anderen Geräten aufbauen,

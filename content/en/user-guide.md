@@ -8,7 +8,7 @@ wörds works offline, needs no account and shows no ads. It comes with Italian f
 120 everyday words); more language packs can be added from a file or from GitHub, and you can make your own,
 also from photos of a word list.
 
-This guide describes wörds 2.0.0. The screenshots show the Terracotta color scheme; your app may use other colors.
+This guide describes wörds 2.1.0. The screenshots show the Terracotta color scheme; your app may use other colors.
 
 ## Getting started
 
@@ -120,14 +120,17 @@ A card shows a prompt. Say or think the answer, then tap the card to flip it.
 
 ![The front of a card](../../images/en/04-card-front.png) ![The answer](../../images/en/05-card-answer.png)
 
-Then grade yourself:
+Below the card is **Reveal answer** (tapping the card turns it just the same). The grades then appear in the same
+place; nothing on the screen moves:
 
-- **Knew it**, or swipe the card to the right.
 - **Didn't know it**, or swipe the card to the left.
+- **Knew it**, or swipe the card to the right.
+- **I know this**, or swipe the card up. It tells wörds that you know this card well: it comes up only now and then
+  from now on.
 
-Be honest: wörds plans your reviews from these answers. That is also why **Knew it** only becomes available once
-the answer is visible. If you tap **Didn't know it** before flipping, the card shows its answer first; tap
-**Didn't know it** again to move on.
+Be honest: wörds plans your reviews from these answers. That is also why you can grade only once the answer is
+visible. The card then leaves the way it was graded: green to the right, red to the left, up for **I know this**. In
+kid mode there are only **Didn't know it** and **Knew it**.
 
 More on the card screen:
 
@@ -135,9 +138,8 @@ More on the card screen:
   below it shows how many you have graded.
 - The **speaker** plays the pronunciation with your device's text-to-speech voice. If the voice for the language is
   missing, wörds offers to install it.
-- **I know this – ask rarely**, under the grades once you knew the card (and after a right typed answer), tells wörds
-  that you know this card well: it comes up only now and then from now on. The message at the bottom can undo it.
-- **Undo** (the arrow at the top right, or the message at the bottom) takes back the last answer.
+- **Undo** (the arrow at the top right) takes back the last answer. It pulses briefly after each grade so you find
+  it; with TalkBack you hear the grade and a hint to it.
 - The **arrows** at the card's sides go back to earlier cards and forward again; see
   [Looking back and correcting](#looking-back-and-correcting).
 - The tag at the top left shows the direction, for example *DE → IT*.
@@ -193,12 +195,16 @@ Capital letters, extra spaces and punctuation never matter. Where a solution off
 of them is right, and a subject pronoun the solution starts with may be left out (*sono* for *io sono*). Under the
 verdict, the solution shows what was missing or different, and your answer shows what was wrong.
 
-If wörds got it wrong, tap **I was right** to count the answer as known. **Show answer** gives up on a card; it then
+If wörds got it wrong, tap **I was right** to count the answer as known. After a right answer, **I know this** in the
+same place marks the card as known well. **Show answer** gives up on a card; it then
 counts as not known. What you type is never stored.
 
 Typing works in both directions. For today's review, turn it on in **Settings → Daily review → Type answers**.
 
-## Being quizzed by voice
+## Being quizzed by voice (experimental)
+
+The voice quiz is experimental and off by default: turn it on under **Settings → Experimental → Voice quiz**. Only
+then does the session setup offer **Speak**; a session you started with it goes on by flipping once you turn it off.
 
 With **Answer: Speak**, wörds quizzes you like another person would: it reads the card aloud, listens to your answer,
 tells you whether it is right and moves on to the next card by itself. For verbs it reads the tense too (a German
@@ -223,8 +229,9 @@ Speaking is available for lessons and your own selections; today's review keeps 
 
 ## End of a session
 
-Every session asks its cards in mixed order, so you cannot guess a word from the one before it. A session you
-continue keeps its order. The cards come in blocks of 20; each card shows the lesson or verb and tense it belongs to.
+Every session asks its cards in mixed order, so you cannot guess a word from the one before it. Where a session asks
+both directions – today's review, for example – it first asks every card from your language, then every card the
+other way round, each round mixed on its own. A session you continue keeps its order. The cards come in blocks of 20; each card shows the lesson or verb and tense it belongs to.
 After each block wörds shows how it went and what comes next. At the end you see the result of the whole session, per
 lesson or verb and tense.
 
@@ -592,6 +599,9 @@ This row opens the [pack management](#language-packs) directly.
 
 ### Experimental
 
+**Voice quiz** offers **Speak** as a way to answer when you start a session (see
+[Being quizzed by voice](#being-quizzed-by-voice-experimental)). It is off by default.
+
 **Share packs nearby** turns on [sharing a pack with someone next to you](#your-own-packs). It is off by default. Turning
 it on shows what that means: your device can then make connections with other devices over Bluetooth, and the risks that
 come with it are yours alone. It only turns on if you agree, and wörds asks again each time you turn it on after turning
@@ -651,8 +661,7 @@ anything is imported.
 **I do not want to learn Italian.** Hide the built-in Italian packs: **Language packs → ⋮ → Hide**. If every pack is
 hidden, the library says so; import or create a pack, or show one again.
 
-**I keep getting words I know well.** In a session from the library, tap **I know this – ask rarely** under the
-grades; the card then comes up only now and then. Cards you know for weeks are left out of lesson sessions anyway,
+**I keep getting words I know well.** In a session from the library, grade them **I know this** (or swipe them up); the card then comes up only now and then. Cards you know for weeks are left out of lesson sessions anyway,
 apart from a few; **Settings → Consolidated cards in lessons** changes that.
 
 **I want to start over.** **Settings → Learning → Reset learning progress** deletes all answers; the packs stay installed.
