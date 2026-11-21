@@ -33,7 +33,7 @@ between the installed packs, for example *Wortschatz* (vocabulary) and *Verben* 
 vocabulary come first, and the library opens on them. Each pack is
 divided into lessons, and each lesson into items: a verb with all its forms, or a word.
 
-![The library with today's review](../../images/en/08-library.png) ![The Articles mode](../../images/en/09-library-articles.png)
+![The library with today's review](../../images/en/08-library.png) ![Ticked nouns with the button for their articles](../../images/en/09-library-articles.png)
 
 - **Search** finds words and verb forms in the selected pack.
 - A second row of chips appears when a pack holds more than one kind of content: *Wortschatz* (vocabulary) and
@@ -394,7 +394,7 @@ Practising articles does not change your schedule or today's review, but its ans
 Kid mode makes wörds more motivating for school children. It is off until you turn it on in
 [Settings](#kid-mode) → **Kid mode**.
 
-![Kid mode in the settings](../../images/en/50-kid-settings.png) ![A cheer after five words in a row](../../images/en/51-kid-cheer.png)
+![Kid mode in the settings](../../images/en/50-kid-settings.png) ![A cheer for practising](../../images/en/51-kid-cheer.png)
 
 - **A playful look**: rounder shapes, brighter colors, larger buttons and words, friendlier texts.
 - **Cheers**: every few cards your child practises (5 unless you choose 3, 10, 15 or 20), a short animation

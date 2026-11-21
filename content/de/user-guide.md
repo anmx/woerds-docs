@@ -34,7 +34,7 @@ den installierten Paketen, zum Beispiel *Wortschatz* (Vokabeln) und *Verben* (Ko
 stehen vorn, und die Bibliothek öffnet sich mit ihnen. Jedes Paket ist in
 Lektionen gegliedert, jede Lektion in Einträge: ein Verb mit all seinen Formen oder ein Wort.
 
-![Die Bibliothek mit der heutigen Wiederholung](../../images/de/08-library.png) ![Der Modus Artikel](../../images/de/09-library-articles.png)
+![Die Bibliothek mit der heutigen Wiederholung](../../images/de/08-library.png) ![Angehakte Nomen mit dem Knopf für ihre Artikel](../../images/de/09-library-articles.png)
 
 - **Suchen** findet Wörter und Verbformen im ausgewählten Paket.
 - Eine zweite Reihe Chips erscheint, wenn ein Paket mehrere Arten von Inhalten hat: *Wortschatz* und
@@ -412,7 +412,7 @@ Das Artikeltraining ändert weder deinen Plan noch die heutige Wiederholung, abe
 Der Kindermodus macht wörds für Schulkinder motivierender. Er ist aus, bis du ihn unter
 [Einstellungen](#kindermodus) → **Kindermodus** einschaltest.
 
-![Der Kindermodus in den Einstellungen](../../images/de/50-kid-settings.png) ![Jubel nach fünf Wörtern hintereinander](../../images/de/51-kid-cheer.png)
+![Der Kindermodus in den Einstellungen](../../images/de/50-kid-settings.png) ![Jubel fürs Üben](../../images/de/51-kid-cheer.png)
 
 - **Verspieltes Aussehen**: rundere Formen, kräftigere Farben, größere Knöpfe und Wörter, freundlichere Texte.
 - **Jubel**: Alle paar geübten Karten (5, sofern du nicht 3, 10, 15 oder 20 wählst) feiert eine kurze Animation das:
