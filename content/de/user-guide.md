@@ -136,7 +136,8 @@ erscheinen dann die Bewertungen; nichts auf dem Bildschirm verrutscht:
 - **Nicht gewusst** – oder die Karte nach links wischen.
 - **Gewusst** – oder die Karte nach rechts wischen.
 - **Kann ich** – oder die Karte nach oben wischen. Damit sagst du wörds, dass du die Karte sicher kannst: Sie kommt
-  ab jetzt nur noch ab und an.
+  ab jetzt nur noch ab und an. Einen Moment lang zeigt die nächste Karte
+  **Als gekonnt markiert** mit **Rückgängig** statt **Antwort zeigen**, falls es ein Versehen war.
 
 Sei ehrlich: wörds plant deine Wiederholungen nach diesen Antworten. Deshalb kannst du erst bewerten, wenn die
 Antwort zu sehen ist. Die Karte gleitet danach in die Richtung der Bewertung hinaus: grün nach rechts, rot nach
@@ -337,7 +338,7 @@ dieser Stufen:
 | **lernend** | Abgefragt, aber noch keine Woche sicher |
 | **wackelig** | Zuletzt nicht gewusst oder inzwischen wohl vergessen |
 | **sicher** | Seit einer Woche oder länger sicher |
-| **gefestigt** | Seit drei Wochen oder länger sicher und dreimal hintereinander gewusst, oder mit **Kann ich** markiert |
+| **gefestigt** | Seit drei Wochen oder länger sicher und dreimal hintereinander gewusst, oder mit **Kann ich** markiert; die selbst markierten Karten werden eigens genannt („davon 4 selbst markiert“) |
 
 Die Statistik hat drei Reiter:
 
@@ -607,6 +608,8 @@ Ergebnis hell und dunkel.
 
 - **Lernpläne**: normalerweise an. Ausgeschaltet bietet die Bibliothek keine Pläne an, neue Karten kommen in
   Paketreihenfolge, und deine Pläne warten, bis du es wieder einschaltest. Siehe [Lernpläne](#lernpläne).
+- **Frage auf der Rückseite zeigen**: Die umgedrehte Karte zeigt die Frage klein über der Antwort, zum Vergleichen
+  (normalerweise aus).
 - **Antworten eintippen**: In der täglichen Wiederholung und beim [Üben von Schwachstellen](#schwachstellen-üben)
   tippst du jede Antwort ein, statt die Karte umzudrehen. Lektionen fragen das beim Start.
 - **Fehlende Akzente akzeptieren** lässt eine Antwort, die sich nur in Akzenten unterscheidet, als fast richtig

@@ -131,7 +131,8 @@ place; nothing on the screen moves:
 - **Didn't know it**, or swipe the card to the left.
 - **Knew it**, or swipe the card to the right.
 - **I know this**, or swipe the card up. It tells wörds that you know this card well: it comes up only now and then
-  from now on.
+  from now on. For a moment the next card shows **Marked as known** with **Undo** in place of **Reveal answer**, in
+  case it was a slip.
 
 Be honest: wörds plans your reviews from these answers. That is also why you can grade only once the answer is
 visible. The card then leaves the way it was graded: green to the right, red to the left, up for **I know this**. In
@@ -323,7 +324,7 @@ is in one of these stages:
 | **learning** | Answered, but not remembered for a week yet |
 | **shaky** | Missed the last time, or probably forgotten by now |
 | **secure** | Remembered for a week or longer |
-| **consolidated** | Remembered for three weeks or longer and known three times in a row, or marked **I know this** |
+| **consolidated** | Remembered for three weeks or longer and known three times in a row, or marked **I know this**; the cards you marked yourself are named apart ("4 of them marked by you") |
 
 The statistics have three tabs:
 
@@ -572,6 +573,8 @@ light and dark.
 
 - **Study plans**: on by default. Turned off, the library offers no plans, new cards come in pack order, and your plans
   wait until you turn it back on. See [Study plans](#study-plans).
+- **Show the question on the back**: the flipped card repeats the question small above the answer, to compare with
+  (normally off).
 - **Type answers**: in the daily review and when [practising weak spots](#practising-weak-spots), you type each answer
   instead of flipping the card. Lessons ask when they start.
 - **Accept missing accents** counts an answer that differs only in accents as almost right; turned off, it is wrong.
