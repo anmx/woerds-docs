@@ -40,21 +40,25 @@ divided into sections (lessons), and each section into items: a verb with all it
   remembers the last one per pack, and the next time you open wörds it shows the pack you used last, scrolled to where
   you were.
 - The **button under the chips** follows that choice: **Continue …** when a session of it is still open (it picks up
-  exactly where you left off), **Next cards** for up to 20 cards you have not studied yet, today's portion when you
-  have a [study plan](#study-plans), or **Practise articles** (see
-  [Practising articles](#practising-articles)). The **stop** square next to **Continue …** discards the open session after you confirm: it can no longer be continued, and your answers so far stay saved.
-- **Today's review** starts or continues the review of the selected pack and chip; it shows only when that has cards
-  to review, and never for Articles (see [Today's review](#todays-review)).
+  exactly where you left off), otherwise **Study today**: the cards due for review and new cards up to your daily limit
+  (with a [study plan](#study-plans), the plan's portion), or **Practise articles** (see
+  [Practising articles](#practising-articles)). When today's review brings no more new cards, **Learn 20 more new
+  cards** appears below it; once today's limit is reached, wörds first says that more new cards mean more reviews in
+  the next days. The **stop** square next to **Continue …** discards the open session after you confirm: it can no longer be continued, and your answers so far stay saved.
+- **Today's review** has its own card only while a lesson session of the chip is open, since the button then
+  continues that session (see [Today's review](#todays-review)).
 - Lessons start **collapsed**: tap a lesson's name to open or close it. wörds remembers which lessons you left open.
   A search opens every lesson with a match.
-- The **▶ button** next to a lesson starts that whole lesson, open or not.
+- The **▶ button** next to a lesson starts that whole lesson, open or not, with the setup you chose last time. Press
+  and hold it to choose the setup first (**Start with options**); the very first time, the setup opens anyway.
 - **Make a study plan** under the button plans the selected pack and chip over the coming weeks; see
   [Study plans](#study-plans).
 - With two or more language pairs installed, tap the pair under the title to switch between them.
 - The **box icon** at the top right opens the [language packs](#language-packs).
 
 To study only some items, tick them. **Select all** ticks a whole lesson; **Clear** at the top removes the
-selection. The button at the bottom shows how many items you have chosen.
+selection. The button at the bottom shows how many items you have chosen and starts them with your last setup; the
+small button beside it starts them with options.
 
 One session per pack and kind stays open. If you start a lesson while another session of it is open, wörds asks
 first: **Continue** the open one, **Start again** (or **Start anyway** for another lesson), or **Cancel**. Your answers
@@ -95,7 +99,8 @@ go on; deleting a plan keeps what you have learned. If you don't want plans at a
 
 ## Starting a session
 
-Before a session starts, a sheet lets you decide how to practise:
+The first time, and whenever you start with options, a sheet lets you decide how to practise. wörds remembers your
+choice per language pair and starts the next lessons with it:
 
 ![The session setup](../../images/en/03-session-setup.png)
 

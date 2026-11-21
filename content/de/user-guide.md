@@ -40,21 +40,26 @@ Abschnitte (Lektionen) gegliedert, jeder Abschnitt in Einträge: ein Verb mit al
   und **Artikel**, sobald das Paket mindestens fünf Nomen mit Artikel hat. Die Bibliothek merkt sich die letzte Wahl
   pro Paket, und beim nächsten Öffnen zeigt wörds das zuletzt genutzte Paket an der Stelle, an der du warst.
 - Der **Knopf unter den Chips** folgt dieser Wahl: **… fortsetzen**, solange eine Sitzung davon offen ist (sie geht
-  genau dort weiter, wo du aufgehört hast), **Nächste Karten** für bis zu 20 Karten, die du noch nicht gelernt hast, die
-  Tagesportion, wenn du einen [Lernplan](#lernpläne) hast, oder **Artikel üben** (siehe
-  [Artikel üben](#artikel-üben)). Das **Stopp**-Quadrat neben **… fortsetzen** verwirft die offene Sitzung, nachdem du bestätigt hast: Sie lässt sich nicht mehr fortsetzen, und deine bisherigen Antworten bleiben gespeichert.
-- **Heutige Wiederholung** startet die Wiederholung des gewählten Pakets und Chips oder setzt sie fort. Sie erscheint
-  nur, wenn dort Karten warten, und nie bei Artikel (siehe [Heutige Wiederholung](#heutige-wiederholung)).
+  genau dort weiter, wo du aufgehört hast), sonst **Heute lernen**: die fälligen Wiederholungen und neue Karten bis zu
+  deinem Tageslimit (mit einem [Lernplan](#lernpläne) dessen Portion), oder **Artikel üben** (siehe
+  [Artikel üben](#artikel-üben)). Bringt die heutige Wiederholung keine neuen Karten mehr, erscheint darunter **20
+  weitere neue Karten lernen**; ist das Tageslimit erreicht, sagt wörds vorher, dass mehr neue Karten mehr
+  Wiederholungen in den nächsten Tagen bedeuten. Das **Stopp**-Quadrat neben **… fortsetzen** verwirft die offene Sitzung, nachdem du bestätigt hast: Sie lässt sich nicht mehr fortsetzen, und deine bisherigen Antworten bleiben gespeichert.
+- **Heutige Wiederholung** hat nur dann eine eigene Karte, wenn eine Lektionssitzung des Chips offen ist, denn der
+  Knopf setzt dann diese Sitzung fort (siehe [Heutige Wiederholung](#heutige-wiederholung)).
 - Lektionen sind anfangs **zugeklappt**: Tippe auf den Namen einer Lektion, um sie auf- oder zuzuklappen. wörds merkt
   sich, welche Lektionen du offen gelassen hast. Eine Suche klappt alle Lektionen mit Treffern auf.
-- Die **▶-Taste** neben einer Lektion startet die ganze Lektion, ob auf- oder zugeklappt.
+- Die **▶-Taste** neben einer Lektion startet die ganze Lektion, ob auf- oder zugeklappt, mit der zuletzt gewählten
+  Einrichtung. Halte sie gedrückt, um vorher zu wählen (**Mit Optionen starten**); beim allerersten Mal öffnet sich die
+  Einrichtung ohnehin.
 - **Lernplan erstellen** unter dem Knopf plant das gewählte Paket und den Chip über die nächsten Wochen; siehe
   [Lernpläne](#lernpläne).
 - Sind zwei oder mehr Sprachpaare installiert, tippst du auf das Sprachpaar unter dem Titel, um zu wechseln.
 - Das **Kisten-Symbol** oben rechts öffnet die [Sprachpakete](#sprachpakete).
 
 Willst du nur einige Einträge lernen, hakst du sie an. **Alle auswählen** hakt eine ganze Lektion an;
-**Leeren** oben hebt die Auswahl auf. Die Taste unten zeigt, wie viele Einträge du gewählt hast.
+**Leeren** oben hebt die Auswahl auf. Die Taste unten zeigt, wie viele Einträge du gewählt hast, und startet sie mit
+deiner letzten Einrichtung; die kleine Taste daneben startet sie mit Optionen.
 
 Pro Paket und Art bleibt eine Sitzung offen. Startest du eine Lektion, während davon noch eine Sitzung offen ist, fragt
 wörds zuerst: die offene **Fortsetzen**, **Neu beginnen** (bei einer anderen Lektion **Trotzdem starten**) oder
@@ -98,7 +103,8 @@ Paketreihenfolge, und deine Pläne warten, bis du es wieder einschaltest.
 
 ## Eine Sitzung starten
 
-Bevor eine Sitzung beginnt, legst du in einem Blatt fest, wie du üben willst:
+Beim ersten Mal und immer, wenn du mit Optionen startest, legst du in einem Blatt fest, wie du üben willst. wörds merkt
+sich deine Wahl pro Sprachpaar und startet die nächsten Lektionen damit:
 
 ![Sitzung einrichten](../../images/de/03-session-setup.png)
 
