@@ -395,7 +395,9 @@ Wiederholungen.
 
 **Artikel üben** fragt nur nach dem Artikel von Nomen: *casa* – heißt es *il*, *lo*, *la* oder *l'*? Du findest es in
 der Bibliothek unter *Wortschatz* (**Artikel üben** unter dem Hauptknopf, für das gewählte Paket) und im Fortschritt
-(für alle Pakete des Sprachpaars), sobald es mindestens fünf Nomen mit ihrem Artikel gibt.
+(für alle Pakete des Sprachpaars), sobald es mindestens fünf Nomen mit ihrem Artikel gibt. Willst du nur einige Nomen
+üben, hake sie an: Der kleine Knopf mit dem Hut neben **Lernen** fragt nur die angehakten Nomen und überspringt andere
+Wörter.
 
 ![Artikel üben](../../images/de/27-articles.png) ![Ein falscher Artikel](../../images/de/28-articles-wrong.png)
 

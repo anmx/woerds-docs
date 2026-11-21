@@ -378,7 +378,8 @@ likely to remember come first. The session works like any other, and its answers
 
 **Practise articles** asks only for the article of nouns: *casa* – is it *il*, *lo*, *la* or *l'*? You find it in the
 library under *Wortschatz* (**Practise articles** below the main button, for the selected pack) and in Progress (for
-all packs of the language pair), once there are at least five nouns with their article.
+all packs of the language pair), once there are at least five nouns with their article. To practise only some nouns,
+tick them: the small button with the cap beside **Study** asks just the ticked nouns and skips other words.
 
 ![Practising articles](../../images/en/27-articles.png) ![A wrong article](../../images/en/28-articles-wrong.png)
 
