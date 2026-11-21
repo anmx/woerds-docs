@@ -31,7 +31,7 @@ Die App hat drei Bereiche, die du immer über die Leiste unten erreichst (auf Ta
 Die Bibliothek zeigt alles, was du im aktuellen Sprachpaar lernen kannst. Mit den Chips oben wechselst du zwischen
 den installierten Paketen, zum Beispiel *Wortschatz* (Vokabeln) und *Verben* (Konjugation); Pakete mit Vokabeln
 stehen vorn, und die Bibliothek öffnet sich mit ihnen. Jedes Paket ist in
-Abschnitte (Lektionen) gegliedert, jeder Abschnitt in Einträge: ein Verb mit all seinen Formen oder ein Wort.
+Lektionen gegliedert, jede Lektion in Einträge: ein Verb mit all seinen Formen oder ein Wort.
 
 ![Die Bibliothek mit der heutigen Wiederholung](../../images/de/08-library.png) ![Der Modus Artikel](../../images/de/09-library-articles.png)
 
@@ -90,16 +90,14 @@ Mit einem Plan zeigt der Knopf in der Bibliothek, was heute dran ist:
 - **Heute lernen**: die neuen Karten und Wiederholungen von heute in einer Sitzung.
 - **Heute frei**: An einem Tag, der kein Lerntag ist, kommen keine neuen Karten; Wiederholungen bleiben möglich, wenn du
   möchtest.
-- **Du hast das Tagesziel erreicht!**: Die Tagesportion ist erledigt. Mit **Heute gelernte Wörter wiederholen** gehst du die heute neu gelernten Karten noch einmal durch.
+- **Du hast das Tagesziel erreicht!**: Die Tagesportion ist erledigt. Mit **Heutige neue Wörter nochmal üben** gehst du die heute neu gelernten Karten noch einmal durch.
 
 Lässt du einen Tag aus, staut sich nichts: Die Portion bleibt gleich, das Enddatum rückt nach hinten. Ist ein gewähltes
 Datum nicht mehr erreichbar, sagt der Plan das, und du entscheidest, ob du schneller lernst oder ein neues Datum wählst.
 Karten, die du in einer Lektion lernst, zählen für den Plan mit.
 
 Tippe auf die Zeile unter dem Knopf oder auf den Plan im Fortschritt, um ihn zu ändern, zu pausieren oder zu löschen.
-Pausieren stoppt neue Karten, Wiederholungen laufen weiter; beim Löschen bleibt, was du gelernt hast. Möchtest du gar
-keine Pläne, schalte **Lernpläne** unter [Einstellungen – Lernen](#lernen) aus: Neue Karten kommen dann wieder in
-Paketreihenfolge, und deine Pläne warten, bis du es wieder einschaltest.
+Pausieren stoppt neue Karten, Wiederholungen laufen weiter; beim Löschen bleibt, was du gelernt hast.
 
 ## Eine Sitzung starten
 
@@ -110,7 +108,7 @@ sich deine Wahl pro Sprachpaar und startet die nächsten Lektionen damit:
 
 - **Richtung**: von deiner Sprache in die Lernsprache (*Deutsch → Italienisch*: du siehst „ich bin" und sagst
   „io sono"), umgekehrt oder **Beide**.
-- **Reihenfolge** (nur bei *Beide*): **nacheinander** fragt erst alle Karten in der einen Richtung ab, dann alle in der
+- **Reihenfolge** (nur bei *Beide*, unter **Weitere Optionen**): **nacheinander** fragt erst alle Karten in der einen Richtung ab, dann alle in der
   anderen. **abwechselnd** fragt jede Karte gleich danach in der anderen Richtung ab.
 - **Zeiten** (nur bei Verben): welche Zeitformen du üben willst.
 - **Antwort**: die Karte **Umdrehen** und dich selbst bewerten, oder die Antwort **Eintippen** (siehe
@@ -120,7 +118,7 @@ sich deine Wahl pro Sprachpaar und startet die nächsten Lektionen damit:
   Wochen sicher oder hast sie mit **Kann ich** markiert. Eine Sitzung aus der Bibliothek lässt sie aus, bis auf
   wenige, die ab und an drankommen; die heutige Wiederholung fragt sie weiter ab, wenn sie fällig sind. Mit dem
   Schalter übst du dieses eine Mal alle. Wie viele ausgelassen werden, legst du unter
-  [Einstellungen](#lernen) → **Gefestigte Karten in Lektionen** fest.
+  [Einstellungen](#erweitert) → **Gefestigte Karten in Lektionen** fest.
 
 Das Blatt zeigt, wie viele Karten das sind und wie lange es ungefähr dauert. Tippe auf **Starten**.
 
@@ -141,7 +139,7 @@ erscheinen dann die Bewertungen; nichts auf dem Bildschirm verrutscht:
 
 Sei ehrlich: wörds plant deine Wiederholungen nach diesen Antworten. Deshalb kannst du erst bewerten, wenn die
 Antwort zu sehen ist. Die Karte gleitet danach in die Richtung der Bewertung hinaus: grün nach rechts, rot nach
-links, nach oben bei **Kann ich**. Im Schulkind-Modus gibt es nur **Nicht gewusst** und **Gewusst**.
+links, nach oben bei **Kann ich**. Im Kindermodus gibt es nur **Nicht gewusst** und **Gewusst**.
 
 Außerdem auf dem Kartenbildschirm:
 
@@ -182,7 +180,7 @@ dran ist. Eine Karte, die du noch nicht beantwortet hast, zeigt nie den Pfeil na
 - Nach einer Gruppe und am Ende einer Sitzung geht **Letzte Karte ansehen** ebenfalls zurück.
 - Mit einer Tastatur machen die Pfeiltasten links und rechts dasselbe.
 
-Im **Schulkind-Modus** lassen sich frühere Karten ansehen, aber nicht ändern. **Rückgängig** nimmt die letzte Antwort
+Im **Kindermodus** lassen sich frühere Karten ansehen, aber nicht ändern. **Rückgängig** nimmt die letzte Antwort
 weiterhin zurück, macht aber aus *Nicht gewusst* kein *Gewusst*: Wer die Antwort schon gesehen hat, kann für die Karte
 nur dieselbe oder eine schlechtere Bewertung geben.
 
@@ -238,7 +236,7 @@ sagt dir, ob sie stimmt, und macht von selbst mit der nächsten Karte weiter. Be
 Sobald eine Sprechrunde laufen kann, fragt wörds beim ersten Mal nach dem Mikrofon. Es nimmt nichts auf und speichert nichts; was es verstanden hat, bleibt
 nur bis zur nächsten Karte im Speicher. Die Erkennung läuft auf dem Gerät. Fehlt das Sprachpaket der Lernsprache,
 bietet wörds an, es zu laden (Android lädt etwa 60 MB). Kann dein Gerät die Sprache nur online erkennen, fragt wörds
-vorher und nennt den Dienst, der das Audio dann bekäme; im Schulkind-Modus gibt es das nie. Geht Sprechen nicht oder
+vorher und nennt den Dienst, der das Audio dann bekäme; im Kindermodus gibt es das nie. Geht Sprechen nicht oder
 möchtest du etwas nicht erlauben, beantwortest du mit **Stattdessen umdrehen** den Rest der Sitzung durch Umdrehen.
 
 Die Abfrage per Sprache gibt es für Lektionen und eigene Auswahlen; die heutige Wiederholung fragt weiter mit Umdrehen
@@ -248,13 +246,13 @@ oder Eintippen ab.
 
 Jede Sitzung fragt ihre Karten in gemischter Reihenfolge ab, damit du ein Wort nicht vom vorigen ableiten kannst. Fragt
 eine Sitzung beide Richtungen ab – etwa die heutige Wiederholung –, kommt erst jede Karte aus deiner Sprache, dann jede
-in der anderen Richtung, jede Runde für sich gemischt. Eine Sitzung, die du fortsetzt, behält ihre Reihenfolge. Die Karten kommen in Blöcken zu 20; jede Karte zeigt, zu welcher
-Lektion oder welchem Verb und welcher Zeit sie gehört. Nach jedem Block zeigt wörds, wie es lief und was als Nächstes
+in der anderen Richtung, jede Runde für sich gemischt. Eine Sitzung, die du fortsetzt, behält ihre Reihenfolge. Die Karten kommen in Runden zu 20; jede Karte zeigt, zu welcher
+Lektion oder welchem Verb und welcher Zeit sie gehört. Nach jeder Runde zeigt wörds, wie es lief und was als Nächstes
 kommt. Am Ende siehst du das Ergebnis der ganzen Sitzung, aufgeteilt nach Lektion oder Verb und Zeit.
 
 ![Eine Gruppe ist geschafft](../../images/de/06-group-done.png) ![Die Zusammenfassung der Sitzung](../../images/de/07-session-complete.png)
 
-**Unbekannte Karten wiederholen** startet eine kurze Sitzung nur mit den Karten, die du nicht wusstest.
+**Unbekannte Karten nochmal üben** startet eine kurze Sitzung nur mit den Karten, die du nicht wusstest.
 **Fertig** führt zurück in die Bibliothek.
 
 ## Heutige Wiederholung
@@ -271,7 +269,7 @@ Jeden Tag stellt wörds die **heutige Wiederholung** zusammen:
 Du startest eine Wiederholung in der Bibliothek, für das gewählte Paket und den Chip, oder im Bereich **Fortschritt**,
 für eine Art von Inhalt über alle Pakete, etwa *Wortschatz* oder *Verbkonjugation*. Wiederholungen verschiedener Arten
 können nebeneinander offen bleiben, und die Tagesgrenzen gelten für alle zusammen. Das Artikeltraining hat keine eigene
-Wiederholung. Eine Zahl am Bereich Fortschritt zeigt, wie viele Karten insgesamt warten. Lange Wiederholungen sind in Blöcke zu 20 Karten aufgeteilt. Eine
+Wiederholung. Eine Zahl am Bereich Fortschritt zeigt, wie viele Karten insgesamt warten. Lange Wiederholungen sind in Runden zu 20 Karten aufgeteilt. Eine
 unterbrochene Wiederholung kannst du am selben Tag fortsetzen. Ein Lerntag beginnt um 4 Uhr morgens, damit eine
 Sitzung spät am Abend noch zu diesem Tag zählt.
 
@@ -293,13 +291,13 @@ Farben der App.
 
 Der Bereich **Fortschritt** zeigt die heutige Wiederholung, je eine Zeile mit eigenem Knopf für jede Art von Inhalt
 mit wartenden Karten, und für jedes Paket, wie weit du bist. Tippe auf ein
-Paket, um dieselben Zahlen pro Abschnitt zu sehen; innerhalb eines Abschnitts kannst du seine Gruppen einblenden.
+Paket, um dieselben Zahlen pro Lektion zu sehen; innerhalb einer Lektion kannst du die Details einblenden.
 
 ![Fortschritt](../../images/de/12-progress.png) ![Fortschritt eines Pakets](../../images/de/13-progress-pack.png)
 
 | Angabe | Bedeutung |
 |---|---|
-| **gelernt** | Karten, die du mindestens einmal beantwortet hast |
+| **begonnen** | Karten, die du mindestens einmal beantwortet hast |
 | **Gefestigt** | Karten, die du auch nach drei Wochen oder mehr noch wüsstest |
 | **Fällig** | Karten, die jetzt zur Wiederholung anstehen |
 | **Trefferquote** | Anteil der Antworten mit *Gewusst* |
@@ -404,12 +402,12 @@ Nomen einer Runde kommen in gemischter Reihenfolge, und die nächste Runde enth�
 
 Das Artikeltraining ändert weder deinen Plan noch die heutige Wiederholung, aber seine Antworten zählen im Kalender.
 
-## Schulkind-Modus und Coins
+## Kindermodus und Coins
 
-Der Schulkind-Modus macht wörds für Schulkinder motivierender. Er ist aus, bis du ihn unter
-[Einstellungen](#schulkind-modus) → **Schulkind-Modus** einschaltest.
+Der Kindermodus macht wörds für Schulkinder motivierender. Er ist aus, bis du ihn unter
+[Einstellungen](#kindermodus) → **Kindermodus** einschaltest.
 
-![Der Schulkind-Modus in den Einstellungen](../../images/de/50-kid-settings.png) ![Jubel nach fünf Wörtern hintereinander](../../images/de/51-kid-cheer.png)
+![Der Kindermodus in den Einstellungen](../../images/de/50-kid-settings.png) ![Jubel nach fünf Wörtern hintereinander](../../images/de/51-kid-cheer.png)
 
 - **Verspieltes Aussehen**: rundere Formen, kräftigere Farben, größere Knöpfe und Wörter, freundlichere Texte.
 - **Jubel**: Alle paar geübten Karten (5, sofern du nicht 3, 10, 15 oder 20 wählst) feiert eine kurze Animation das:
@@ -427,17 +425,17 @@ Der Schulkind-Modus macht wörds für Schulkinder motivierender. Er ist aus, bis
   es sich direkt). Dann wähle die Anzahl und bestätige. Eingelöste Coins bleiben im Diagramm
   sichtbar, aber grau, die ältesten zuerst; die große Zahl zeigt immer, was noch übrig ist.
 
-![Das Ende einer Lerneinheit im Schulkind-Modus](../../images/de/52-kid-summary.png) ![Coins im Fortschritt](../../images/de/53-kid-coins.png)
+![Das Ende einer Lerneinheit im Kindermodus](../../images/de/52-kid-summary.png) ![Coins im Fortschritt](../../images/de/53-kid-coins.png)
 
-![Coins einlösen](../../images/de/54-kid-redeem.png) ![Den Schulkind-Modus ausschalten](../../images/de/55-kid-off.png)
+![Coins einlösen](../../images/de/54-kid-redeem.png) ![Den Kindermodus ausschalten](../../images/de/55-kid-off.png)
 
-Manche Teile von wörds sind für Eltern und bleiben im Schulkind-Modus verborgen: GitHub-Quellen, Pakete anlegen und
+Manche Teile von wörds sind für Eltern und bleiben im Kindermodus verborgen: GitHub-Quellen, Pakete anlegen und
 ändern (Editor und Foto-Import), Pakete löschen und [Lernpläne](#lernpläne) anlegen oder ändern (Pläne wirken weiter).
 Auch die ausführliche [Statistik](#statistik) bleibt verborgen, außer du schaltest **Statistik zeigen** ein; dann zeigt
 sie, was dein Kind schon kann, als eine große Zahl und Sterne für jede Lektion; Fehler, das Konjugationsraster und
 **Kann ich** bleiben weg.
 
-Wenn du den Schulkind-Modus ausschaltest, fragt wörds, was mit den Coins passieren soll: **Coins und Statistik
+Wenn du den Kindermodus ausschaltest, fragt wörds, was mit den Coins passieren soll: **Coins und Statistik
 behalten** (sie sind wieder da, wenn der Modus wieder eingeschaltet wird) oder **Coins und Statistik löschen** für alle
 Sprachpaare. Den Lernfortschritt zurückzusetzen behält die Coins.
 
@@ -606,8 +604,6 @@ Ergebnis hell und dunkel.
 
 ### Lernen
 
-- **Lernpläne**: normalerweise an. Ausgeschaltet bietet die Bibliothek keine Pläne an, neue Karten kommen in
-  Paketreihenfolge, und deine Pläne warten, bis du es wieder einschaltest. Siehe [Lernpläne](#lernpläne).
 - **Frage auf der Rückseite zeigen**: Die umgedrehte Karte zeigt die Frage klein über der Antwort, zum Vergleichen
   (normalerweise aus).
 - **Antworten eintippen**: In der täglichen Wiederholung und beim [Üben von Schwachstellen](#schwachstellen-üben)
@@ -615,21 +611,28 @@ Ergebnis hell und dunkel.
 - **Fehlende Akzente akzeptieren** lässt eine Antwort, die sich nur in Akzenten unterscheidet, als fast richtig
   gelten; ausgeschaltet ist sie falsch.
 - **Fehlenden Artikel akzeptieren** lässt ein Nomen ohne Artikel als fast richtig gelten; ausgeschaltet ist es falsch.
+- **Lernfortschritt zurücksetzen** löscht alle Antworten und Sitzungen, auch die des Artikeltrainings. Installierte
+  Pakete und die Coins des Kindermodus bleiben. Das lässt sich nicht rückgängig machen.
+
+### Tägliche Wiederholung
+
+- **Wie gründlich**: wie sicher du eine Karte noch können sollst, wenn sie wiederkommt: **Entspannt** (85 %),
+  **Normal** (90 %, voreingestellt) oder **Gründlich** (95 %). Gründlicher heißt häufiger wiederholen. Einen genauen
+  Wert stellst du unter [Erweitert](#erweitert) ein.
+- **Neue Karten pro Tag** und **Höchstens Wiederholungen pro Tag** begrenzen, wie viel die tägliche Wiederholung
+  enthält.
+- **Tägliche Erinnerung** und ihre **Uhrzeit**: siehe [Erinnerung und Widget](#erinnerung-und-widget).
+
+### Erweitert
+
+Feineinstellungen, die die meisten nie brauchen.
+
+- **Behalten**: der genaue Wert, 80 bis 97 %; die Seite Tägliche Wiederholung bietet ihn in drei Stufen an.
 - **Pfeile zurück und vor**: ob die Pfeile auf einer Karte **Seite für Seite** oder **Karte für Karte** blättern; siehe
   [Zurückblättern und korrigieren](#zurückblättern-und-korrigieren).
 - **Gefestigte Karten in Lektionen**: ob eine Sitzung aus der Bibliothek gefestigte Karten **Immer**, als
   **Stichprobe** von einem Fünftel (normal) oder **Nie** abfragt. Die heutige Wiederholung betrifft das nicht; siehe
   [Eine Sitzung starten](#eine-sitzung-starten).
-- **Lernfortschritt zurücksetzen** löscht alle Antworten und Sitzungen, auch die des Artikeltrainings. Installierte
-  Pakete und die Coins des Schulkind-Modus bleiben. Das lässt sich nicht rückgängig machen.
-
-### Tägliche Wiederholung
-
-- **Behalten**: wie sicher du eine Karte noch können sollst, wenn sie wiederkommt (80 bis 97 %, normalerweise
-  90 %). Höher heißt häufiger wiederholen.
-- **Neue Karten pro Tag** und **Höchstens Wiederholungen pro Tag** begrenzen, wie viel die tägliche Wiederholung
-  enthält.
-- **Tägliche Erinnerung** und ihre **Uhrzeit**: siehe [Erinnerung und Widget](#erinnerung-und-widget).
 
 ### Aussprache
 
@@ -639,12 +642,12 @@ Ergebnis hell und dunkel.
 - **Online-Spracherkennung** erscheint nur, wenn du sie für die Abfrage per Sprache erlaubt hast, mit dem Dienst und
   **Zurücknehmen**.
 
-### Schulkind-Modus
+### Kindermodus
 
-- **Schulkind-Modus** schaltet das verspielte Aussehen, den Jubel und die Coins ein oder aus; siehe
-  [Schulkind-Modus und Coins](#schulkind-modus-und-coins).
+- **Kindermodus** schaltet das verspielte Aussehen, den Jubel und die Coins ein oder aus; siehe
+  [Kindermodus und Coins](#kindermodus-und-coins).
 - **Coin und Jubel alle … Karten**: 3, 5, 10, 15 oder 20 (normalerweise 5).
-- **Statistik zeigen**: die ausführliche Statistik auf der Fortschrittsseite im Schulkind-Modus (normalerweise aus).
+- **Statistik zeigen**: die ausführliche Statistik auf der Fortschrittsseite im Kindermodus (normalerweise aus).
 
 ### Sprachpakete
 

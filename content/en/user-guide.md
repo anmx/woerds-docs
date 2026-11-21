@@ -30,7 +30,7 @@ The app has three areas, always reachable from the bar at the bottom (on tablets
 The library shows everything you can learn in the current language pair. The row of chips at the top switches
 between the installed packs, for example *Wortschatz* (vocabulary) and *Verben* (verb conjugation); packs with
 vocabulary come first, and the library opens on them. Each pack is
-divided into sections (lessons), and each section into items: a verb with all its forms, or a word.
+divided into lessons, and each lesson into items: a verb with all its forms, or a word.
 
 ![The library with today's review](../../images/en/08-library.png) ![The Articles mode](../../images/en/09-library-articles.png)
 
@@ -87,15 +87,14 @@ With a plan, the button in the library shows what today holds:
 
 - **Study today**: today's new cards and reviews, in one session.
 - **Day off**: on a day that is not a study day no new cards come up; reviews stay available if you like.
-- **You reached today's goal!**: today's portion is done. **Repeat the words learned today** goes through the cards you first studied today once more.
+- **You reached today's goal!**: today's portion is done. **Practise today's new words again** goes through the cards you first studied today once more.
 
 If you miss a day, nothing piles up: the portion stays the same and the end date moves. If a date you chose can no
 longer be reached, the plan says so, and you decide whether to go faster or pick a new date. Cards you learn in a lesson
 count towards the plan.
 
 Tap the line under the button, or the plan in Progress, to change, pause or delete it. Pausing stops new cards, reviews
-go on; deleting a plan keeps what you have learned. If you don't want plans at all, turn off **Study plans** under
-[Settings – Learning](#learning): new cards then come in pack order again, and your plans wait until you turn it back on.
+go on; deleting a plan keeps what you have learned.
 
 ## Starting a session
 
@@ -106,7 +105,7 @@ choice per language pair and starts the next lessons with it:
 
 - **Direction**: from your language to the learned one (*German → Italian*: you are shown "ich bin" and say
   "io sono"), the other way round, or **Both**.
-- **Order** (only with *Both*): **One after the other** asks all cards in one direction first, then all in the other.
+- **Order** (only with *Both*, under **More options**): **One after the other** asks all cards in one direction first, then all in the other.
   **Alternating** asks each card in the other direction right after it.
 - **Tenses** (verbs only): choose which tenses to practise.
 - **Answer**: **Flip** the card and grade yourself, or **Type** the answer (see [Typing the answer](#typing-the-answer)).
@@ -115,7 +114,7 @@ choice per language pair and starts the next lessons with it:
 - **Ask consolidated cards too** appears when some of the chosen cards are *consolidated*: you have known them for
   weeks, or marked them **I know this**. A session from the library leaves them out, apart from a few that come up
   now and then; today's review still asks for them when they are due. Turn the switch on to practise all of them
-  this once. How many are left out is set in [Settings](#learning) → **Consolidated cards in lessons**.
+  this once. How many are left out is set in [Settings](#advanced) → **Consolidated cards in lessons**.
 
 The sheet shows how many cards that makes and roughly how long it takes. Tap **Start**.
 
@@ -237,13 +236,13 @@ Speaking is available for lessons and your own selections; today's review keeps 
 
 Every session asks its cards in mixed order, so you cannot guess a word from the one before it. Where a session asks
 both directions – today's review, for example – it first asks every card from your language, then every card the
-other way round, each round mixed on its own. A session you continue keeps its order. The cards come in blocks of 20; each card shows the lesson or verb and tense it belongs to.
-After each block wörds shows how it went and what comes next. At the end you see the result of the whole session, per
+other way round, each round mixed on its own. A session you continue keeps its order. The cards come in rounds of 20; each card shows the lesson or verb and tense it belongs to.
+After each round wörds shows how it went and what comes next. At the end you see the result of the whole session, per
 lesson or verb and tense.
 
 ![A finished group](../../images/en/06-group-done.png) ![The session summary](../../images/en/07-session-complete.png)
 
-**Repeat unknown cards** starts a short session with just the cards you did not know. **Done** returns to the
+**Practise unknown cards again** starts a short session with just the cards you did not know. **Done** returns to the
 library.
 
 ## Today's review
@@ -260,7 +259,7 @@ Every day wörds puts together **today's review**:
 You start a review in the library, for the selected pack and chip, or on the **Progress** tab, for one kind of content
 across all packs, such as *Wortschatz* or *Verbkonjugation*. Reviews of different kinds can stay open side by side, and
 the daily limits count for all of them together. The article practice has no review of its own. A number on the
-Progress tab shows how many cards are waiting in total. Long reviews are split into blocks of 20 cards. A review you interrupt can be continued
+Progress tab shows how many cards are waiting in total. Long reviews are split into rounds of 20 cards. A review you interrupt can be continued
 the same day. A review day starts at 4:00 in the morning, so a late evening session still counts for that day.
 
 Every answer counts towards your schedule: in a normal session as well as in the review.
@@ -280,13 +279,13 @@ review of them with one tap. When you are done for the day, it says so and opens
 
 The **Progress** tab shows today's review, one row with its own button for each kind of content that has cards
 waiting, and, for each pack, how far you have got. Tap a pack to see the same
-figures per section; within a section you can show its groups.
+figures per lesson; within a lesson you can show its details.
 
 ![Progress](../../images/en/12-progress.png) ![Progress of one pack](../../images/en/13-progress-pack.png)
 
 | Figure | Meaning |
 |---|---|
-| **learned** | Cards you have answered at least once |
+| **started** | Cards you have answered at least once |
 | **Remembered** | Cards you would still know after three weeks or more |
 | **Due** | Cards that are due for review now |
 | **Accuracy** | Share of answers marked *Knew it* |
@@ -477,16 +476,16 @@ gender, plural, an example sentence and a picture; give the picture a descriptio
 wörds points out a word that is already in the pack. Everything is saved as you go, and the pack can be studied at
 once.
 
-**Lections** group the words like the chapters of a textbook. You can study one lection at a time, and their order
-decides which new words come first in your daily review. **Lections** in the top bar adds, renames, reorders and
-deletes them; **Add lection** in the add button's menu at the bottom adds one too, and the add button on a lection's
+**Lessons** group the words like the chapters of a textbook. You can study one lesson at a time, and their order
+decides which new words come first in your daily review. **Lessons** in the top bar adds, renames, reorders and
+deletes them; **Add lesson** in the add button's menu at the bottom adds one too, and the add button on a lesson's
 header adds a word right there.
 
 **Change words.** Tap a word to edit it; it keeps its learning progress. **More options → Reset progress** lets you
-learn it from the start, **Delete word** removes it. Drag a word by its handle to reorder it, or past a lection's
-header to move it into that lection. Touch and hold a word to select several; the bar at the bottom then moves them
-to another lection (**Move to lection**), into a new one (**New lection**), or deletes them (**Delete**). With
-TalkBack, the same actions are in the actions menu of each word and lection.
+learn it from the start, **Delete word** removes it. Drag a word by its handle to reorder it, or past a lesson's
+header to move it into that lesson. Touch and hold a word to select several; the bar at the bottom then moves them
+to another lesson (**Move to lesson**), into a new one (**New lesson**), or deletes them (**Delete**). With
+TalkBack, the same actions are in the actions menu of each word and lesson.
 
 ![Selected words](../../images/en/44-editor-selection.png)
 
@@ -540,9 +539,9 @@ photos are never uploaded.
 4. Tap **Review *n* words** to check them. The photo shows a frame around each pair found; tap a frame to find its row,
    or a row to see where it was read. Rows marked **Check the spelling** were hard to read, and words already in the
    pack are left unchecked. Tap the pencil to correct a row, uncheck what you don't want, and use **Swap the columns
-   of this page** if word and translation came out the wrong way round. Headings found on the page become lections;
-   **Move to lection…** puts rows into another or a new one.
-5. Tap **Import *n* words** to add the checked words. The summary says how many words went into which lections. **Undo**
+   of this page** if word and translation came out the wrong way round. Headings found on the page become lessons;
+   **Move to lesson…** puts rows into another or a new one.
+5. Tap **Import *n* words** to add the checked words. The summary says how many words went into which lessons. **Undo**
    removes them again and takes you back to the review.
 
 You can leave an import and come back later; it waits where you left it. **Discard** deletes the photos and
@@ -571,28 +570,33 @@ light and dark.
 
 ### Learning
 
-- **Study plans**: on by default. Turned off, the library offers no plans, new cards come in pack order, and your plans
-  wait until you turn it back on. See [Study plans](#study-plans).
 - **Show the question on the back**: the flipped card repeats the question small above the answer, to compare with
   (normally off).
 - **Type answers**: in the daily review and when [practising weak spots](#practising-weak-spots), you type each answer
   instead of flipping the card. Lessons ask when they start.
 - **Accept missing accents** counts an answer that differs only in accents as almost right; turned off, it is wrong.
 - **Accept a missing article** counts a noun without its article as almost right; turned off, it is wrong.
-- **Back and forward arrows**: whether the arrows on a card go **one side at a time** or **one card at a time**; see
-  [Looking back and correcting](#looking-back-and-correcting).
-- **Consolidated cards in lessons**: whether a session from the library asks consolidated cards **Always**, a
-  **Sample** of a fifth of them (normally), or **Never**. Today's review is not affected; see
-  [Starting a session](#starting-a-session).
 - **Reset learning progress** deletes all answers and sessions, including those of the article practice. Installed
   packs and kid mode coins stay. This cannot be undone.
 
 ### Daily review
 
-- **Remember**: how sure you want to be that you still know a card when it comes back (80 to 97 %, normally 90 %).
-  Higher means more frequent reviews.
+- **How thoroughly**: how sure you want to be that you still know a card when it comes back: **Relaxed** (85 %),
+  **Normal** (90 %, the default) or **Thorough** (95 %). More thorough means more frequent reviews. An exact value can be
+  set under [Advanced](#advanced).
 - **New cards per day** and **Reviews per day at most** limit how much each day's review contains.
 - **Daily reminder** and its **Time**: see [Reminder and widget](#reminder-and-widget).
+
+### Advanced
+
+Fine tuning most learners never need.
+
+- **Remember**: the exact retention, 80 to 97 %; the Daily review page offers it in three steps.
+- **Back and forward arrows**: whether the arrows on a card go **one side at a time** or **one card at a time**; see
+  [Looking back and correcting](#looking-back-and-correcting).
+- **Consolidated cards in lessons**: whether a session from the library asks consolidated cards **Always**, a
+  **Sample** of a fifth of them (normally), or **Never**. Today's review is not affected; see
+  [Starting a session](#starting-a-session).
 
 ### Pronunciation
 
