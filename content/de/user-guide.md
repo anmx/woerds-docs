@@ -13,8 +13,9 @@ andere Farben haben.
 
 ## Erste Schritte
 
-Beim ersten Start installiert wörds die mitgelieferten Inhalte und fragt, was du lernen möchtest. Wähle ein
-Sprachpaar und tippe auf **Los geht's**. Weitere Sprachpaare kannst du später installieren und jederzeit wechseln.
+Beim ersten Start installiert wörds die mitgelieferten Inhalte und zeigt, was du lernst; bei mehreren Sprachpaaren
+wählst du eines. Tippe auf **Los geht's**. Weitere Sprachpaare kannst du später installieren und jederzeit wechseln.
+Deine ersten drei Karten erklären, was zu tun ist: an die Antwort denken, aufdecken und ehrlich bewerten.
 
 ![Der Willkommensbildschirm](../../images/de/01-onboarding.png)
 
@@ -36,8 +37,9 @@ Lektionen gegliedert, jede Lektion in Einträge: ein Verb mit all seinen Formen 
 ![Die Bibliothek mit der heutigen Wiederholung](../../images/de/08-library.png) ![Der Modus Artikel](../../images/de/09-library-articles.png)
 
 - **Suchen** findet Wörter und Verbformen im ausgewählten Paket.
-- Eine zweite Reihe Chips erscheint, wenn ein Paket mehrere Arten von Inhalten hat: *Wortschatz*, *Verbkonjugation*
-  und **Artikel**, sobald das Paket mindestens fünf Nomen mit Artikel hat. Die Bibliothek merkt sich die letzte Wahl
+- Eine zweite Reihe Chips erscheint, wenn ein Paket mehrere Arten von Inhalten hat: *Wortschatz* und
+  *Verbkonjugation*. Unter *Wortschatz* steht **Artikel üben** unter dem Hauptknopf, sobald das Paket mindestens fünf
+  Nomen mit Artikel hat. Die Bibliothek merkt sich die letzte Wahl
   pro Paket, und beim nächsten Öffnen zeigt wörds das zuletzt genutzte Paket an der Stelle, an der du warst.
 - Der **Knopf unter den Chips** folgt dieser Wahl: **… fortsetzen**, solange eine Sitzung davon offen ist (sie geht
   genau dort weiter, wo du aufgehört hast), sonst **Heute lernen**: die fälligen Wiederholungen und neue Karten bis zu
@@ -248,7 +250,9 @@ Jede Sitzung fragt ihre Karten in gemischter Reihenfolge ab, damit du ein Wort n
 eine Sitzung beide Richtungen ab – etwa die heutige Wiederholung –, kommt erst jede Karte aus deiner Sprache, dann jede
 in der anderen Richtung, jede Runde für sich gemischt. Eine Sitzung, die du fortsetzt, behält ihre Reihenfolge. Die Karten kommen in Runden zu 20; jede Karte zeigt, zu welcher
 Lektion oder welchem Verb und welcher Zeit sie gehört. Nach jeder Runde zeigt wörds, wie es lief und was als Nächstes
-kommt. Am Ende siehst du das Ergebnis der ganzen Sitzung, aufgeteilt nach Lektion oder Verb und Zeit.
+kommt. Am Ende siehst du, wie viele Wörter du wusstest und wie viele noch nicht (ein Wort in beiden Richtungen zählt als
+gewusst, wenn du es in beide Richtungen wusstest), aufgeteilt nach Lektion oder Verb und Zeit, wenn es mehrere waren.
+Hat eine andere Inhaltsart heute noch Karten zur Wiederholung, bietet die Zusammenfassung sie als nächsten Schritt an.
 
 ![Eine Gruppe ist geschafft](../../images/de/06-group-done.png) ![Die Zusammenfassung der Sitzung](../../images/de/07-session-complete.png)
 
@@ -390,9 +394,8 @@ Wiederholungen.
 ## Artikel üben
 
 **Artikel üben** fragt nur nach dem Artikel von Nomen: *casa* – heißt es *il*, *lo*, *la* oder *l'*? Du findest es in
-der Bibliothek unter dem Chip **Artikel** (für das gewählte Paket) und im Fortschritt (für alle Pakete des
-Sprachpaars), sobald es mindestens fünf Nomen mit ihrem Artikel gibt. Unter **Artikel** listet die Bibliothek diese
-Nomen nach Lektionen: Der Knopf übt alle, das **▶** einer Lektion diese Lektion und angehakte Nomen nur diese.
+der Bibliothek unter *Wortschatz* (**Artikel üben** unter dem Hauptknopf, für das gewählte Paket) und im Fortschritt
+(für alle Pakete des Sprachpaars), sobald es mindestens fünf Nomen mit ihrem Artikel gibt.
 
 ![Artikel üben](../../images/de/27-articles.png) ![Ein falscher Artikel](../../images/de/28-articles-wrong.png)
 
@@ -681,7 +684,8 @@ Ein laufender Austausch wird noch beendet.
 
 ## Tablets und Foldables
 
-Auf großen Bildschirmen wandert die Navigation an die Seite, und die GitHub-Quellen zeigen die Liste der Quellen
+Auf großen Bildschirmen wandert die Navigation an die Seite. Die Bibliothek zeigt links die Lektionen und rechts die
+Wörter der Lektion, die du antippst. Die GitHub-Quellen zeigen die Liste der Quellen
 und die Pakete der gewählten Quelle nebeneinander. Der Paket-Editor zeigt die Wortliste und das Wort, das du
 bearbeitest, nebeneinander, die Prüfung eines Foto-Imports die Zeilen und das Foto. Auf einem halb geöffneten Foldable (Tischmodus) liegt die Karte
 über dem Knick und die Bewertungstasten darunter – so kannst du mit dem Gerät auf dem Tisch lernen. Solange die

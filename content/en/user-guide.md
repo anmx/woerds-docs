@@ -12,8 +12,9 @@ This guide describes wörds 2.1.0. The screenshots show the Terracotta color sch
 
 ## Getting started
 
-On first start wörds installs its built-in content and asks what you want to learn. Choose a language pair and
-tap **Let's go**. You can install more pairs later and switch between them at any time.
+On first start wörds installs its built-in content and shows what you will learn; with several language pairs you
+choose one. Tap **Let's go**. You can install more pairs later and switch between them at any time. Your first three
+cards explain what to do: think of the answer, reveal it, and grade yourself honestly.
 
 ![The welcome screen](../../images/en/01-onboarding.png)
 
@@ -35,8 +36,9 @@ divided into lessons, and each lesson into items: a verb with all its forms, or 
 ![The library with today's review](../../images/en/08-library.png) ![The Articles mode](../../images/en/09-library-articles.png)
 
 - **Search** finds words and verb forms in the selected pack.
-- A second row of chips appears when a pack holds more than one kind of content: *Wortschatz* (vocabulary),
-  *Verbkonjugation* (verbs) and **Articles** once the pack has at least five nouns with their article. The library
+- A second row of chips appears when a pack holds more than one kind of content: *Wortschatz* (vocabulary) and
+  *Verbkonjugation* (verbs). Under *Wortschatz*, **Practise articles** sits below the main button once the pack has at
+  least five nouns with their article. The library
   remembers the last one per pack, and the next time you open wörds it shows the pack you used last, scrolled to where
   you were.
 - The **button under the chips** follows that choice: **Continue …** when a session of it is still open (it picks up
@@ -237,8 +239,9 @@ Speaking is available for lessons and your own selections; today's review keeps 
 Every session asks its cards in mixed order, so you cannot guess a word from the one before it. Where a session asks
 both directions – today's review, for example – it first asks every card from your language, then every card the
 other way round, each round mixed on its own. A session you continue keeps its order. The cards come in rounds of 20; each card shows the lesson or verb and tense it belongs to.
-After each round wörds shows how it went and what comes next. At the end you see the result of the whole session, per
-lesson or verb and tense.
+After each round wörds shows how it went and what comes next. At the end you see how many words you knew and how many not yet (a
+word asked in both directions counts as known when you knew it both ways), per lesson or verb and tense when there was
+more than one. If another kind of content still has cards for today's review, the summary offers it as the next step.
 
 ![A finished group](../../images/en/06-group-done.png) ![The session summary](../../images/en/07-session-complete.png)
 
@@ -374,9 +377,8 @@ likely to remember come first. The session works like any other, and its answers
 ## Practising articles
 
 **Practise articles** asks only for the article of nouns: *casa* – is it *il*, *lo*, *la* or *l'*? You find it in the
-library under the **Articles** chip (for the selected pack) and in Progress (for all packs of the language pair), once
-there are at least five nouns with their article. Under **Articles** the library lists those nouns by lesson: the
-button practises all of them, a lesson's **▶** that lesson, and ticked nouns just those.
+library under *Wortschatz* (**Practise articles** below the main button, for the selected pack) and in Progress (for
+all packs of the language pair), once there are at least five nouns with their article.
 
 ![Practising articles](../../images/en/27-articles.png) ![A wrong article](../../images/en/28-articles-wrong.png)
 
@@ -643,7 +645,8 @@ finishes first.
 
 ## Tablets and foldables
 
-On large screens the navigation moves to the side, and the GitHub sources show the list of sources and the packs of
+On large screens the navigation moves to the side. The library shows the lessons on the left and the words of the
+lesson you tap on the right. The GitHub sources show the list of sources and the packs of
 the selected source side by side. The pack editor shows the word list and the word you edit side by side, and the
 review of a photo import the rows and the photo. On a half-folded foldable (tabletop posture), the card sits above the fold and the
 grade buttons below it, so you can study with the device standing on a table. While the on-screen keyboard is open
