@@ -394,23 +394,29 @@ Kid mode makes wörds more motivating for school children. It is off until you t
 ![Kid mode in the settings](../../images/en/50-kid-settings.png) ![A cheer after five words in a row](../../images/en/51-kid-cheer.png)
 
 - **A playful look**: rounder shapes, brighter colors, larger buttons and words, friendlier texts.
-- **Cheers**: whenever your child knows several words in a row (5 unless you choose 3, 10, 15 or 20), a short
-  animation celebrates it: confetti rain, a growing heart, a fist bump, a thumbs up, a star, a flexed arm or a party
-  popper. The next card can be answered right away. With reduced animations the picture only fades in and out.
+- **Cheers**: every few cards your child practises (5 unless you choose 3, 10, 15 or 20), a short animation
+  celebrates it: confetti rain, a growing heart, a fist bump, a thumbs up, a star, a flexed arm or a party popper.
+  Whether a word was known does not matter: a child grades themselves when flipping, so an honest "didn't know it"
+  must not cost anything. The next card can be answered right away. With reduced animations the picture only fades in
+  and out.
 - **Coins**: every cheer earns a coin, and finishing today's review earns a bonus coin once a day. Typed answers and
   practising articles count too. Undoing an answer takes its coin back, and earlier cards cannot be corrected. Coins
   are counted per language pair; the top bar shows them.
 - **Trading coins in**: agree with your child beforehand what coins are worth (for example 20 coins for a trip to
   the ice cream parlour). In Progress, the **Coins** card shows the coins to trade in and the coins per day. Tap
-  **Trade in coins**, choose how many and confirm. Coins already traded in stay in the chart, greyed out, the oldest
+  **Trade in coins**; a parent confirms with the screen lock or fingerprint (without a screen lock it opens directly).
+  Then choose how many and confirm. Coins already traded in stay in the chart, greyed out, the oldest
   ones first; the big number always shows what is left.
 
 ![The end of a session in kid mode](../../images/en/52-kid-summary.png) ![Coins in Progress](../../images/en/53-kid-coins.png)
 
 ![Trading coins in](../../images/en/54-kid-redeem.png) ![Turning kid mode off](../../images/en/55-kid-off.png)
 
-In kid mode, the [statistics](#statistics) show what your child knows already as one big number, and stars for each
-lesson; mistakes, the conjugation grid and **I know this** are left out.
+Some parts of wörds are for parents and stay hidden in kid mode: GitHub sources, making and changing packs (the editor
+and photo import), deleting packs, and making or changing [study plans](#study-plans) (plans keep working). The
+detailed [statistics](#statistics) are hidden too, unless you turn on **Show the statistics**; then they show what
+your child knows already as one big number, and stars for each lesson; mistakes, the conjugation grid and **I know
+this** are left out.
 
 When you turn kid mode off, wörds asks what should happen to the coins: **Keep coins and statistics** (they come back
 when kid mode is turned on again) or **Delete coins and statistics** for every language pair. Resetting the learning
@@ -596,7 +602,8 @@ light and dark.
 ### Kid mode
 
 - **Kid mode** turns the playful look, the cheers and the coins on or off; see [Kid mode and coins](#kid-mode-and-coins).
-- **Cheer after … words in a row**: 3, 5, 10, 15 or 20 (normally 5).
+- **A coin and a cheer every … cards**: 3, 5, 10, 15 or 20 (normally 5).
+- **Show the statistics**: the detailed statistics on the progress page in kid mode (normally off).
 
 ### Language packs
 

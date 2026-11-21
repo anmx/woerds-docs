@@ -411,9 +411,10 @@ Der Schulkind-Modus macht wörds für Schulkinder motivierender. Er ist aus, bis
 ![Der Schulkind-Modus in den Einstellungen](../../images/de/50-kid-settings.png) ![Jubel nach fünf Wörtern hintereinander](../../images/de/51-kid-cheer.png)
 
 - **Verspieltes Aussehen**: rundere Formen, kräftigere Farben, größere Knöpfe und Wörter, freundlichere Texte.
-- **Jubel**: Immer wenn dein Kind mehrere Wörter hintereinander weiß (5, sofern du nicht 3, 10, 15 oder 20 wählst),
-  feiert eine kurze Animation das: Konfettiregen, ein wachsendes Herz, ein Faustgruß, ein Daumen hoch, ein Stern, ein
-  Muskel oder eine Konfettikanone. Die nächste Karte lässt sich sofort beantworten. Mit reduzierten Animationen blendet
+- **Jubel**: Alle paar geübten Karten (5, sofern du nicht 3, 10, 15 oder 20 wählst) feiert eine kurze Animation das:
+  Konfettiregen, ein wachsendes Herz, ein Faustgruß, ein Daumen hoch, ein Stern, ein Muskel oder eine Konfettikanone.
+  Ob ein Wort gewusst war, spielt keine Rolle: Beim Umdrehen bewertet sich ein Kind selbst, also darf ein ehrliches
+  „Nicht gewusst“ nichts kosten. Die nächste Karte lässt sich sofort beantworten. Mit reduzierten Animationen blendet
   das Bild nur ein und aus.
 - **Coins**: Jeder Jubel bringt einen Coin, und die geschaffte heutige Wiederholung einmal am Tag einen Bonus-Coin.
   Eingetippte Antworten und das Artikeltraining zählen mit. Wird eine Antwort rückgängig gemacht, ist auch ihr Coin
@@ -421,15 +422,19 @@ Der Schulkind-Modus macht wörds für Schulkinder motivierender. Er ist aus, bis
   zeigt sie.
 - **Coins einlösen**: Macht vorher mit deinem Kind aus, was Coins wert sind (zum Beispiel 20 Coins für einen Besuch in
   der Eisdiele). Im Fortschritt zeigt die Karte **Coins**, wie viele Coins zum Einlösen da sind und wie viele an jedem
-  Tag dazukamen. Tippe auf **Coins einlösen**, wähle die Anzahl und bestätige. Eingelöste Coins bleiben im Diagramm
+  Tag dazukamen. Tippe auf **Coins einlösen**; ein Elternteil bestätigt mit Displaysperre oder Fingerabdruck (ohne Displaysperre öffnet
+  es sich direkt). Dann wähle die Anzahl und bestätige. Eingelöste Coins bleiben im Diagramm
   sichtbar, aber grau, die ältesten zuerst; die große Zahl zeigt immer, was noch übrig ist.
 
 ![Das Ende einer Lerneinheit im Schulkind-Modus](../../images/de/52-kid-summary.png) ![Coins im Fortschritt](../../images/de/53-kid-coins.png)
 
 ![Coins einlösen](../../images/de/54-kid-redeem.png) ![Den Schulkind-Modus ausschalten](../../images/de/55-kid-off.png)
 
-Im Schulkind-Modus zeigt die [Statistik](#statistik), was dein Kind schon kann, als eine große Zahl und Sterne für jede
-Lektion; Fehler, das Konjugationsraster und **Kann ich** bleiben weg.
+Manche Teile von wörds sind für Eltern und bleiben im Schulkind-Modus verborgen: GitHub-Quellen, Pakete anlegen und
+ändern (Editor und Foto-Import), Pakete löschen und [Lernpläne](#lernpläne) anlegen oder ändern (Pläne wirken weiter).
+Auch die ausführliche [Statistik](#statistik) bleibt verborgen, außer du schaltest **Statistik zeigen** ein; dann zeigt
+sie, was dein Kind schon kann, als eine große Zahl und Sterne für jede Lektion; Fehler, das Konjugationsraster und
+**Kann ich** bleiben weg.
 
 Wenn du den Schulkind-Modus ausschaltest, fragt wörds, was mit den Coins passieren soll: **Coins und Statistik
 behalten** (sie sind wieder da, wenn der Modus wieder eingeschaltet wird) oder **Coins und Statistik löschen** für alle
@@ -635,7 +640,8 @@ Ergebnis hell und dunkel.
 
 - **Schulkind-Modus** schaltet das verspielte Aussehen, den Jubel und die Coins ein oder aus; siehe
   [Schulkind-Modus und Coins](#schulkind-modus-und-coins).
-- **Jubel nach … Wörtern hintereinander**: 3, 5, 10, 15 oder 20 (normalerweise 5).
+- **Coin und Jubel alle … Karten**: 3, 5, 10, 15 oder 20 (normalerweise 5).
+- **Statistik zeigen**: die ausführliche Statistik auf der Fortschrittsseite im Schulkind-Modus (normalerweise aus).
 
 ### Sprachpakete
 
