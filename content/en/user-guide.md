@@ -627,7 +627,7 @@ Fine tuning most learners never need.
 
 - **Kid mode** turns the playful look, the cheers and the coins on or off; see [Kid mode and coins](#kid-mode-and-coins).
 - **A coin and a cheer every … cards**: 3, 5, 10, 15 or 20 (normally 5).
-- **Show the statistics**: the detailed statistics on the progress page in kid mode (normally off).
+- **Show the statistics**: the detailed statistics in kid mode, opened from the Statistics tab (normally off).
 
 ### Language packs
 

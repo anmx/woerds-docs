@@ -668,7 +668,7 @@ Feineinstellungen, die die meisten nie brauchen.
 - **Kindermodus** schaltet das verspielte Aussehen, den Jubel und die Coins ein oder aus; siehe
   [Kindermodus und Coins](#kindermodus-und-coins).
 - **Coin und Jubel alle … Karten**: 3, 5, 10, 15 oder 20 (normalerweise 5).
-- **Statistik zeigen**: die ausführliche Statistik auf der Fortschrittsseite im Kindermodus (normalerweise aus).
+- **Statistik zeigen**: die ausführliche Statistik im Kindermodus, geöffnet über den Statistik-Tab (normalerweise aus).
 
 ### Sprachpakete
 
