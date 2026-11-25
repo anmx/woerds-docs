@@ -8,7 +8,7 @@ wörds works offline, needs no account and shows no ads. It comes with Italian f
 120 everyday words); more language packs can be added from a file or from GitHub, and you can make your own,
 also from photos of a word list.
 
-This guide describes wörds 2.3.0. The screenshots show the Terracotta color scheme; your app may use other colors.
+This guide describes wörds 2.4.0. The screenshots show the Terracotta color scheme; your app may use other colors.
 
 ## Getting started
 
@@ -23,7 +23,7 @@ The app has three areas, always reachable from the bar at the bottom (on tablets
 | Area | What it is for |
 |---|---|
 | **Library** | Browse the content and start a session |
-| **Progress** | Your own progress: today's review, an open practice, difficult words, study plans |
+| **Progress** | Your own progress: today's review, what you have learned by lesson, difficult words, study plans |
 | **Statistics** | How well you know the cards, per pack and lesson, with charts |
 
 The **settings** (language, colors, pronunciation, daily review, language packs) sit behind the gear at the top right
@@ -294,6 +294,7 @@ Below the review, Progress shows:
 - **Open practice**, while one is unfinished: how many cards it has left, **Continue** to go on with it, and **End**
   to close it. Only one practice is open at a time: if you start another one (weak spots, today's new words again),
   wörds asks whether to continue the open one or start the new one in its place.
+- **Learned, by lesson**: what you have learned, to go over again (see [My progress](#my-progress)).
 - **Practise articles**, with nouns in your packs (see [Practising articles](#practising-articles)).
 - **Difficult words**: words you forgot three times or more after you had known them. Tap the card to see them. From
   the list you can **edit** a word (a word of an installed pack is edited in a copy of the pack, which keeps your
@@ -304,6 +305,38 @@ Below the review, Progress shows:
   [Study plans](#study-plans)).
 
 ![Difficult words](../../images/en/26-difficult-words.png)
+
+## My progress
+
+On the **Progress** tab, below today's review, **Learned, by lesson** lists what you have learned, lesson by lesson, so you
+can go over it again without a study plan. It is built by itself: a word counts as learned as soon as you have
+answered it once, however you graded it. Lessons with nothing learned yet are left out, and so are the words of a
+lesson you have not studied.
+
+- **Which pack.** It shows the pack and kind of content selected in the library; with several, the chips at the top
+  switch, and the library follows.
+- **What you have learned.** For example *38 words learned, of 120 in the pack*, with a bar of their
+  [stages](#statistics).
+- **Go over everything** asks everything you have learned, in rounds of 40 cards, the ones you are least sure of
+  first. For the next round, tap it again.
+- **Lessons.** Each one says how much of it you have learned (*12 of 15 learned*). Tick several to go over them
+  together: the bar at the bottom says how many lessons and words you ticked, **Go over** starts, **✕** clears the
+  ticks. Tap a lesson itself to open it.
+
+Before it starts, wörds shows how many words and cards it will ask and about how long it takes. You choose the
+direction (or both) and whether to flip or type. A card you have only ever answered in the other direction is asked
+in this one too; such cards count among today's new cards, and wörds says up front how many there are. The answers
+count for your reviews, like any practice; only one practice is open at a time (see [Progress](#progress)).
+
+**A lesson's page** shows its learned words with their stage in each direction; tap one for its details.
+**Go over the lesson** asks all of them, in every direction. Below it:
+
+- **Practise articles**, with the learned nouns of the lesson only (see [Practising articles](#practising-articles)).
+- **Conjugation**, with the learned verbs of the lesson that a verb pack of the language pair conjugates. Tap a verb to
+  see all its forms; **Practise the forms** starts a session of those verbs in the verb pack.
+
+In kid mode, going over what you have learned earns coins only for the cards that were due or shaky when it started,
+so asking secure words again and again earns nothing.
 
 ## Statistics
 
@@ -365,13 +398,14 @@ from scratch, or **edit** it if it is one of your own words.
 
 ![The cards of a lesson](../../images/en/64-lesson-cards.png) ![A card's details](../../images/en/65-card-detail.png)
 
-On a lesson's cards, **Plan** starts a [study plan](#study-plans) with that lesson. A lesson goal from an earlier version
+On a lesson's cards, **Go over in My progress** opens that lesson in [My progress](#my-progress), and **Plan** starts
+a [study plan](#study-plans) with it. A lesson goal from an earlier version
 has become such a plan.
 
 ## Practising weak spots
 
 **Practise weak spots** starts a session with just the cards that need it. Open it with the button at the bottom of
-the statistics, with **Practise this lesson** on a lesson's cards, with **Practise these** on the difficult words, or by
+the statistics, with **Practise these** on the difficult words, or by
 tapping a verb, a kind of typing mistake or **Practise the weakest forms** in the statistics.
 
 ![Practise weak spots](../../images/en/63-practise-weak-spots.png)
@@ -382,7 +416,7 @@ Choose where the cards come from – each with its number of cards:
 - **Wrong lately**: answered wrong in the last seven days.
 - **Difficult**: the [difficult words](#progress).
 - **Slow to answer**: known, but only after eight seconds or more on average.
-- The source you opened it for: a verb, a lesson, a kind of mistake or the weakest forms of the conjugation grid.
+- The source you opened it for: a verb, a kind of mistake or the weakest forms of the conjugation grid.
 
 Then choose how many cards at most (10, 20 or 40), the direction and whether to flip or type. The cards you are least
 likely to remember come first. The session works like any other, and its answers count for your reviews.

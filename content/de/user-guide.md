@@ -8,7 +8,7 @@ wörds funktioniert offline, braucht kein Konto und zeigt keine Werbung. Mitgeli
 Deutschsprachige (Verben A1 und 120 Wörter des Alltags); weitere Sprachpakete lassen sich aus einer Datei oder von
 GitHub hinzufügen, und du kannst eigene erstellen, auch aus Fotos einer Wortliste.
 
-Dieses Handbuch beschreibt wörds 2.3.0. Die Bildschirmfotos zeigen das Farbschema Terrakotta; deine App kann
+Dieses Handbuch beschreibt wörds 2.4.0. Die Bildschirmfotos zeigen das Farbschema Terrakotta; deine App kann
 andere Farben haben.
 
 ## Erste Schritte
@@ -24,7 +24,7 @@ Die App hat drei Bereiche, die du immer über die Leiste unten erreichst (auf Ta
 | Bereich | Wofür |
 |---|---|
 | **Bibliothek** | Inhalte ansehen und eine Sitzung starten |
-| **Fortschritt** | Dein eigener Fortschritt: heutige Wiederholung, offene Übung, schwierige Wörter, Lernpläne |
+| **Fortschritt** | Dein eigener Fortschritt: heutige Wiederholung, Gelerntes nach Lektionen, schwierige Wörter, Lernpläne |
 | **Statistik** | Wie gut du die Karten kannst, pro Paket und Lektion, mit Diagrammen |
 
 Die **Einstellungen** (Sprache, Farben, Aussprache, tägliche Wiederholung, Sprachpakete) liegen hinter dem Zahnrad
@@ -308,6 +308,7 @@ Unter der Wiederholung zeigt der Fortschritt:
   und **Beenden**, um sie zu schließen. Es ist immer nur eine Übung offen: Startest du eine andere (Schwachstellen, die
   heutigen neuen Wörter noch einmal), fragt wörds, ob du die offene fortsetzen oder an ihrer Stelle die neue beginnen
   willst.
+- **Gelernt nach Lektionen**: was du schon gelernt hast, zum Wiederholen (siehe [Mein Fortschritt](#mein-fortschritt)).
 - **Artikel üben**, wenn deine Pakete Nomen haben (siehe [Artikel üben](#artikel-üben)).
 - **Schwierige Wörter**: Wörter, die du dreimal oder öfter vergessen hast, nachdem du sie schon konntest. Tippe auf
   die Karte, um sie zu sehen. In der Liste kannst du ein Wort **bearbeiten** (ein Wort eines installierten Pakets
@@ -319,6 +320,39 @@ Unter der Wiederholung zeigt der Fortschritt:
   Plan (siehe [Lernpläne](#lernpläne)).
 
 ![Schwierige Wörter](../../images/de/26-difficult-words.png)
+
+## Mein Fortschritt
+
+Im Bereich **Fortschritt** steht unter der heutigen Wiederholung **Gelernt nach Lektionen**: alles, was du schon
+gelernt hast, Lektion für Lektion, damit du es ohne Lernplan wiederholen kannst. Die Liste entsteht von selbst: Ein
+Wort gilt als gelernt, sobald du es einmal beantwortet hast, egal wie du es bewertet hast. Lektionen, in denen du noch
+nichts gelernt hast, fehlen, ebenso die Wörter einer Lektion, die du noch nicht gelernt hast.
+
+- **Welches Paket.** Es gilt das Paket und die Art von Inhalt, die in der Bibliothek gewählt sind; bei mehreren
+  wechseln die Chips oben, und die Bibliothek wechselt mit.
+- **Was du gelernt hast.** Zum Beispiel *38 Wörter gelernt, von 120 im Paket*, mit einem Balken ihrer
+  [Stufen](#statistik).
+- **Alles wiederholen** fragt alles Gelernte ab, in Runden zu 40 Karten, die unsichersten zuerst. Für die nächste
+  Runde tippst du danach wieder darauf.
+- **Lektionen.** Jede sagt, wie viel du von ihr gelernt hast (*12 von 15 gelernt*). Hake mehrere an, um sie zusammen
+  zu wiederholen: Die Leiste unten nennt, wie viele Lektionen und Wörter angehakt sind, **Wiederholen** startet, **✕**
+  hebt die Auswahl auf. Ein Tipp auf die Lektion selbst öffnet sie.
+
+Vor dem Start zeigt wörds, wie viele Wörter und Karten drankommen und wie lange es etwa dauert. Du wählst die Richtung
+(oder beide) und ob du umdrehst oder tippst. Eine Karte, die du bisher nur in der anderen Richtung beantwortet hast,
+kommt auch in dieser dran; solche Karten zählen zu den neuen Karten von heute, und wörds sagt vorher, wie viele es
+sind. Die Antworten zählen wie bei jeder Übung für deine Wiederholungen; es ist immer nur eine Übung offen (siehe
+[Fortschritt](#fortschritt)).
+
+**Die Seite einer Lektion** zeigt ihre gelernten Wörter mit ihrer Stufe in jeder Richtung; ein Tipp öffnet die Details.
+**Lektion wiederholen** fragt sie alle ab, in jeder Richtung. Darunter:
+
+- **Artikel üben**, nur mit den gelernten Nomen der Lektion (siehe [Artikel üben](#artikel-üben)).
+- **Konjugation**, mit den gelernten Verben der Lektion, die ein Verbpaket des Sprachpaars konjugiert. Ein Tipp auf ein
+  Verb zeigt alle seine Formen; **Formen üben** startet eine Sitzung mit diesen Verben im Verbpaket.
+
+Im Kindermodus gibt es beim Wiederholen des Gelernten nur für die Karten Coins, die zu Beginn fällig oder wackelig
+waren; sichere Wörter immer wieder abzufragen bringt also nichts ein.
 
 ## Statistik
 
@@ -382,13 +416,14 @@ Details: wann sie wieder drankommt, wie wahrscheinlich du sie heute noch weißt,
 
 ![Die Karten einer Lektion](../../images/de/64-lesson-cards.png) ![Die Details einer Karte](../../images/de/65-card-detail.png)
 
-Bei den Karten einer Lektion beginnt **Plan** einen [Lernplan](#lernpläne) mit dieser Lektion. Ein Lektionsziel aus einer
+Bei den Karten einer Lektion öffnet **In Mein Fortschritt wiederholen** diese Lektion in
+[Mein Fortschritt](#mein-fortschritt), und **Plan** beginnt einen [Lernplan](#lernpläne) mit ihr. Ein Lektionsziel aus einer
 früheren Version ist zu so einem Plan geworden.
 
 ## Schwachstellen üben
 
 **Schwachstellen üben** startet eine Sitzung nur mit den Karten, die es nötig haben. Du öffnest es mit dem Knopf unten
-in der Statistik, mit **Lektion üben** bei den Karten einer Lektion, mit **Diese üben** bei den schwierigen Wörtern
+in der Statistik, mit **Diese üben** bei den schwierigen Wörtern
 oder mit einem Tipp auf ein Verb, eine Fehlerart oder **Schwächste Formen üben** in der Statistik.
 
 ![Schwachstellen üben](../../images/de/63-practise-weak-spots.png)
@@ -399,7 +434,7 @@ Wähle, woher die Karten kommen – jeweils mit der Zahl der Karten:
 - **Zuletzt falsch**: in den letzten sieben Tagen falsch beantwortet.
 - **Schwierig**: die [schwierigen Wörter](#fortschritt).
 - **Zögerlich**: gewusst, aber im Schnitt erst nach acht Sekunden oder mehr.
-- Die Quelle, für die du es geöffnet hast: ein Verb, eine Lektion, eine Fehlerart oder die schwächsten Formen des
+- Die Quelle, für die du es geöffnet hast: ein Verb, eine Fehlerart oder die schwächsten Formen des
   Konjugationsrasters.
 
 Dann wählst du, wie viele Karten höchstens (10, 20 oder 40), die Richtung und ob du umdrehst oder eintippst. Die Karten,
