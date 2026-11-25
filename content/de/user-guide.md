@@ -8,7 +8,7 @@ wörds funktioniert offline, braucht kein Konto und zeigt keine Werbung. Mitgeli
 Deutschsprachige (Verben A1 und 120 Wörter des Alltags); weitere Sprachpakete lassen sich aus einer Datei oder von
 GitHub hinzufügen, und du kannst eigene erstellen, auch aus Fotos einer Wortliste.
 
-Dieses Handbuch beschreibt wörds 2.2.3. Die Bildschirmfotos zeigen das Farbschema Terrakotta; deine App kann
+Dieses Handbuch beschreibt wörds 2.3.0. Die Bildschirmfotos zeigen das Farbschema Terrakotta; deine App kann
 andere Farben haben.
 
 ## Erste Schritte
@@ -24,8 +24,11 @@ Die App hat drei Bereiche, die du immer über die Leiste unten erreichst (auf Ta
 | Bereich | Wofür |
 |---|---|
 | **Bibliothek** | Inhalte ansehen und eine Sitzung starten |
-| **Fortschritt** | Die heutige Wiederholung und was du bisher gelernt hast |
-| **Einstellungen** | Sprache, Farben, Aussprache, tägliche Wiederholung, Sprachpakete |
+| **Fortschritt** | Dein eigener Fortschritt: heutige Wiederholung, offene Übung, schwierige Wörter, Lernpläne |
+| **Statistik** | Wie gut du die Karten kannst, pro Paket und Lektion, mit Diagrammen |
+
+Die **Einstellungen** (Sprache, Farben, Aussprache, tägliche Wiederholung, Sprachpakete) liegen hinter dem Zahnrad
+oben rechts in jedem Bereich.
 
 ## Die Bibliothek
 
@@ -293,11 +296,47 @@ Farben der App.
 
 ## Fortschritt
 
-Der Bereich **Fortschritt** zeigt die heutige Wiederholung, je eine Zeile mit eigenem Knopf für jede Art von Inhalt
-mit wartenden Karten, und für jedes Paket, wie weit du bist. Tippe auf ein
-Paket, um dieselben Zahlen pro Lektion zu sehen; innerhalb einer Lektion kannst du die Details einblenden.
+Der Bereich **Fortschritt** dreht sich um dich: was heute ansteht und woran du gerade arbeitest. Er zeigt die heutige
+Wiederholung, je eine Zeile mit eigenem Knopf für jede Art von Inhalt mit wartenden Karten; an einem Tag, an dem
+nichts wartet und du noch nicht gelernt hast, führt **Zur Bibliothek** zu den Inhalten.
 
-![Fortschritt](../../images/de/12-progress.png) ![Fortschritt eines Pakets](../../images/de/13-progress-pack.png)
+![Fortschritt](../../images/de/12-progress.png)
+
+Unter der Wiederholung zeigt der Fortschritt:
+
+- **Offene Übung**, solange eine nicht beendet ist: wie viele Karten sie noch hat, **Fortsetzen**, um weiterzumachen,
+  und **Beenden**, um sie zu schließen. Es ist immer nur eine Übung offen: Startest du eine andere (Schwachstellen, die
+  heutigen neuen Wörter noch einmal), fragt wörds, ob du die offene fortsetzen oder an ihrer Stelle die neue beginnen
+  willst.
+- **Artikel üben**, wenn deine Pakete Nomen haben (siehe [Artikel üben](#artikel-üben)).
+- **Schwierige Wörter**: Wörter, die du dreimal oder öfter vergessen hast, nachdem du sie schon konntest. Tippe auf
+  die Karte, um sie zu sehen. In der Liste kannst du ein Wort **bearbeiten** (ein Wort eines installierten Pakets
+  bearbeitest du in einer Kopie des Pakets, die deinen Fortschritt übernimmt) oder **zurücksetzen**, um es von vorn
+  zu lernen. Ein Wort verschwindet aus der Liste, sobald du es drei Wochen lang behältst. In der Bibliothek, im Editor
+  und auf der Antwortseite einer Karte sind diese Wörter als **Schwierig** markiert.
+- **Coins**, im Kindermodus (siehe [Kindermodus und Coins](#kindermodus-und-coins)).
+- **Lernpläne**, wenn du welche hast: wie viele neue Karten jeder noch hat und wann er fertig ist. Ein Tipp öffnet den
+  Plan (siehe [Lernpläne](#lernpläne)).
+
+![Schwierige Wörter](../../images/de/26-difficult-words.png)
+
+## Statistik
+
+Der Bereich **Statistik** zeigt die Zahlen:
+
+- **Deine Woche**: ab dem ersten Tag einer Woche ein Rückblick auf die Woche davor – wie viele Antworten du gegeben
+  hast, wie viele davon richtig waren im Vergleich zur Woche davor und wie viele Karten gefestigt wurden. **✕** blendet
+  ihn bis zur nächsten Woche aus.
+- **Lernstand im Detail**: alle Karten des Sprachpaars danach, wie gut du sie kannst; ein Tipp öffnet die
+  ausführliche Statistik weiter unten.
+- **Die nächsten 7 Tage**: wie viele Karten an jedem Tag fällig sind; überfällige zählen für heute.
+- **Die letzten 12 Wochen**: ein Kalender der Tage, an denen du gelernt hast; je dunkler ein Tag, desto mehr Antworten.
+  **Als Liste zeigen** schreibt beide Diagramme als Tabelle aus.
+- **Pakete**: für jedes Paket, wie weit du bist. Tippe auf ein Paket, um dieselben Zahlen pro Lektion zu sehen;
+  innerhalb einer Lektion kannst du die Details einblenden. Mit den Tasten unter **Richtung** über den Paketen siehst
+  du die Zahlen für eine Richtung oder für beide.
+
+![Ausblick und Kalender](../../images/de/14-progress-insights.png) ![Fortschritt eines Pakets](../../images/de/13-progress-pack.png)
 
 | Angabe | Bedeutung |
 |---|---|
@@ -306,31 +345,7 @@ Paket, um dieselben Zahlen pro Lektion zu sehen; innerhalb einer Lektion kannst 
 | **Fällig** | Karten, die jetzt zur Wiederholung anstehen |
 | **Trefferquote** | Anteil der Antworten mit *Gewusst* |
 
-Mit den Tasten unter **Richtung** siehst du die Zahlen für eine Richtung oder für beide.
-
-Über den Paketen zeigt der Fortschritt:
-
-- **Schwierige Wörter**: Wörter, die du dreimal oder öfter vergessen hast, nachdem du sie schon konntest. Tippe auf
-  die Karte, um sie zu sehen. In der Liste kannst du ein Wort **bearbeiten** (ein Wort eines installierten Pakets
-  bearbeitest du in einer Kopie des Pakets, die deinen Fortschritt übernimmt) oder **zurücksetzen**, um es von vorn
-  zu lernen. Ein Wort verschwindet aus der Liste, sobald du es drei Wochen lang behältst. In der Bibliothek, im Editor
-  und auf der Antwortseite einer Karte sind diese Wörter als **Schwierig** markiert.
-- **Deine Woche**: ab dem ersten Tag einer Woche ein Rückblick auf die Woche davor – wie viele Antworten du gegeben
-  hast, wie viele davon richtig waren im Vergleich zur Woche davor und wie viele Karten gefestigt wurden. **✕** blendet
-  ihn bis zur nächsten Woche aus.
-- **Lernpläne**, wenn du welche hast: wie viele neue Karten jeder noch hat und wann er fertig ist. Ein Tipp öffnet den
-  Plan (siehe [Lernpläne](#lernpläne)).
-- **Lernstand – Statistik**: alle Karten des Sprachpaars danach, wie gut du sie kannst; ein Tipp öffnet die
-  [Statistik](#statistik).
-- **Die nächsten 7 Tage**: wie viele Karten an jedem Tag fällig sind; überfällige zählen für heute.
-- **Die letzten 12 Wochen**: ein Kalender der Tage, an denen du gelernt hast; je dunkler ein Tag, desto mehr Antworten.
-  **Als Liste zeigen** schreibt beide Diagramme als Tabelle aus.
-
-![Ausblick und Kalender](../../images/de/14-progress-insights.png) ![Schwierige Wörter](../../images/de/26-difficult-words.png)
-
-## Statistik
-
-Die Statistik zeigt, wie gut du die Karten des aktuellen Sprachpaars kannst und wo sich Üben lohnt. Jede Karte zählt
+Die ausführliche Statistik zeigt, wie gut du die Karten des aktuellen Sprachpaars kannst und wo sich Üben lohnt. Jede Karte zählt
 einmal pro Richtung, denn *la casa* zu erkennen ist etwas anderes, als es selbst zu sagen. Eine Karte steht auf einer
 dieser Stufen:
 
@@ -342,7 +357,7 @@ dieser Stufen:
 | **sicher** | Seit einer Woche oder länger sicher |
 | **gefestigt** | Seit drei Wochen oder länger sicher und dreimal hintereinander gewusst, oder mit **Kann ich** markiert; die selbst markierten Karten werden eigens genannt („davon 4 selbst markiert“) |
 
-Die Statistik hat drei Reiter:
+Die ausführliche Statistik hat drei Reiter:
 
 - **Lernstand**: alle Karten als ein Balken der Stufen, darunter jedes Paket mit seinen Lektionen. Ein Paket sagt
   auch, wann bei deinem Tageslimit alle neuen Karten eingeführt sind. Unter den Paketen vergleicht **Erkennen und
@@ -587,7 +602,8 @@ Fotos und alles, was daraus gelesen wurde. Ein Import, der einen Tag liegen blei
 
 ## Einstellungen
 
-Die Einstellungen öffnen mit einer Übersicht: Jede Zeile zeigt, wie ein Bereich gerade eingestellt ist, und öffnet ihn
+Das Zahnrad oben rechts in Bibliothek, Fortschritt und Statistik öffnet die Einstellungen; der Pfeil zurück führt
+dorthin, wo du warst. Die Einstellungen öffnen mit einer Übersicht: Jede Zeile zeigt, wie ein Bereich gerade eingestellt ist, und öffnet ihn
 mit einem Tipp. Auf einem Tablet oder aufgeklappten Foldable steht der geöffnete Bereich neben der Übersicht. Alle
 Einstellungen gelten für jedes Sprachpaar.
 

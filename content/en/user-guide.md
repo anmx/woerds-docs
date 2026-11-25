@@ -8,7 +8,7 @@ wörds works offline, needs no account and shows no ads. It comes with Italian f
 120 everyday words); more language packs can be added from a file or from GitHub, and you can make your own,
 also from photos of a word list.
 
-This guide describes wörds 2.2.3. The screenshots show the Terracotta color scheme; your app may use other colors.
+This guide describes wörds 2.3.0. The screenshots show the Terracotta color scheme; your app may use other colors.
 
 ## Getting started
 
@@ -23,8 +23,11 @@ The app has three areas, always reachable from the bar at the bottom (on tablets
 | Area | What it is for |
 |---|---|
 | **Library** | Browse the content and start a session |
-| **Progress** | Today's review and what you have learned so far |
-| **Settings** | Language, colors, pronunciation, daily review, language packs |
+| **Progress** | Your own progress: today's review, an open practice, difficult words, study plans |
+| **Statistics** | How well you know the cards, per pack and lesson, with charts |
+
+The **settings** (language, colors, pronunciation, daily review, language packs) sit behind the gear at the top right
+of each area.
 
 ## The library
 
@@ -280,11 +283,44 @@ review of them with one tap. When you are done for the day, it says so and opens
 
 ## Progress
 
-The **Progress** tab shows today's review, one row with its own button for each kind of content that has cards
-waiting, and, for each pack, how far you have got. Tap a pack to see the same
-figures per lesson; within a lesson you can show its details.
+The **Progress** tab is about you: what is waiting today and what you are working on. It shows today's review, one
+row with its own button for each kind of content that has cards waiting; on a day with nothing waiting and nothing studied
+yet, **Go to the library** takes you to the content.
 
-![Progress](../../images/en/12-progress.png) ![Progress of one pack](../../images/en/13-progress-pack.png)
+![Progress](../../images/en/12-progress.png)
+
+Below the review, Progress shows:
+
+- **Open practice**, while one is unfinished: how many cards it has left, **Continue** to go on with it, and **End**
+  to close it. Only one practice is open at a time: if you start another one (weak spots, today's new words again),
+  wörds asks whether to continue the open one or start the new one in its place.
+- **Practise articles**, with nouns in your packs (see [Practising articles](#practising-articles)).
+- **Difficult words**: words you forgot three times or more after you had known them. Tap the card to see them. From
+  the list you can **edit** a word (a word of an installed pack is edited in a copy of the pack, which keeps your
+  progress), or **reset** it to learn it from scratch. A word leaves the list once you remember it for three weeks.
+  In the library, the editor and on the answer side of a card, these words are marked **Difficult**.
+- **Coins**, in kid mode (see [Kid mode and coins](#kid-mode-and-coins)).
+- **Study plans**, if you have any: how many new cards each has left and when it will be done. Tap one to open it (see
+  [Study plans](#study-plans)).
+
+![Difficult words](../../images/en/26-difficult-words.png)
+
+## Statistics
+
+The **Statistics** tab shows the figures:
+
+- **Your week**: from the first day of a week, a recap of the week before – how many answers you gave, how many were
+  right compared with the week before that, and how many cards became consolidated. **✕** puts it away until next
+  week.
+- **Learning state in detail**: all cards of the language pair by how well you know them; tap it for the detailed
+  statistics below.
+- **Next 7 days**: how many cards are due each day, overdue ones counted today.
+- **Last 12 weeks**: a calendar of the days you studied; the darker a day, the more answers you gave. **Show as list**
+  spells both charts out as a table.
+- **Packs**: for each pack, how far you have got. Tap a pack to see the same figures per lesson; within a lesson you
+  can show its details. The **Direction** buttons above the packs show the figures for one direction or both.
+
+![Outlook and calendar](../../images/en/14-progress-insights.png) ![Progress of one pack](../../images/en/13-progress-pack.png)
 
 | Figure | Meaning |
 |---|---|
@@ -293,30 +329,7 @@ figures per lesson; within a lesson you can show its details.
 | **Due** | Cards that are due for review now |
 | **Accuracy** | Share of answers marked *Knew it* |
 
-The **Direction** buttons show the figures for one direction or both.
-
-Above the packs, Progress shows:
-
-- **Difficult words**: words you forgot three times or more after you had known them. Tap the card to see them. From
-  the list you can **edit** a word (a word of an installed pack is edited in a copy of the pack, which keeps your
-  progress), or **reset** it to learn it from scratch. A word leaves the list once you remember it for three weeks.
-  In the library, the editor and on the answer side of a card, these words are marked **Difficult**.
-- **Your week**: from the first day of a week, a recap of the week before – how many answers you gave, how many were
-  right compared with the week before that, and how many cards became consolidated. **✕** puts it away until next
-  week.
-- **Study plans**, if you have any: how many new cards each has left and when it will be done. Tap one to open it (see
-  [Study plans](#study-plans)).
-- **Learning state – statistics**: all cards of the language pair by how well you know them; tap it for the
-  [statistics](#statistics).
-- **Next 7 days**: how many cards are due each day, overdue ones counted today.
-- **Last 12 weeks**: a calendar of the days you studied; the darker a day, the more answers you gave. **Show as list**
-  spells both charts out as a table.
-
-![Outlook and calendar](../../images/en/14-progress-insights.png) ![Difficult words](../../images/en/26-difficult-words.png)
-
-## Statistics
-
-The statistics show how well you know the cards of the current language pair, and where it pays to practise. Each
+The detailed statistics show how well you know the cards of the current language pair, and where it pays to practise. Each
 card counts once per direction, since knowing *la casa* when you see it is not the same as saying it yourself. A card
 is in one of these stages:
 
@@ -328,7 +341,7 @@ is in one of these stages:
 | **secure** | Remembered for a week or longer |
 | **consolidated** | Remembered for three weeks or longer and known three times in a row, or marked **I know this**; the cards you marked yourself are named apart ("4 of them marked by you") |
 
-The statistics have three tabs:
+The detailed statistics have three tabs:
 
 - **Learning state**: all cards as one bar of stages, then each pack with its lessons. A pack also says when all its
   new cards will have been introduced at your daily limit. Under the packs, **Recognising and producing** compares
@@ -552,7 +565,8 @@ everything read from them. An import left for a day is deleted.
 
 ## Settings
 
-The settings open on an overview: each row shows how an area is set and opens it with a tap. On a tablet or an
+The gear at the top right of the library, Progress and Statistics opens the settings; the back arrow returns to
+where you were. The settings open on an overview: each row shows how an area is set and opens it with a tap. On a tablet or an
 unfolded foldable, the open area shows next to the overview. Every setting applies to all language pairs.
 
 ![Settings: the overview](../../images/en/20-settings.png) ![Settings: learning](../../images/en/21-settings-learning.png)
