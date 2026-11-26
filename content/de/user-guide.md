@@ -441,6 +441,9 @@ Wähle, woher die Karten kommen – jeweils mit der Zahl der Karten:
 - Die Quelle, für die du es geöffnet hast: ein Verb, eine Fehlerart oder die schwächsten Formen des
   Konjugationsrasters.
 
+Jede Richtung eines Wortes zählt als eigene Karte. Ein Wort, das in beiden Richtungen schwierig ist, sind also zwei
+Karten. Ist **Schwierig** gewählt, stehen beide Zahlen darunter, zum Beispiel „28 Wörter · 32 Karten“.
+
 Dann wählst du, wie viele Karten höchstens (10, 20 oder 40), die Richtung und ob du umdrehst oder eintippst. Die Karten,
 die du am ehesten vergessen hast, kommen zuerst. Die Sitzung läuft wie jede andere, und ihre Antworten zählen für deine
 Wiederholungen.

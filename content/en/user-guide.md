@@ -422,6 +422,9 @@ Choose where the cards come from – each with its number of cards:
 - **Slow to answer**: known, but only after eight seconds or more on average.
 - The source you opened it for: a verb, a kind of mistake or the weakest forms of the conjugation grid.
 
+A card counts once per direction, so a word that is difficult in both directions is two cards. With **Difficult**
+chosen, both numbers stand below the choices, such as "28 words · 32 cards".
+
 Then choose how many cards at most (10, 20 or 40), the direction and whether to flip or type. The cards you are least
 likely to remember come first. The session works like any other, and its answers count for your reviews.
 
