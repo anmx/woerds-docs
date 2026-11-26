@@ -328,12 +328,16 @@ direction (or both) and whether to flip or type. A card you have only ever answe
 in this one too; such cards count among today's new cards, and wörds says up front how many there are. The answers
 count for your reviews, like any practice; only one practice is open at a time (see [Progress](#progress)).
 
+![My progress with two lessons ticked](../../images/en/66-my-progress.png) ![Going over what you learned](../../images/en/68-go-over.png)
+
 **A lesson's page** shows its learned words with their stage in each direction; tap one for its details.
 **Go over the lesson** asks all of them, in every direction. Below it:
 
 - **Practise articles**, with the learned nouns of the lesson only (see [Practising articles](#practising-articles)).
 - **Conjugation**, with the learned verbs of the lesson that a verb pack of the language pair conjugates. Tap a verb to
   see all its forms; **Practise the forms** starts a session of those verbs in the verb pack.
+
+![A lesson's page](../../images/en/67-learned-lesson.png)
 
 In kid mode, going over what you have learned earns coins only for the cards that were due or shaky when it started,
 so asking secure words again and again earns nothing.

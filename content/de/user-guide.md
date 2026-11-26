@@ -344,12 +344,16 @@ kommt auch in dieser dran; solche Karten zählen zu den neuen Karten von heute, 
 sind. Die Antworten zählen wie bei jeder Übung für deine Wiederholungen; es ist immer nur eine Übung offen (siehe
 [Fortschritt](#fortschritt)).
 
+![Mein Fortschritt mit zwei angehakten Lektionen](../../images/de/66-my-progress.png) ![Gelerntes wiederholen](../../images/de/68-go-over.png)
+
 **Die Seite einer Lektion** zeigt ihre gelernten Wörter mit ihrer Stufe in jeder Richtung; ein Tipp öffnet die Details.
 **Lektion wiederholen** fragt sie alle ab, in jeder Richtung. Darunter:
 
 - **Artikel üben**, nur mit den gelernten Nomen der Lektion (siehe [Artikel üben](#artikel-üben)).
 - **Konjugation**, mit den gelernten Verben der Lektion, die ein Verbpaket des Sprachpaars konjugiert. Ein Tipp auf ein
   Verb zeigt alle seine Formen; **Formen üben** startet eine Sitzung mit diesen Verben im Verbpaket.
+
+![Die Seite einer Lektion](../../images/de/67-learned-lesson.png)
 
 Im Kindermodus gibt es beim Wiederholen des Gelernten nur für die Karten Coins, die zu Beginn fällig oder wackelig
 waren; sichere Wörter immer wieder abzufragen bringt also nichts ein.
