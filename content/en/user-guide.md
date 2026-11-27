@@ -330,12 +330,16 @@ count for your reviews, like any practice; only one practice is open at a time (
 
 ![My progress with two lessons ticked](../../images/en/66-my-progress.png) ![Going over what you learned](../../images/en/68-go-over.png)
 
-**A lesson's page** shows its learned words with their stage in each direction; tap one for its details.
-**Go over the lesson** asks all of them, in every direction. Below it:
+**A lesson's page** has two tabs when the lesson has learned verbs that a verb pack of the language pair conjugates;
+otherwise only the first:
 
-- **Practise articles**, with the learned nouns of the lesson only (see [Practising articles](#practising-articles)).
-- **Conjugation**, with the learned verbs of the lesson that a verb pack of the language pair conjugates. Tap a verb to
-  see all its forms; **Practise the forms** starts a session of those verbs in the verb pack.
+- **Words** lists all learned words of the lesson, verbs included, with their stage in each direction; tap one for its
+  details. Above them, **Go over the lesson** asks all of them, in every direction, and **Practise articles** practises
+  the learned nouns of the lesson only (see [Practising articles](#practising-articles)).
+- **Verbs** lists the learned verbs. Tap a verb to see all its forms; **Practise the forms** starts a session of those
+  verbs in the verb pack.
+
+Each tab keeps its place in the list, also when you open a word or a verb and go back.
 
 ![A lesson's page](../../images/en/67-learned-lesson.png)
 

@@ -346,12 +346,16 @@ sind. Die Antworten zählen wie bei jeder Übung für deine Wiederholungen; es i
 
 ![Mein Fortschritt mit zwei angehakten Lektionen](../../images/de/66-my-progress.png) ![Gelerntes wiederholen](../../images/de/68-go-over.png)
 
-**Die Seite einer Lektion** zeigt ihre gelernten Wörter mit ihrer Stufe in jeder Richtung; ein Tipp öffnet die Details.
-**Lektion wiederholen** fragt sie alle ab, in jeder Richtung. Darunter:
+**Die Seite einer Lektion** hat zwei Tabs, wenn die Lektion gelernte Verben hat, die ein Verbpaket des Sprachpaars
+konjugiert; sonst nur den ersten:
 
-- **Artikel üben**, nur mit den gelernten Nomen der Lektion (siehe [Artikel üben](#artikel-üben)).
-- **Konjugation**, mit den gelernten Verben der Lektion, die ein Verbpaket des Sprachpaars konjugiert. Ein Tipp auf ein
-  Verb zeigt alle seine Formen; **Formen üben** startet eine Sitzung mit diesen Verben im Verbpaket.
+- **Wörter** zeigt alle gelernten Wörter der Lektion, auch die Verben, mit ihrer Stufe in jeder Richtung; ein Tipp
+  öffnet die Details. Darüber fragt **Lektion wiederholen** sie alle ab, in jeder Richtung, und **Artikel üben** übt
+  nur die gelernten Nomen der Lektion (siehe [Artikel üben](#artikel-üben)).
+- **Verben** zeigt die gelernten Verben. Ein Tipp auf ein Verb zeigt alle seine Formen; **Formen üben** startet eine
+  Sitzung mit diesen Verben im Verbpaket.
+
+Jeder Tab behält seine Stelle in der Liste, auch wenn du ein Wort oder ein Verb öffnest und zurückgehst.
 
 ![Die Seite einer Lektion](../../images/de/67-learned-lesson.png)
 
