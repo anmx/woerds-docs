@@ -414,6 +414,16 @@
       "description": "An animated PNG (APNG, acTL chunk)."
     },
     {
+      "path": "invalid/files-image-animated-late",
+      "stage": "read",
+      "valid": false,
+      "errors": [
+        "files.image-animated"
+      ],
+      "warnings": [],
+      "description": "An animated PNG whose acTL chunk follows 100 other chunks: a reader must look at every chunk before the image data."
+    },
+    {
       "path": "invalid/files-image-dimensions",
       "stage": "read",
       "valid": false,
