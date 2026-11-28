@@ -337,7 +337,8 @@ otherwise only the first:
   details. Above them, **Go over the lesson** asks all of them, in every direction, and **Practise articles** practises
   the learned nouns of the lesson only (see [Practising articles](#practising-articles)).
 - **Verbs** lists the learned verbs. Tap a verb to see all its forms; **Practise the forms** starts a session of those
-  verbs in the verb pack.
+  verbs in the verb pack. To practise only some, tick them: a bar appears at the bottom, and its **Practise these**
+  practises only the ticked verbs.
 
 Each tab keeps its place in the list, also when you open a word or a verb and go back.
 

@@ -353,7 +353,8 @@ konjugiert; sonst nur den ersten:
   öffnet die Details. Darüber fragt **Lektion wiederholen** sie alle ab, in jeder Richtung, und **Artikel üben** übt
   nur die gelernten Nomen der Lektion (siehe [Artikel üben](#artikel-üben)).
 - **Verben** zeigt die gelernten Verben. Ein Tipp auf ein Verb zeigt alle seine Formen; **Formen üben** startet eine
-  Sitzung mit diesen Verben im Verbpaket.
+  Sitzung mit diesen Verben im Verbpaket. Willst du nur einige üben, hake sie an: Unten erscheint eine Leiste, deren
+  **Diese üben** nur die angehakten Verben übt.
 
 Jeder Tab behält seine Stelle in der Liste, auch wenn du ein Wort oder ein Verb öffnest und zurückgehst.
 
