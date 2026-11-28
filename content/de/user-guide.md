@@ -8,101 +8,240 @@ wörds funktioniert offline, braucht kein Konto und zeigt keine Werbung. Mitgeli
 Deutschsprachige (Verben A1 und 120 Wörter des Alltags); weitere Sprachpakete lassen sich aus einer Datei oder von
 GitHub hinzufügen, und du kannst eigene erstellen, auch aus Fotos einer Wortliste.
 
-Dieses Handbuch beschreibt wörds 2.7.0. Die Bildschirmfotos zeigen das Farbschema Terrakotta; deine App kann
+Dieses Handbuch beschreibt wörds 3.0.0. Die Bildschirmfotos zeigen das Farbschema Terrakotta; deine App kann
 andere Farben haben.
 
 ## Erste Schritte
 
 Beim ersten Start installiert wörds die mitgelieferten Inhalte und zeigt, was du lernst; bei mehreren Sprachpaaren
 wählst du eines. Tippe auf **Los geht's**. Weitere Sprachpaare kannst du später installieren und jederzeit wechseln.
+wörds öffnet sich mit **Heute**, und dort wartet deine erste Lektion: Tippe auf **Lektion lernen**, um anzufangen.
 Deine ersten drei Karten erklären, was zu tun ist: an die Antwort denken, aufdecken und ehrlich bewerten.
 
-![Der Willkommensbildschirm](../../images/de/01-onboarding.png)
+![Der Willkommensbildschirm](../../images/de/01-onboarding.png) ![Heute vor der ersten Lektion](../../images/de/35-today-first.png)
 
-Die App hat drei Bereiche, die du immer über die Leiste unten erreichst (auf Tablets: an der Seite):
+Die App hat drei Tabs, die du immer über die Leiste unten erreichst (auf Tablets: an der Seite):
 
-| Bereich | Wofür |
+| Tab | Wofür |
 |---|---|
-| **Bibliothek** | Inhalte ansehen und eine Sitzung starten |
-| **Fortschritt** | Dein eigener Fortschritt: heutige Wiederholung, Gelerntes nach Lektionen, schwierige Wörter, Lernpläne |
-| **Statistik** | Wie gut du die Karten kannst, pro Paket und Lektion, mit Diagrammen |
+| **Heute** | Was jetzt dran ist: offene Sitzungen, die heutige Wiederholung, gezieltes Üben und deine Lernpläne |
+| **Bibliothek** | Alle Inhalte des Sprachpaars: Pakete, Lektionen und ihre Wörter; hier startest du eine Lektion |
+| **Fortschritt** | Wie dein Lernen läuft: die letzte Woche, die Stufen deiner Karten, die nächsten Tage, die Statistik im Detail |
 
-Die **Einstellungen** (Sprache, Farben, Aussprache, tägliche Wiederholung, Sprachpakete) liegen hinter dem Zahnrad
-oben rechts in jedem Bereich.
+Die App startet immer mit Heute. **Zurück** führt aus der Bibliothek und dem Fortschritt nach Heute. Der Tab **Heute**
+zeigt eine Zahl mit den Wörtern, die heute warten. Die **Einstellungen** (Sprache, Farben, Aussprache, Lernen,
+Sprachpakete) liegen hinter dem Zahnrad oben rechts in jedem Tab.
 
-## Die Bibliothek
+**Wörter und Formen.** Überall, wo du entscheidest, wie viel du lernst, zählt wörds in **Wörtern**; bei Verben zählt
+jede **Form** (eine Person in einer Zeit), denn jede Form wird für sich abgefragt. Ein Wort, das du in beide Richtungen
+lernst, bleibt ein Wort. Nur die [Statistik im Detail](#statistik-im-detail) zählt Karten, eine pro Richtung, und sagt
+das auch.
 
-Die Bibliothek zeigt alles, was du im aktuellen Sprachpaar lernen kannst. Mit den Chips oben wechselst du zwischen
-den installierten Paketen, zum Beispiel *Wortschatz* (Vokabeln) und *Verben* (Konjugation); Pakete mit Vokabeln
-stehen vorn, und die Bibliothek öffnet sich mit ihnen. Jedes Paket ist in
-Lektionen gegliedert, jede Lektion in Einträge: ein Verb mit all seinen Formen oder ein Wort.
+## Heute
 
-![Die Bibliothek mit der heutigen Wiederholung](../../images/de/08-library.png) ![Angehakte Nomen mit dem Knopf für ihre Artikel](../../images/de/09-library-articles.png)
+Heute beantwortet eine Frage: Was mache ich jetzt? Von oben nach unten zeigt es:
 
-- **Suchen** findet Wörter und Verbformen im ausgewählten Paket.
-- Eine zweite Reihe Chips erscheint, wenn ein Paket mehrere Arten von Inhalten hat: *Wortschatz* und
-  *Verbkonjugation*. Unter *Wortschatz* steht **Artikel üben** unter dem Hauptknopf, sobald das Paket mindestens fünf
-  Nomen mit Artikel hat. Die Bibliothek merkt sich die letzte Wahl
-  pro Paket, und beim nächsten Öffnen zeigt wörds das zuletzt genutzte Paket an der Stelle, an der du warst.
-- Der **Knopf unter den Chips** folgt dieser Wahl: **… fortsetzen**, solange eine Sitzung davon offen ist (sie geht
-  genau dort weiter, wo du aufgehört hast), sonst **Heute lernen**: die fälligen Wiederholungen und neue Karten bis zu
-  deinem Tageslimit (mit einem [Lernplan](#lernpläne) dessen Portion), oder **Artikel üben** (siehe
-  [Artikel üben](#artikel-üben)). Bringt die heutige Wiederholung keine neuen Karten mehr, erscheint darunter **20
-  weitere neue Karten lernen**; ist das Tageslimit erreicht, sagt wörds vorher, dass mehr neue Karten mehr
-  Wiederholungen in den nächsten Tagen bedeuten. Das **Stopp**-Quadrat neben **… fortsetzen** verwirft die offene Sitzung, nachdem du bestätigt hast: Sie lässt sich nicht mehr fortsetzen, und deine bisherigen Antworten bleiben gespeichert.
-- **Heutige Wiederholung** hat nur dann eine eigene Karte, wenn eine Lektionssitzung des Chips offen ist, denn der
-  Knopf setzt dann diese Sitzung fort (siehe [Heutige Wiederholung](#heutige-wiederholung)).
-- Lektionen sind anfangs **zugeklappt**: Tippe auf den Namen einer Lektion, um sie auf- oder zuzuklappen. wörds merkt
-  sich, welche Lektionen du offen gelassen hast. Eine Suche klappt alle Lektionen mit Treffern auf.
-- Die **▶-Taste** neben einer Lektion startet die ganze Lektion, ob auf- oder zugeklappt, mit der zuletzt gewählten
-  Einrichtung. Halte sie gedrückt, um vorher zu wählen (**Mit Optionen starten**); beim allerersten Mal öffnet sich die
-  Einrichtung ohnehin.
-- **Lernplan erstellen** unter dem Knopf plant das gewählte Paket und den Chip über die nächsten Wochen; siehe
-  [Lernpläne](#lernpläne).
-- Sind zwei oder mehr Sprachpaare installiert, tippst du auf das Sprachpaar unter dem Titel, um zu wechseln.
-- Das **Paket-Symbol** oben rechts öffnet die [Sprachpakete](#sprachpakete).
+![Heute mit der heutigen Wiederholung](../../images/de/36-today.png) ![Für heute geschafft](../../images/de/37-today-done.png)
 
-Willst du nur einige Einträge lernen, hakst du sie an. **Alle auswählen** hakt eine ganze Lektion an;
-**Leeren** oben hebt die Auswahl auf. Die Taste unten zeigt, wie viele Einträge du gewählt hast, und startet sie mit
-deiner letzten Einrichtung; die kleine Taste daneben startet sie mit Optionen.
+- **Offene Sitzungen.** Jede Sitzung, die du vor ihrer letzten Karte verlassen hast, hat eine Zeile: *Offene Sitzung*
+  über ihrem Namen (das Paket einer Lektion, *Heutige Wiederholung* oder *Übung*), wie viele Wörter sie (noch) hat,
+  **Weiter** und **✕**. **✕** verwirft sie, nachdem du bestätigt hast: Sie lässt sich nicht mehr fortsetzen, und deine
+  bisherigen Antworten bleiben gespeichert. Pro Paket und Art von Inhalt bleibt eine Sitzung offen, dazu eine Übung;
+  Heute zeigt sie alle.
+- **Heutige Wiederholung.** Die Karte *Heute dran* zeigt, wie viele Wörter und Formen heute warten (zum Beispiel
+  *12 Wörter und Formen*), wie viele davon fällig und wie viele neu sind und wie lange es etwa dauert. **Heute lernen**
+  startet sie; ist sie begonnen, heißt der Knopf **Heutige Wiederholung fortsetzen**. Siehe
+  [So funktioniert die heutige Wiederholung](#so-funktioniert-die-heutige-wiederholung).
+  - Bei mehr als einer Art von Inhalt steht über dem Knopf eine Zeile für jede, etwa **Nur Wortschatz** und **Nur
+    Verbkonjugation**, mit *Fällig: 8 · bis zu 4 neu*. Ein Tipp auf eine Zeile lernt nur diese Art. Die Zeilen sind
+    Möglichkeiten, keine Teile der Summe: Wie die Zeile darunter sagt, teilen sich neue Wörter und Formen dein
+    Tageslimit.
+  - **+ 10 weitere neue Wörter** (dein Tageslimit) startet eine Übung mit so vielen neuen Wörtern über die heutige
+    Wiederholung hinaus. Über dein Tageslimit hinaus fragt wörds vorher: Mehr neue Wörter heute bedeuten mehr
+    Wiederholungen in den nächsten Tagen. **10 weitere lernen** legt los, mit **Abbrechen** warten sie bis morgen.
+- **Für heute geschafft**, sobald nichts mehr wartet und du heute gelernt hast, mit der Zahl der heute geübten Wörter.
+  **Heutige neue Wörter nochmal üben** geht die Wörter, die du heute zum ersten Mal gelernt hast, über alle Pakete noch
+  einmal durch. **+ 10 weitere neue Wörter** steht auch hier.
+- **Gerade nichts fällig**, an einem Tag, an dem nichts fällig ist und du noch nicht gelernt hast. **Zur Bibliothek**
+  führt zu neuen Inhalten.
+- **Fang an**, bevor du im Sprachpaar etwas gelernt hast: die erste Lektion mit ihrem Paket, wie viele Wörter sie
+  bringt (so viele wie dein Tageslimit) und wie lange es etwa dauert. **Lektion lernen** startet sie sofort; **Andere
+  Lektion wählen** öffnet die Bibliothek.
+- **Gezielt üben**: **Schwierige Wörter**, **Artikel**, **Verbformen** und **Selbst zusammenstellen**; siehe
+  [Gezielt üben](#gezielt-üben). Eine Zeile erscheint erst, wenn sie etwas hat: schwierige Wörter, sobald es welche
+  gibt, Artikel, sobald die Pakete mindestens fünf Nomen mit Artikel haben, Verbformen, sobald du einige beantwortet
+  hast.
+- **Lernpläne**: jeder Plan mit der Zahl der neuen Wörter, die er noch hat, und wann er fertig ist, oder *Pausiert*.
+  Ein Tipp darauf ändert, pausiert oder löscht ihn. **Lernplan anlegen** plant das erste Paket und die erste Art von
+  Inhalt, die noch keinen Plan haben; hat jede einen, fehlt der Knopf. Siehe [Lernpläne](#lernpläne).
+- **Coins**, im Kindermodus, mit **Einlösen** (siehe [Kindermodus und Coins](#kindermodus-und-coins)).
 
-Pro Paket und Art bleibt eine Sitzung offen. Startest du eine Lektion, während davon noch eine Sitzung offen ist, fragt
-wörds zuerst: die offene **Fortsetzen**, **Neu beginnen** (bei einer anderen Lektion **Trotzdem starten**) oder
-**Abbrechen**. Deine bisherigen Antworten sind so oder so gespeichert.
+Auf einem breiten Bildschirm hat Heute zwei Spalten: links die offenen Sitzungen und die heutige Wiederholung, rechts
+das gezielte Üben und die Lernpläne.
 
-![Zwei Verben ausgewählt](../../images/de/02-library-selection.png) ![Sprachpaar wechseln](../../images/de/15-pair-switcher.png)
+Startest du eine Übung, während eine andere Übung offen ist, fragt wörds zuerst: Mit **Weiter** setzt du die offene fort, mit
+**Neu beginnen** tritt die neue an ihre Stelle. Deine bisherigen Antworten bleiben so oder so gespeichert.
+
+## So funktioniert die heutige Wiederholung
+
+wörds arbeitet mit *verteilter Wiederholung*: Eine Karte, die du gut kannst, kommt erst nach langer Pause wieder,
+eine schwierige bald. Dahinter steckt FSRS, ein modernes Planungsverfahren, das für jede Karte schätzt, wie
+wahrscheinlich du sie noch weißt.
+
+Jeden Tag stellt wörds die **heutige Wiederholung** für das ganze Sprachpaar zusammen:
+
+- fällige Wörter, zuerst die, die du am ehesten vergisst, und
+- einige **neue Wörter** aus Paketen, mit denen du schon angefangen hast: 10 am Tag, wenn du unter
+  [Einstellungen](#lernen) → **Neue Wörter pro Tag** nichts änderst. Bei Verben zählt jede Form. Ein neues Wort
+  kommt in jeder Richtung, die sein Paket abfragt.
+
+Mit einem [Lernplan](#lernpläne) bestimmt der Plan, welche und wie viele neue Wörter kommen. Lange Wiederholungen sind
+in Runden zu 20 Karten aufgeteilt. Eine unterbrochene Wiederholung wartet auf Heute und lässt sich am selben Tag
+fortsetzen. Ein Lerntag beginnt um 4 Uhr morgens, damit eine Sitzung spät am Abend noch zu diesem Tag zählt. Das
+Artikeltraining hat keine eigene Wiederholung.
+
+Jede Antwort fließt in deinen Plan ein: in einer Lektion, in einer Übung und in der Wiederholung gleichermaßen.
 
 ## Lernpläne
 
 Ein Lernplan verteilt ein Paket über die Wochen, sodass jeder Tag eine Portion hat, die du schaffen kannst. Es gibt einen
-Plan pro Paket und Chip (*Wortschatz*, *Verbkonjugation*); mehrere können nebeneinander laufen. Artikel haben keinen Plan.
+Plan pro Paket und Art von Inhalt (*Wortschatz*, *Verbkonjugation*); mehrere können nebeneinander laufen. Artikel haben
+keinen Plan.
 
-Tippe in der Bibliothek auf **Lernplan erstellen** oder bei den Karten einer Lektion auf **Plan**:
+Du legst einen mit **Lernplan anlegen** auf Heute an, mit **Lernplan erstellen** in der Bibliothek (für das dort gewählte
+Paket und die Art von Inhalt) oder mit **Lernplan mit dieser Lektion anlegen**, wenn du eine Lektion mit Optionen
+startest. Der Plan hat drei Schritte:
 
-1. **Was**: Wähle die Lektionen und ihre Reihenfolge. Eine Karte ist eine Frage, ein Wort in beide Richtungen sind also
-   zwei Karten.
-2. **Wie schnell**: Wähle deine Zeit pro Tag, die Karten pro Tag oder ein Datum, bis zu dem du fertig sein willst, und
-   deine Lerntage.
+1. **Was möchtest du lernen?** Wähle die Lektionen und ihre Reihenfolge. Der Schritt sagt, was gezählt wird: Wörter
+   oder jede Form eines Verbs, und ob jedes in beide Richtungen kommt. Ist in den gewählten Lektionen schon alles
+   gelernt, sagt er das.
+2. **Wie schnell?** Wähle die **Zeit pro Tag**, die **Wörter pro Tag** oder ein Datum, bis zu dem du fertig sein willst
+   (**Fertig bis**), und deine **Lerntage**.
 3. **Dein Plan**: wörds zeigt, wann du fertig bist, wie lange der vollste Tag jeder Woche dauert und wann welche Lektion
    beginnt, und nennt den Plan **Realistisch**, **Sportlich** oder **Zu viel**. Dabei zählt deine Zeit und auch, wie viele
-   neue Karten du durchhalten kannst, denn jede neue Karte kommt immer wieder. Das sind Schätzungen: Wie viel du behältst,
-   verändert die Wiederholungen.
+   neue Wörter du durchhalten kannst, denn jedes neue Wort kommt monatelang wieder. Reicht deine Zeit vorerst, die
+   Wiederholungen werden später aber mehr, sagt der Plan das. Das sind Schätzungen: Wie viel du behältst, verändert die
+   Wiederholungen. **Plan speichern** startet ihn.
 
-Brauchen deine Pläne zusammen mehr als dein Tageslimit für neue Karten, bietet der letzte Schritt an, es anzuheben. Der Schalter ist zunächst aus: Ohne ihn bekommt der Plan nur, was das Limit erlaubt, und die Vorschau zeigt das spätere Enddatum.
+![Ein Lernplan vor dem Speichern](../../images/de/46-plan-preview.png)
 
-Mit einem Plan zeigt der Knopf in der Bibliothek, was heute dran ist:
+Brauchen deine Pläne zusammen mehr als dein Tageslimit für neue Wörter, bietet der letzte Schritt an, es anzuheben. Der
+Schalter ist zunächst aus: Ohne ihn bekommt der Plan nur, was das Limit erlaubt, und die Vorschau zeigt das spätere
+Enddatum.
 
-- **Heute lernen**: die neuen Karten und Wiederholungen von heute in einer Sitzung.
-- **Heute frei**: An einem Tag, der kein Lerntag ist, kommen keine neuen Karten; Wiederholungen bleiben möglich, wenn du
-  möchtest.
-- **Du hast das Tagesziel erreicht!**: Die Tagesportion ist erledigt. Mit **Heutige neue Wörter nochmal üben** gehst du die heute neu gelernten Karten noch einmal durch.
+Mit einem Plan bringt die heutige Wiederholung die Portion neuer Wörter des Plans. An einem Tag, der kein Lerntag ist,
+kommen keine neuen Wörter; Wiederholungen bleiben möglich. Lässt du einen Tag aus, staut sich nichts: Die Portion
+bleibt gleich, das Enddatum rückt nach hinten. Ist ein gewähltes Datum nicht mehr erreichbar, sagt der Plan das, und du
+entscheidest, ob du schneller lernst oder ein neues Datum wählst. Wörter, die du in einer Lektion lernst, zählen für
+den Plan mit.
 
-Lässt du einen Tag aus, staut sich nichts: Die Portion bleibt gleich, das Enddatum rückt nach hinten. Ist ein gewähltes
-Datum nicht mehr erreichbar, sagt der Plan das, und du entscheidest, ob du schneller lernst oder ein neues Datum wählst.
-Karten, die du in einer Lektion lernst, zählen für den Plan mit.
+Tippe auf einen Plan auf Heute oder auf die Plan-Zeile in der Bibliothek, um **Plan ändern**, **Pausieren** oder
+**Plan löschen** zu wählen. Pausieren stoppt neue Wörter, Wiederholungen laufen weiter; beim Löschen bleibt, was du
+gelernt hast.
 
-Tippe auf die Zeile unter dem Knopf oder auf den Plan im Fortschritt, um ihn zu ändern, zu pausieren oder zu löschen.
-Pausieren stoppt neue Karten, Wiederholungen laufen weiter; beim Löschen bleibt, was du gelernt hast.
+## Gezielt üben
+
+**Gezielt üben** startet eine Sitzung nur mit den Wörtern, die es nötig haben. Du öffnest es auf Heute (**Schwierige
+Wörter**, **Verbformen** oder **Selbst zusammenstellen**), mit **Gezielt üben** unten in der Statistik im Detail, mit
+**Diese üben** in der Liste der schwierigen Wörter oder mit einem Tipp auf ein Verb, eine Fehlerart oder **Schwächste
+Formen üben** in der Statistik im Detail.
+
+![Gezielt üben](../../images/de/63-targeted-practice.png) ![Schwierige Wörter](../../images/de/26-difficult-words.png)
+
+Unter **Wörter** wählst du, woher sie kommen – jeweils mit der Zahl der Wörter:
+
+- **Wackelig**: zuletzt nicht gewusst oder inzwischen wohl vergessen.
+- **Zuletzt falsch**: in den letzten sieben Tagen falsch beantwortet.
+- **Schwierig**: Wörter, die du dreimal oder öfter vergessen hast, nachdem du sie schon konntest.
+- **Zögerlich**: gewusst, aber im Schnitt erst nach acht Sekunden oder mehr.
+- **Schwächste Formen**: die Verbformen, die dir am seltensten gelingen (mit Verb-Paketen).
+- **Gelernt, nicht fällig**: Wörter, die du gelernt hast, um sie schon vor ihrer Fälligkeit zu üben.
+- Die Quelle, für die du es geöffnet hast: ein Verb oder eine Fehlerart (*Tippfehler*, *Akzente*, *Artikel*, *Falsch
+  getippt*).
+
+Dann wählst du, wie viele Wörter höchstens (**Höchstens** 10, 20 oder 40), die **Richtung** (eine der beiden oder
+**Gemischt**) und die **Antwort**: **Umdrehen** oder **Eintippen**. Das Blatt zeigt, wie viele Wörter das sind und wie
+lange es etwa dauert; tippe auf **Starten**. Die Wörter, die du am ehesten vergessen hast, kommen zuerst. Die Sitzung
+läuft wie jede andere, und ihre Antworten zählen für deine Wiederholungen.
+
+**Die schwierigen Wörter.** Ist **Schwierig** gewählt, öffnet **Liste der schwierigen Wörter ansehen** sie. Im Menü (⋮)
+eines Worts kannst du es **Bearbeiten** (ein Wort eines installierten Pakets bearbeitest du in einer Kopie des Pakets,
+die deinen Fortschritt übernimmt) oder seinen **Fortschritt zurücksetzen**, um es von vorn zu lernen. Ein Wort
+verschwindet aus der Liste, sobald du es drei Wochen lang behältst. In der Bibliothek, im Editor und auf der
+Antwortseite einer Karte sind diese Wörter als **Schwierig** markiert.
+
+## Artikel üben
+
+**Artikel üben** fragt nur nach dem Artikel von Nomen: *casa* – heißt es *il*, *lo*, *la* oder *l'*? Du startest es mit
+**Artikel** auf Heute (alle Pakete des Sprachpaars), mit **Artikel üben** in der Bibliothek unter *Wortschatz* (das
+gewählte Paket) oder auf der Seite einer Lektion (die Nomen dieser Lektion), sobald es mindestens fünf Nomen mit ihrem
+Artikel gibt. Willst du nur einige Nomen üben, wähle sie in der Bibliothek aus: Der kleine Knopf mit dem
+Artikel-Zeichen fragt nur die angehakten Nomen und überspringt andere Wörter.
+
+![Artikel üben](../../images/de/27-articles.png)
+
+Eine Runde hat bis zu 20 Nomen. Nach einer richtigen Antwort folgt das nächste Nomen von selbst; nach einer falschen
+zeigt wörds den richtigen Artikel, bis du auf **Weiter** tippst, und fragt das Nomen am Ende der Runde noch einmal. Die
+Nomen einer Runde kommen in gemischter Reihenfolge, und die nächste Runde enthält die Nomen, die falsch waren.
+
+Das Artikeltraining ändert weder deinen Plan noch die heutige Wiederholung, aber seine Antworten zählen im Kalender.
+
+## Erinnerung und Widget
+
+**Einstellungen → Lernen → Tägliche Erinnerung** schickt zur gewählten Uhrzeit eine Benachrichtigung
+(19:00 Uhr, wenn du nichts änderst), aber nur an Tagen, an denen die heutige Wiederholung noch Wörter für dich hat.
+Beim Einschalten fragt sie nach der Erlaubnis für Benachrichtigungen; die Benachrichtigung nennt keine Wörter. Ein Tipp
+darauf startet die heutige Wiederholung.
+
+Das Widget **Heutige Wiederholung** für den Startbildschirm zeigt, wie viele Wörter in der heutigen Wiederholung
+warten, und startet sie mit einem Tipp. Wenn du für heute fertig bist, sagt es das und öffnet Heute. Es übernimmt die
+Farben der App.
+
+## Die Bibliothek
+
+Die Bibliothek zeigt alles, was du im aktuellen Sprachpaar lernen kannst. Jedes Paket ist in Lektionen gegliedert, jede
+Lektion in Einträge: ein Wort oder ein Verb mit all seinen Formen.
+
+![Die Bibliothek](../../images/de/08-library.png) ![Einträge auswählen](../../images/de/02-library-selection.png)
+
+- **Suchen** findet Wörter und Verbformen im ausgewählten Paket.
+- Mit den **Chips** oben wechselst du zwischen den installierten Paketen, zum Beispiel *Wortschatz* und *Verben*; einen
+  Namen, den alle Pakete teilen, lassen sie weg. Pakete mit Vokabeln stehen vorn. Eine zweite Reihe Chips erscheint,
+  wenn ein Paket mehrere Arten von Inhalten hat: *Wortschatz* und *Verbkonjugation*. Die Bibliothek merkt sich die
+  letzte Wahl pro Paket und zeigt das zuletzt genutzte Paket an der Stelle, an der du warst.
+- **Artikel üben** mit der Zahl der Nomen steht unter den Chips für den Wortschatz (siehe [Artikel üben](#artikel-üben)).
+- Die **Plan-Zeile** darunter sagt **Lernplan erstellen** oder, wie der Plan des gewählten Pakets und Chips steht
+  (*Lernplan: noch 40 neue Wörter, fertig am …*). Siehe [Lernpläne](#lernpläne).
+- **Lektionen** sind anfangs zugeklappt: Tippe auf den Namen einer Lektion, um sie auf- oder zuzuklappen. wörds merkt
+  sich, welche Lektionen du offen gelassen hast. Eine Suche klappt alle Lektionen mit Treffern auf. Unter dem Namen
+  steht, wie viele Wörter (oder Verben) die Lektion hat.
+- Jede Lektion hat einen geteilten Knopf. **Lernen** startet die ganze Lektion, ob auf- oder zugeklappt, mit der
+  zuletzt gewählten Einrichtung; mit der kleineren Hälfte daneben wählst du die Einrichtung vorher. Beim allerersten
+  Mal öffnet sich die Einrichtung ohnehin.
+- Sobald du in einer Lektion etwas beantwortet hast, steht unter ihrem Namen eine Zeile wie *3 von 20 Wörtern gelernt*,
+  mit einem Balken der [Stufen](#fortschritt) ihrer Wörter. Bei Verben zählt sie Formen (*12 von 96 Formen gelernt*).
+  Ein Tipp auf die Zeile öffnet die [Seite der Lektion](#die-seite-einer-lektion).
+- Sind zwei oder mehr Sprachpaare installiert, tippst du auf das Sprachpaar unter dem Titel, um zu wechseln.
+- Das **Paket-Symbol** oben rechts öffnet die [Sprachpakete](#sprachpakete).
+
+**Einträge auswählen.** Willst du nur einige Einträge lernen, tippe oben auf **Auswählen** oder halte einen Eintrag
+gedrückt. Haken erscheinen, die obere Leiste zeigt, wie viele du gewählt hast, und **Alle auswählen** im Kopf einer
+Lektion hakt die ganze Lektion an. Der Knopf unten (*3 Wörter lernen*) startet sie mit deiner letzten Einrichtung; der
+kleine Knopf daneben startet sie mit Optionen. **✕** in der oberen Leiste oder Zurück beendet die Auswahl und entfernt
+die Haken.
+
+Pro Paket und Art von Inhalt bleibt eine Sitzung offen. Startest du eine Lektion, während davon noch eine Sitzung offen
+ist, fragt wörds zuerst: die offene **Fortsetzen**, **Neu beginnen** (bei einer anderen Lektion **Trotzdem starten**)
+oder **Abbrechen**. Deine bisherigen Antworten sind so oder so gespeichert.
+
+### Die Seite einer Lektion
+
+Die Seite einer Lektion zeigt, was du in ihr gelernt hast: *Gelernt: 12 Wörter*. **Lektion lernen** öffnet die
+Einrichtung für die ganze Lektion, wie die Optionen des geteilten Knopfs. **Artikel üben** übt die Nomen der Lektion.
+Darunter steht jedes gelernte Wort mit seiner Stufe in jeder Richtung; ein Tipp öffnet seine
+[Details](#die-details-einer-karte).
+
+![Die Seite einer Lektion](../../images/de/67-learned-lesson.png)
 
 ## Eine Sitzung starten
 
@@ -111,21 +250,21 @@ sich deine Wahl pro Sprachpaar und startet die nächsten Lektionen damit:
 
 ![Sitzung einrichten](../../images/de/03-session-setup.png)
 
-- **Richtung**: von deiner Sprache in die Lernsprache (*Deutsch → Italienisch*: du siehst „ich bin" und sagst
-  „io sono"), umgekehrt oder **Beide**.
-- **Reihenfolge** (nur bei *Beide*, unter **Weitere Optionen**): **nacheinander** fragt erst alle Karten in der einen Richtung ab, dann alle in der
-  anderen. **abwechselnd** fragt jede Karte gleich danach in der anderen Richtung ab.
+- **Richtung**: von deiner Sprache in die Lernsprache (*DE → IT*: du siehst „ich bin" und sagst „io sono"),
+  umgekehrt oder **Beide**.
+- **Reihenfolge** (nur bei *Beide*, unter **Weitere Optionen**): **nacheinander** fragt erst alle Karten in der einen
+  Richtung ab, dann alle in der anderen. **abwechselnd** fragt jede Karte gleich danach in der anderen Richtung ab.
 - **Zeiten** (nur bei Verben): welche Zeitformen du üben willst.
 - **Antwort**: die Karte **Umdrehen** und dich selbst bewerten, oder die Antwort **Eintippen** (siehe
   [Die Antwort eintippen](#die-antwort-eintippen)). wörds merkt sich deine Wahl für jedes Sprachpaar.
-
 - **Gefestigte Karten auch abfragen** erscheint, wenn einige der gewählten Karten *gefestigt* sind: Du weißt sie seit
-  Wochen sicher oder hast sie mit **Kann ich** markiert. Eine Sitzung aus der Bibliothek lässt sie aus, bis auf
-  wenige, die ab und an drankommen; die heutige Wiederholung fragt sie weiter ab, wenn sie fällig sind. Mit dem
-  Schalter übst du dieses eine Mal alle. Wie viele ausgelassen werden, legst du unter
-  [Einstellungen](#erweitert) → **Gefestigte Karten in Lektionen** fest.
+  Wochen sicher oder hast sie mit **Kann ich** markiert. Eine Lektionssitzung lässt sie aus, bis auf wenige, die ab und
+  an drankommen; die heutige Wiederholung fragt sie weiter ab, wenn sie fällig sind. Mit dem Schalter übst du dieses
+  eine Mal alle. Wie viele ausgelassen werden, legst du unter [Einstellungen](#erweitert) → **Gefestigte Karten in
+  Lektionen** fest.
 
-Das Blatt zeigt, wie viele Karten das sind und wie lange es ungefähr dauert. Tippe auf **Starten**.
+Das Blatt zeigt, wie viele Wörter (oder Verben) das sind und wie lange es ungefähr dauert. Tippe auf **Starten**.
+Startest du eine Lektion, bietet das Blatt außerdem **Lernplan mit dieser Lektion anlegen** an.
 
 ## Mit einer Karte lernen
 
@@ -158,13 +297,13 @@ Außerdem auf dem Kartenbildschirm:
 - Die **Pfeile** an den Seiten der Karte führen zu früheren Karten und wieder vor; siehe
   [Zurückblättern und korrigieren](#zurückblättern-und-korrigieren).
 - Das Schild oben links zeigt die Richtung, zum Beispiel *DE → IT*.
-- **✕** schließt die Sitzung. Sie bleibt offen, und du kannst sie später in der Bibliothek fortsetzen.
+- **✕** schließt die Sitzung. Sie bleibt offen, und du kannst sie später auf Heute fortsetzen.
 
 **Vokabelkarten** zeigen das Wort und auf der Antwortseite Artikel, Plural und, wenn das Paket einen hat, einen
 Beispielsatz. Viele Wörter des mitgelieferten Italienisch-Pakets haben außerdem ein Bild ihrer Bedeutung. In den
 Einstellungen kannst du die Bilder ausschalten.
 
-![Eine Vokabelkarte mit Bild](../../images/de/10-vocabulary-front.png) ![Ihre Antwortseite](../../images/de/11-vocabulary-answer.png)
+![Eine Vokabelkarte mit Bild](../../images/de/11-vocabulary-answer.png)
 
 ## Zurückblättern und korrigieren
 
@@ -172,10 +311,10 @@ Jede Karte hat links einen Pfeil: **zurück**. Damit schaust du dir die Frage de
 die Karten davor. Bist du zurückgegangen, führt ein Pfeil rechts wieder **vor**, bis zu der Karte, die als Nächstes
 dran ist. Eine Karte, die du noch nicht beantwortet hast, zeigt nie den Pfeil nach vorn.
 
-![Eine frühere Karte mit ihrer Bewertung](../../images/de/17-browse-earlier.png) ![Eine eingetippte Antwort korrigieren](../../images/de/18-browse-typed.png)
+![Eine frühere Karte mit ihrer Bewertung](../../images/de/17-browse-earlier.png)
 
 - Normalerweise blättern die Pfeile **Seite für Seite**: die Antwort, dann die Frage, dann die Antwort der Karte davor
-  und so weiter. In den [Einstellungen](#lernen) kannst du stattdessen **Karte für Karte** wählen;
+  und so weiter. In den [Einstellungen](#erweitert) kannst du stattdessen **Karte für Karte** wählen;
   dann zeigt jeder Tipp die Frage einer früheren Karte, und ein Tipp auf die Karte dreht sie um.
 - Ein Tipp auf eine umgedrehte Karte zeigt auch wieder ihre Frage.
 - Oben steht die Nummer der früheren Karte in der Sitzung, auf der Karte, wie du sie bewertet hast. **Falsch bewertet?** Tippe auf die
@@ -183,7 +322,7 @@ dran ist. Eine Karte, die du noch nicht beantwortet hast, zeigt nie den Pfeil na
   Fortschritt; die Sitzung bleibt, wo sie ist.
 - Zurückblättern ändert nichts an der Karte, die dran ist: Hast du *Nicht gewusst* gesagt, bleibt das so, und schon
   eingetippter Text bleibt stehen.
-- Nach einer Gruppe und am Ende einer Sitzung geht **Letzte Karte ansehen** ebenfalls zurück.
+- Nach einer Runde und am Ende einer Sitzung geht **Letzte Karte ansehen** ebenfalls zurück.
 - Mit einer Tastatur machen die Pfeiltasten links und rechts dasselbe.
 
 Im **Kindermodus** lassen sich frühere Karten ansehen, aber nicht ändern. **Rückgängig** nimmt die letzte Antwort
@@ -196,7 +335,7 @@ Mit **Antwort: Eintippen** nimmt ein Feld deine Antwort in der Sprache der Karte
 wechselt nach Möglichkeit in diese Sprache. Tasten über der Tastatur fügen Buchstaben ein, die ihr fehlen können,
 etwa *à* oder *è*. Tippe auf **Prüfen** (oder drücke die Eingabetaste).
 
-![Eine Antwort eintippen](../../images/de/23-typed-question.png) ![Die Prüfung](../../images/de/24-typed-verdict.png)
+![Die Prüfung einer eingetippten Antwort](../../images/de/24-typed-verdict.png)
 
 wörds vergleicht deine Antwort mit der Lösung und sagt, was es gefunden hat:
 
@@ -215,7 +354,8 @@ Liegt wörds daneben, tippe auf **Ich hatte recht**, dann zählt die Antwort als
 steht an derselben Stelle **Kann ich**: Damit markierst du die Karte als sicher gewusst. **Lösung zeigen** gibt eine
 Karte auf; sie zählt dann als nicht gewusst. Was du eintippst, wird nie gespeichert.
 
-Eintippen geht in beiden Richtungen. Für die heutige Wiederholung schaltest du es unter **Einstellungen → Lernen → Antworten eintippen** ein.
+Eintippen geht in beiden Richtungen. Für die heutige Wiederholung und das gezielte Üben schaltest du es unter
+**Einstellungen → Lernen → Antworten eintippen** ein.
 
 ## Per Sprache abfragen lassen (experimentell)
 
@@ -244,154 +384,49 @@ bietet wörds an, es zu laden (Android lädt etwa 60 MB). Kann dein Gerät die S
 vorher und nennt den Dienst, der das Audio dann bekäme; im Kindermodus gibt es das nie. Geht Sprechen nicht oder
 möchtest du etwas nicht erlauben, beantwortest du mit **Stattdessen umdrehen** den Rest der Sitzung durch Umdrehen.
 
-Die Abfrage per Sprache gibt es für Lektionen und eigene Auswahlen; die heutige Wiederholung fragt weiter mit Umdrehen
-oder Eintippen ab.
+Die Abfrage per Sprache gibt es für Lektionen und eigene Auswahlen; die heutige Wiederholung und das gezielte Üben
+fragen weiter mit Umdrehen oder Eintippen ab.
 
 ## Ende einer Sitzung
 
 Jede Sitzung fragt ihre Karten in gemischter Reihenfolge ab, damit du ein Wort nicht vom vorigen ableiten kannst. Fragt
 eine Sitzung beide Richtungen ab – etwa die heutige Wiederholung –, kommt erst jede Karte aus deiner Sprache, dann jede
-in der anderen Richtung, jede Runde für sich gemischt. Eine Sitzung, die du fortsetzt, behält ihre Reihenfolge. Die Karten kommen in Runden zu 20; jede Karte zeigt, zu welcher
-Lektion oder welchem Verb und welcher Zeit sie gehört. Nach jeder Runde zeigt wörds, wie es lief und was als Nächstes
-kommt. Am Ende siehst du, wie viele Wörter du wusstest und wie viele noch nicht (ein Wort in beiden Richtungen zählt als
-gewusst, wenn du es in beide Richtungen wusstest), aufgeteilt nach Lektion oder Verb und Zeit, wenn es mehrere waren.
-Hat eine andere Inhaltsart heute noch Karten zur Wiederholung, bietet die Zusammenfassung sie als nächsten Schritt an.
+in der anderen Richtung, jede Runde für sich gemischt. Eine Sitzung, die du fortsetzt, behält ihre Reihenfolge. Die
+Karten kommen in Runden zu 20; jede Karte zeigt, zu welcher Lektion oder welchem Verb und welcher Zeit sie gehört. Nach
+jeder Runde zeigt wörds, wie es lief und was als Nächstes kommt. Am Ende siehst du, wie viele Wörter du wusstest und wie
+viele noch nicht (ein Wort in beiden Richtungen zählt als gewusst, wenn du es in beide Richtungen wusstest), aufgeteilt
+nach Lektion oder Verb und Zeit, wenn es mehrere waren. Hat eine andere Inhaltsart heute noch Wörter zur Wiederholung,
+bietet die Zusammenfassung sie als nächsten Schritt an.
 
-![Eine Gruppe ist geschafft](../../images/de/06-group-done.png) ![Die Zusammenfassung der Sitzung](../../images/de/07-session-complete.png)
+![Die Zusammenfassung der Sitzung](../../images/de/07-session-complete.png)
 
 ***n* Wörter nochmal üben** startet eine kurze Sitzung nur mit den Wörtern, die du nicht wusstest, in den Richtungen,
-in denen du sie nicht wusstest. **Fertig** führt zurück in die Bibliothek.
-
-## Heutige Wiederholung
-
-wörds arbeitet mit *verteilter Wiederholung*: Eine Karte, die du gut kannst, kommt erst nach langer Pause wieder,
-eine schwierige bald. Dahinter steckt FSRS, ein modernes Planungsverfahren, das für jede Karte schätzt, wie
-wahrscheinlich du sie noch weißt.
-
-Jeden Tag stellt wörds die **heutige Wiederholung** zusammen:
-
-- fällige Karten, zuerst die, die du am ehesten vergisst, und
-- einige **neue Karten** aus Paketen, mit denen du schon angefangen hast (20 am Tag, wenn du nichts änderst).
-
-Du startest eine Wiederholung in der Bibliothek, für das gewählte Paket und den Chip, oder im Bereich **Fortschritt**,
-für eine Art von Inhalt über alle Pakete, etwa *Wortschatz* oder *Verbkonjugation*. Wiederholungen verschiedener Arten
-können nebeneinander offen bleiben, und die Tagesgrenzen gelten für alle zusammen. Das Artikeltraining hat keine eigene
-Wiederholung. Eine Zahl am Bereich Fortschritt zeigt, wie viele Karten insgesamt warten. Lange Wiederholungen sind in Runden zu 20 Karten aufgeteilt. Eine
-unterbrochene Wiederholung kannst du am selben Tag fortsetzen. Ein Lerntag beginnt um 4 Uhr morgens, damit eine
-Sitzung spät am Abend noch zu diesem Tag zählt.
-
-Jede Antwort fließt in deinen Plan ein: in einer normalen Sitzung genauso wie in der Wiederholung.
-
-## Erinnerung und Widget
-
-**Einstellungen → Lernen → Tägliche Erinnerung** schickt zur gewählten Uhrzeit eine Benachrichtigung
-(19:00 Uhr, wenn du nichts änderst), aber nur an Tagen, an denen die heutige Wiederholung noch Karten für dich hat.
-Beim Einschalten fragt sie nach der Erlaubnis für Benachrichtigungen; die Benachrichtigung nennt keine Wörter.
-
-Das Widget **Heutige Wiederholung** für den Startbildschirm zeigt, wie viele Karten über alle Arten warten, und startet
-eine Wiederholung davon mit einem Tipp. Wenn du für heute fertig bist, sagt es das und öffnet den Fortschritt. Es übernimmt die
-Farben der App.
-
-![Einstellungen mit der Erinnerung](../../images/de/25-settings-reminder.png)
+in denen du sie nicht wusstest. **Fertig** führt dorthin zurück, wo du die Sitzung gestartet hast.
 
 ## Fortschritt
 
-Der Bereich **Fortschritt** dreht sich um dich: was heute ansteht und woran du gerade arbeitest. Er zeigt die heutige
-Wiederholung, je eine Zeile mit eigenem Knopf für jede Art von Inhalt mit wartenden Karten; an einem Tag, an dem
-nichts wartet und du noch nicht gelernt hast, führt **Zur Bibliothek** zu den Inhalten.
+Der Tab **Fortschritt** zeigt, wie dein Lernen läuft, für das ganze Sprachpaar:
 
-![Fortschritt](../../images/de/12-progress.png)
-
-Unter der Wiederholung zeigt der Fortschritt:
-
-- **Offene Übung**, solange eine nicht beendet ist: wie viele Karten sie noch hat, **Fortsetzen**, um weiterzumachen,
-  und **Beenden**, um sie zu schließen. Es ist immer nur eine Übung offen: Startest du eine andere (Schwachstellen, die
-  heutigen neuen Wörter noch einmal), fragt wörds, ob du die offene fortsetzen oder an ihrer Stelle die neue beginnen
-  willst.
-- **Gelernt nach Lektionen**: was du schon gelernt hast, zum Üben (siehe [Gelernt nach Lektionen](#gelernt-nach-lektionen)).
-- **Artikel üben**, wenn deine Pakete Nomen haben (siehe [Artikel üben](#artikel-üben)).
-- **Schwierige Wörter**: Wörter, die du dreimal oder öfter vergessen hast, nachdem du sie schon konntest. Tippe auf
-  die Karte, um sie zu sehen. Im Menü (⋮) eines Worts kannst du es **bearbeiten** (ein Wort eines installierten Pakets
-  bearbeitest du in einer Kopie des Pakets, die deinen Fortschritt übernimmt) oder seinen **Fortschritt zurücksetzen**, um es von vorn
-  zu lernen. Ein Wort verschwindet aus der Liste, sobald du es drei Wochen lang behältst. In der Bibliothek, im Editor
-  und auf der Antwortseite einer Karte sind diese Wörter als **Schwierig** markiert.
-- **Coins**, im Kindermodus (siehe [Kindermodus und Coins](#kindermodus-und-coins)).
-- **Lernpläne**, wenn du welche hast: wie viele neue Karten jeder noch hat und wann er fertig ist. Ein Tipp öffnet den
-  Plan (siehe [Lernpläne](#lernpläne)).
-
-![Schwierige Wörter](../../images/de/26-difficult-words.png)
-
-## Gelernt nach Lektionen
-
-Im Bereich **Fortschritt** steht unter der heutigen Wiederholung **Gelernt nach Lektionen**: alles, was du schon
-gelernt hast, Lektion für Lektion, damit du es ohne Lernplan üben kannst. Die Liste entsteht von selbst: Ein
-Wort gilt als gelernt, sobald du es einmal beantwortet hast, egal wie du es bewertet hast. Lektionen, in denen du noch
-nichts gelernt hast, fehlen, ebenso die Wörter einer Lektion, die du noch nicht gelernt hast.
-
-- **Welches Paket.** Es gilt das Paket und die Art von Inhalt, die in der Bibliothek gewählt sind; bei mehreren
-  wechseln die Chips oben, und die Bibliothek wechselt mit.
-- **Was du gelernt hast.** Zum Beispiel *38 Wörter gelernt, von 120 im Paket*, mit einem Balken ihrer
-  [Stufen](#statistik).
-- **Alles üben** fragt alles Gelernte ab, in Runden zu 40 Karten, die unsichersten zuerst. Für die nächste
-  Runde tippst du danach wieder darauf.
-- **Lektionen.** Jede sagt, wie viel du von ihr gelernt hast (*12 von 15 gelernt*). Hake mehrere an, um sie zusammen
-  zu üben: Die Leiste unten nennt, wie viele Lektionen und Wörter angehakt sind, **Üben** startet, **✕**
-  hebt die Auswahl auf. Ein Tipp auf die Lektion selbst öffnet sie.
-
-Vor dem Start zeigt wörds, wie viele Wörter und Karten drankommen und wie lange es etwa dauert. Du wählst die Richtung
-(oder beide) und ob du umdrehst oder tippst. Eine Karte, die du bisher nur in der anderen Richtung beantwortet hast,
-kommt auch in dieser dran; solche Karten zählen zu den neuen Karten von heute, und wörds sagt vorher, wie viele es
-sind. Die Antworten zählen wie bei jeder Übung für deine Wiederholungen; es ist immer nur eine Übung offen (siehe
-[Fortschritt](#fortschritt)).
-
-![Gelernt nach Lektionen mit zwei angehakten Lektionen](../../images/de/66-my-progress.png) ![Gelerntes üben](../../images/de/68-go-over.png)
-
-**Die Seite einer Lektion** hat zwei Tabs, wenn die Lektion gelernte Verben hat, die ein Verbpaket des Sprachpaars
-konjugiert; sonst nur den ersten:
-
-- **Wörter** zeigt alle gelernten Wörter der Lektion, auch die Verben, mit ihrer Stufe in jeder Richtung; ein Tipp
-  öffnet die Details. Darüber fragt **Lektion üben** sie alle ab, in jeder Richtung, und **Artikel üben** übt
-  nur die gelernten Nomen der Lektion (siehe [Artikel üben](#artikel-üben)).
-- **Verben** zeigt die gelernten Verben. Ein Tipp auf ein Verb zeigt alle seine Formen; **Formen üben** startet eine
-  Sitzung mit diesen Verben im Verbpaket. Willst du nur einige üben, hake sie an: Unten erscheint eine Leiste, deren
-  **Diese üben** nur die angehakten Verben übt. Unter **Reihenfolge** listest du die Verben wie in der Lektion, von
-  A bis Z oder von Z bis A; wörds merkt sich deine Wahl für alle Lektionen.
-
-Jeder Tab behält seine Stelle in der Liste, auch wenn du ein Wort oder ein Verb öffnest und zurückgehst.
-
-![Die Seite einer Lektion](../../images/de/67-learned-lesson.png)
-
-Im Kindermodus gibt es beim Wiederholen des Gelernten nur für die Karten Coins, die zu Beginn fällig oder wackelig
-waren; sichere Wörter immer wieder abzufragen bringt also nichts ein.
-
-## Statistik
-
-Der Bereich **Statistik** zeigt die Zahlen:
+![Fortschritt](../../images/de/12-progress.png) ![Ausblick und Kalender](../../images/de/14-progress-insights.png)
 
 - **Deine Woche**: ab dem ersten Tag einer Woche ein Rückblick auf die Woche davor – wie viele Antworten du gegeben
   hast, wie viele davon richtig waren im Vergleich zur Woche davor und wie viele Karten gefestigt wurden. **✕** blendet
   ihn bis zur nächsten Woche aus.
-- **Lernstand im Detail**: alle Karten des Sprachpaars danach, wie gut du sie kannst; ein Tipp öffnet die
-  ausführliche Statistik weiter unten.
+- **Statistik im Detail**: alle Karten des Sprachpaars als ein Balken der [Stufen](#statistik-im-detail) mit Legende,
+  und bei mehreren Paketen ein schmaler Balken pro Paket, der sagt, was darin noch übrig ist (*12 neu · 3 wackelig*).
+  Ein Tipp öffnet die Statistik im Detail.
+- **Lektionen in der Bibliothek ansehen**: Die Lektionen, mit dem, was du von jeder gelernt hast, stehen in der
+  Bibliothek.
 - **Die nächsten 7 Tage**: wie viele Karten an jedem Tag fällig sind; überfällige zählen für heute.
 - **Die letzten 12 Wochen**: ein Kalender der Tage, an denen du gelernt hast; je dunkler ein Tag, desto mehr Antworten.
-  **Als Liste zeigen** schreibt beide Diagramme als Tabelle aus.
-- **Pakete**: für jedes Paket, wie weit du bist. Tippe auf ein Paket, um dieselben Zahlen pro Lektion zu sehen;
-  innerhalb einer Lektion kannst du die Details einblenden. Mit den Tasten unter **Richtung** über den Paketen siehst
-  du die Zahlen für eine Richtung oder für beide.
 
-![Ausblick und Kalender](../../images/de/14-progress-insights.png) ![Fortschritt eines Pakets](../../images/de/13-progress-pack.png)
+Jedes Diagramm hat **Als Liste zeigen**, um seine Zahlen als Tabelle zu lesen; Screenreader hören eine Zusammenfassung.
 
-| Angabe | Bedeutung |
-|---|---|
-| **gelernt** | Karten, die du mindestens einmal beantwortet hast |
-| **3 Wochen sicher** | Karten, die du auch nach drei Wochen oder mehr noch wüsstest |
-| **Fällig** | Karten, die jetzt zur Wiederholung anstehen |
-| **Trefferquote** | Anteil der Antworten mit *Gewusst* |
+### Statistik im Detail
 
-Die ausführliche Statistik zeigt, wie gut du die Karten des aktuellen Sprachpaars kannst und wo sich Üben lohnt. Jede Karte zählt
-einmal pro Richtung, denn *la casa* zu erkennen ist etwas anderes, als es selbst zu sagen. Eine Karte steht auf einer
-dieser Stufen:
+Die Statistik im Detail zeigt, wie gut du die Karten des aktuellen Sprachpaars kannst und wo sich Üben lohnt. Jede
+Karte zählt einmal pro Richtung, denn *la casa* zu erkennen ist etwas anderes, als es selbst zu sagen. Eine Karte steht
+auf einer dieser Stufen:
 
 | Stufe | Bedeutung |
 |---|---|
@@ -401,81 +436,41 @@ dieser Stufen:
 | **sicher** | Seit einer Woche oder länger sicher |
 | **gefestigt** | Seit drei Wochen oder länger sicher und dreimal hintereinander gewusst, oder mit **Kann ich** markiert; die selbst markierten Karten werden eigens genannt („davon 4 selbst markiert“) |
 
-Die ausführliche Statistik hat drei Reiter:
+Ein Wort gilt als **gelernt**, sobald du es einmal beantwortet hast, egal wie du es bewertet hast.
+
+Die Statistik im Detail hat drei Reiter:
 
 - **Lernstand**: alle Karten als ein Balken der Stufen, darunter jedes Paket mit seinen Lektionen. Ein Paket sagt
-  auch, wann bei deinem Tageslimit alle neuen Karten eingeführt sind. Unter den Paketen vergleicht **Erkennen und
-  selbst sagen** die beiden Richtungen, und **Fehler beim Eintippen** zeigt, was bei getippten Antworten der letzten
-  90 Tage nicht stimmte: falsch, Tippfehler, Akzente oder Artikel.
+  auch, wann bei deinem Tageslimit alle neuen Wörter eingeführt sind. Ein Tipp auf eine Lektion öffnet ihre
+  [Seite](#die-seite-einer-lektion) in der Bibliothek. Unter den Paketen vergleicht **Erkennen und selbst sagen** die
+  beiden Richtungen, und **Fehler beim Eintippen** zeigt, was bei getippten Antworten der letzten 90 Tage nicht
+  stimmte: falsch, Tippfehler, Akzente oder Artikel.
 - **Konjugation** (mit Verb-Paketen): ein Raster aus Zeiten und Personen. Jedes Feld zeigt, wie oft diese Form
   richtig war; je blasser es ist, desto mehr lohnt sich Üben. Darunter die Verben, die am häufigsten falsch waren.
 - **Verlauf**: richtige Antworten pro Woche, gefestigte Karten im Lauf der Zeit, der Kalender der Lerntage und der
   Ausblick auf die nächsten sieben Tage.
 
+Ein Tipp auf ein Verb, eine Fehlerart oder **Schwächste Formen üben** übt genau das; **Gezielt üben** unten öffnet das
+[Blatt](#gezielt-üben) mit allen Quellen.
+
 ![Lernstand](../../images/de/60-statistics.png) ![Zeiten und Personen](../../images/de/61-statistics-conjugation.png)
 
-![Verlauf](../../images/de/62-statistics-history.png)
+### Die Details einer Karte
 
-Jedes Diagramm hat **Als Liste zeigen**, um seine Zahlen als Tabelle zu lesen; Screenreader hören eine Zusammenfassung.
+Ein Tipp auf eine Karte auf der Seite einer Lektion oder in der Liste der schwierigen Wörter zeigt ihre Details: wann
+sie wieder drankommt, wie wahrscheinlich du sie heute noch weißt, wie lange sie sitzt, eine **Vergessenskurve** für die
+nächsten zwei Monate und jede Antwort, die sie bekommen hat. Dort kannst du sie mit **Kann ich – seltener abfragen**
+markieren, ihre **Antworten vergessen**, um sie neu zu lernen, oder sie **Bearbeiten**, wenn sie eins deiner eigenen
+Wörter ist.
 
-Ein Tipp auf eine **Lektion** zeigt ihre Karten mit der Stufe in jeder Richtung. Ein Tipp auf eine Karte zeigt ihre
-Details: wann sie wieder drankommt, wie wahrscheinlich du sie heute noch weißt, wie lange sie sitzt, eine
-**Vergessenskurve** für die nächsten zwei Monate und jede Antwort, die sie bekommen hat. Dort kannst du sie mit
-**Kann ich – seltener abfragen** markieren, ihre **Antworten vergessen**, um sie neu zu lernen, oder sie
-**bearbeiten**, wenn sie eins deiner eigenen Wörter ist.
-
-![Die Karten einer Lektion](../../images/de/64-lesson-cards.png) ![Die Details einer Karte](../../images/de/65-card-detail.png)
-
-Bei den Karten einer Lektion öffnet **Im Fortschritt üben** diese Lektion unter
-[Gelernt nach Lektionen](#gelernt-nach-lektionen), und **Plan** beginnt einen [Lernplan](#lernpläne) mit ihr. Ein Lektionsziel aus einer
-früheren Version ist zu so einem Plan geworden.
-
-## Schwachstellen üben
-
-**Schwachstellen üben** startet eine Sitzung nur mit den Karten, die es nötig haben. Du öffnest es mit dem Knopf unten
-in der Statistik, mit **Diese üben** bei den schwierigen Wörtern
-oder mit einem Tipp auf ein Verb, eine Fehlerart oder **Schwächste Formen üben** in der Statistik.
-
-![Schwachstellen üben](../../images/de/63-practise-weak-spots.png)
-
-Wähle, woher die Karten kommen – jeweils mit der Zahl der Karten:
-
-- **Wackelig**: zuletzt nicht gewusst oder inzwischen wohl vergessen.
-- **Zuletzt falsch**: in den letzten sieben Tagen falsch beantwortet.
-- **Schwierig**: die [schwierigen Wörter](#fortschritt).
-- **Zögerlich**: gewusst, aber im Schnitt erst nach acht Sekunden oder mehr.
-- Die Quelle, für die du es geöffnet hast: ein Verb, eine Fehlerart oder die schwächsten Formen des
-  Konjugationsrasters.
-
-Jede Richtung eines Wortes zählt als eigene Karte. Ein Wort, das in beiden Richtungen schwierig ist, sind also zwei
-Karten. Ist **Schwierig** gewählt, stehen beide Zahlen darunter, zum Beispiel „28 Wörter · 32 Karten“.
-
-Dann wählst du, wie viele Karten höchstens (10, 20 oder 40), die Richtung und ob du umdrehst oder eintippst. Die Karten,
-die du am ehesten vergessen hast, kommen zuerst. Die Sitzung läuft wie jede andere, und ihre Antworten zählen für deine
-Wiederholungen.
-
-## Artikel üben
-
-**Artikel üben** fragt nur nach dem Artikel von Nomen: *casa* – heißt es *il*, *lo*, *la* oder *l'*? Du findest es in
-der Bibliothek unter *Wortschatz* (**Artikel üben** unter dem Hauptknopf, für das gewählte Paket) und im Fortschritt
-(für alle Pakete des Sprachpaars), sobald es mindestens fünf Nomen mit ihrem Artikel gibt. Willst du nur einige Nomen
-üben, hake sie an: Der kleine Knopf mit dem Hut neben **Lernen** fragt nur die angehakten Nomen und überspringt andere
-Wörter.
-
-![Artikel üben](../../images/de/27-articles.png) ![Ein falscher Artikel](../../images/de/28-articles-wrong.png)
-
-Eine Runde hat bis zu 20 Nomen. Nach einer richtigen Antwort folgt das nächste Nomen von selbst; nach einer falschen
-zeigt wörds den richtigen Artikel, bis du auf **Weiter** tippst, und fragt das Nomen am Ende der Runde noch einmal. Die
-Nomen einer Runde kommen in gemischter Reihenfolge, und die nächste Runde enthält die Nomen, die falsch waren.
-
-Das Artikeltraining ändert weder deinen Plan noch die heutige Wiederholung, aber seine Antworten zählen im Kalender.
+![Die Details einer Karte](../../images/de/65-card-detail.png)
 
 ## Kindermodus und Coins
 
 Der Kindermodus macht wörds für Schulkinder motivierender. Er ist aus, bis du ihn unter
 [Einstellungen](#kindermodus) → **Kindermodus** einschaltest.
 
-![Der Kindermodus in den Einstellungen](../../images/de/50-kid-settings.png) ![Jubel fürs Üben](../../images/de/51-kid-cheer.png)
+![Jubel fürs Üben](../../images/de/51-kid-cheer.png) ![Der Fortschritt im Kindermodus](../../images/de/53-kid-coins.png)
 
 - **Verspieltes Aussehen**: rundere Formen, kräftigere Farben, größere Knöpfe und Wörter, freundlichere Texte.
 - **Jubel**: Alle paar geübten Karten (5, sofern du nicht 3, 10, 15 oder 20 wählst) feiert eine kurze Animation das:
@@ -487,21 +482,20 @@ Der Kindermodus macht wörds für Schulkinder motivierender. Er ist aus, bis du 
   Eingetippte Antworten und das Artikeltraining zählen mit. Wird eine Antwort rückgängig gemacht, ist auch ihr Coin
   wieder weg, und frühere Karten lassen sich nicht korrigieren. Coins werden pro Sprachpaar gezählt; die obere Leiste
   zeigt sie.
+- **Was dein Kind schon kann**: Der Tab Fortschritt beginnt mit den Coins und zeigt dann eine große Zahl – die Wörter,
+  die dein Kind in jeder beantworteten Richtung gut kann – und Sterne für jede Lektion.
 - **Coins einlösen**: Macht vorher mit deinem Kind aus, was Coins wert sind (zum Beispiel 20 Coins für einen Besuch in
-  der Eisdiele). Im Fortschritt zeigt die Karte **Coins**, wie viele Coins zum Einlösen da sind und wie viele an jedem
-  Tag dazukamen. Tippe auf **Coins einlösen**; ein Elternteil bestätigt mit Displaysperre oder Fingerabdruck (ohne Displaysperre öffnet
-  es sich direkt). Dann wähle die Anzahl und bestätige. Eingelöste Coins bleiben im Diagramm
-  sichtbar, aber grau, die ältesten zuerst; die große Zahl zeigt immer, was noch übrig ist.
+  der Eisdiele). Auf Heute öffnet **Einlösen** neben den Coins den Fortschritt; dort zeigt die Karte **Coins**, wie
+  viele Coins zum Einlösen da sind und wie viele an jedem Tag dazukamen. Tippe auf **Coins einlösen**; ein Elternteil
+  bestätigt mit Displaysperre oder Fingerabdruck (ohne Displaysperre öffnet es sich direkt). Dann wähle die Anzahl und
+  bestätige. Eingelöste Coins bleiben im Diagramm sichtbar, aber grau, die ältesten zuerst; die große Zahl zeigt immer,
+  was noch übrig ist. Ohne Coins gibt es nichts einzulösen, und der Knopf wartet.
 
-![Das Ende einer Lerneinheit im Kindermodus](../../images/de/52-kid-summary.png) ![Coins im Fortschritt](../../images/de/53-kid-coins.png)
-
-![Coins einlösen](../../images/de/54-kid-redeem.png) ![Den Kindermodus ausschalten](../../images/de/55-kid-off.png)
-
-Manche Teile von wörds sind für Eltern und bleiben im Kindermodus verborgen: die Liste der schwierigen Wörter, GitHub-Quellen, Pakete anlegen und
-ändern (Editor und Foto-Import), Pakete löschen und [Lernpläne](#lernpläne) anlegen oder ändern (Pläne wirken weiter).
-Auch die ausführliche [Statistik](#statistik) bleibt verborgen, außer du schaltest **Statistik zeigen** ein; dann zeigt
-sie, was dein Kind schon kann, als eine große Zahl und Sterne für jede Lektion; Fehler, das Konjugationsraster und
-**Kann ich** bleiben weg.
+Manche Teile von wörds sind für Eltern und bleiben im Kindermodus verborgen: die schwierigen Wörter, GitHub-Quellen,
+Pakete anlegen und ändern (Editor und Foto-Import), Pakete löschen und [Lernpläne](#lernpläne) anlegen oder ändern
+(Pläne wirken weiter, und Heute zeigt sie). Auch die [Statistik im Detail](#statistik-im-detail) bleibt verborgen,
+außer du schaltest **Statistik zeigen** ein; dann zeigt sie, was dein Kind schon kann, als eine große Zahl und Sterne
+für jede Lektion; Fehler, das Konjugationsraster und **Kann ich** bleiben weg.
 
 Wenn du den Kindermodus ausschaltest, fragt wörds, was mit den Coins passieren soll: **Coins und Statistik
 behalten** (sie sind wieder da, wenn der Modus wieder eingeschaltet wird) oder **Coins und Statistik löschen** für alle
@@ -512,15 +506,15 @@ Sprachpaare. Den Lernfortschritt zurückzusetzen behält die Coins.
 Alle Inhalte kommen in Sprachpaketen. Du öffnest sie über das Paket-Symbol in der Bibliothek oder über
 **Einstellungen → Sprachpakete**.
 
-![Installierte Pakete](../../images/de/30-packs-installed.png) ![GitHub-Quellen](../../images/de/31-packs-github.png)
+![Installierte Pakete](../../images/de/30-packs-installed.png)
 
 **Installiert** listet deine Pakete nach Sprachpaar, mit Version (eigene Pakete haben keine, in der Nähe empfangene zeigen die Version der anderen Seite, bis du sie änderst) und Herkunft (*Mitgeliefert*, *Importierte Datei*
 oder *GitHub*).
 
 - **Datei importieren** installiert oder aktualisiert ein Paket aus einer `.linguapack`-Datei, zum Beispiel aus
   deinen Downloads.
-- **Ausblenden** im Menü eines Pakets (⋮) nimmt es aus der Bibliothek, der heutigen Wiederholung, dem Fortschritt und
-  dem Artikel-Üben, zum Beispiel eine mitgelieferte Sprache, die du nicht lernen willst. Das Paket bleibt in dieser
+- **Ausblenden** im Menü eines Pakets (⋮) nimmt es aus der Bibliothek, aus Heute, dem Fortschritt und dem
+  Artikel-Üben, zum Beispiel eine mitgelieferte Sprache, die du nicht lernen willst. Das Paket bleibt in dieser
   Liste, markiert als *Ausgeblendet*; **Einblenden** holt es mit deinem Fortschritt zurück. Ein ausgeblendetes Paket
   bleibt ausgeblendet, wenn wörds oder das Paket aktualisiert wird.
 - **Entfernen** im Menü löscht ein importiertes Paket. Dein Lernfortschritt bleibt erhalten und ist wieder da, wenn du
@@ -538,8 +532,6 @@ veröffentlichen:
    Displaysperre.
 3. Speichere. wörds zeigt die Pakete, die das Repository anbietet. Tippe auf **Installieren**.
 
-![Eine GitHub-Quelle hinzufügen](../../images/de/32-source-editor.png) ![Die Pakete einer Quelle](../../images/de/33-source-index.png)
-
 Einmal am Tag prüft wörds im WLAN, ob deine Quellen neue Versionen haben, und zeigt dann **Aktualisieren** an.
 Große Downloads laufen mit einer Benachrichtigung im Hintergrund weiter.
 
@@ -547,14 +539,12 @@ Große Downloads laufen mit einer Benachrichtigung im Hintergrund weiter.
 Prüfsumme passt, oder Inhalt, der gegen die Regeln verstößt, wird abgelehnt, und wörds sagt dir, warum. Auf
 deinem Gerät ändert sich dann nichts.
 
-![Ein manipuliertes Paket wird abgelehnt](../../images/de/34-pack-rejected.png)
-
 ## Eigene Pakete
 
 Erstelle ein Paket mit deinen eigenen Wörtern, zum Beispiel den Vokabeln deines Lehrbuchs, und lerne damit wie mit
 jedem anderen Paket.
 
-![Der Paket-Editor](../../images/de/40-editor.png) ![Ein Wort hinzufügen](../../images/de/41-word.png)
+![Der Paket-Editor](../../images/de/40-editor.png)
 
 **Ein Paket erstellen.** Tippe in den **Sprachpaketen** auf die Plus-Taste und wähle **Neues Paket** (oder **Neues
 Paket aus Foto**, siehe [Wörter aus Fotos](#wörter-aus-fotos)). Gib einen Titel ein, die Sprache, die du kannst, und
@@ -565,8 +555,8 @@ und eine Lizenz, dann tippe auf **Erstellen**. Der Editor öffnet sich. Mit **Pa
 **Wörter hinzufügen.** Tippe unten auf die Plus-Taste und wähle **Wort hinzufügen**. Ein Wort und seine Übersetzung
 genügen. **Speichern und nächstes** lässt die Tastatur offen, so tippst du eine ganze Liste ab. **Mehr Angaben**
 ergänzt Wortart, Genus, Plural, einen Beispielsatz und ein Bild; gib dem Bild eine Beschreibung, die Screenreader
-vorlesen. wörds weist dich auf ein Wort hin, das schon im Paket ist. Alles wird laufend gespeichert, und du kannst
-das Paket sofort lernen.
+vorlesen. Ein Wort mit Bild zeigt es in der Liste als kleines Vorschaubild. wörds weist dich auf ein Wort hin, das
+schon im Paket ist. Alles wird laufend gespeichert, und du kannst das Paket sofort lernen.
 
 **Lektionen** gruppieren die Wörter wie die Kapitel eines Lehrbuchs. Du kannst eine Lektion allein lernen, und ihre
 Reihenfolge bestimmt, welche neuen Wörter in deiner täglichen Wiederholung zuerst kommen. Mit **Lektionen** oben im
@@ -579,8 +569,6 @@ es umzusortieren, oder über den Kopf einer Lektion hinweg, um es in diese Lekti
 gedrückt, um mehrere auszuwählen; die Leiste unten verschiebt sie dann in eine andere Lektion (**In Lektion
 verschieben**) oder in eine neue (**Neue Lektion**) oder löscht sie (**Löschen**). Mit TalkBack findest du dieselben
 Aktionen im Aktionsmenü jedes Worts und jeder Lektion.
-
-![Ausgewählte Wörter](../../images/de/44-editor-selection.png)
 
 **Ein installiertes Paket bearbeiten.** Installierte Pakete lassen sich nicht ändern. Ihr Menü (⋮) bietet **Zum
 Bearbeiten duplizieren**: wörds legt eine bearbeitbare Kopie an, die deinen Lernfortschritt behält, und blendet das
@@ -627,7 +615,7 @@ du es selbst ausschaltest, denn Android lässt Apps das nicht selbst tun.
 wörds kann eine gedruckte Wortliste aus Fotos lesen, damit du sie nicht abtippen musst. Der Text wird auf deinem
 Gerät gelesen; deine Fotos werden nie hochgeladen.
 
-![Fotos einer Wortliste](../../images/de/42-import-pages.png) ![Die Wörter prüfen](../../images/de/43-import-review.png)
+![Die Wörter prüfen](../../images/de/43-import-review.png)
 
 1. Tippe im Editor auf die Plus-Taste und wähle **Aus Foto importieren**. Oder beginne ein Paket mit **Neues Paket
    aus Foto** in den **Sprachpaketen**.
@@ -650,7 +638,7 @@ Fotos und alles, was daraus gelesen wurde. Ein Import, der einen Tag liegen blei
 
 ## Einstellungen
 
-Das Zahnrad oben rechts in Bibliothek, Fortschritt und Statistik öffnet die Einstellungen; der Pfeil zurück führt
+Das Zahnrad oben rechts in Heute, der Bibliothek und dem Fortschritt öffnet die Einstellungen; der Pfeil zurück führt
 dorthin, wo du warst. Die Einstellungen öffnen mit einer Übersicht: Jede Zeile zeigt, wie ein Bereich gerade eingestellt ist, und öffnet ihn
 mit einem Tipp. Auf einem Tablet oder aufgeklappten Foldable steht der geöffnete Bereich neben der Übersicht. Alle
 Einstellungen gelten für jedes Sprachpaar.
@@ -669,14 +657,12 @@ Einstellungen gelten für jedes Sprachpaar.
 **Eigene Farbe**: Wähle Farbton und Farbigkeit (oder gib einen Hex-Code ein) und einen Stil. Die Vorschau zeigt das
 Ergebnis hell und dunkel.
 
-![Eine eigene Farbe](../../images/de/22-custom-color.png) ![Dunkles Design](../../images/de/16-library-dark.png)
-
 ### Lernen
 
 Die Seite hat drei Abschnitte: Antworten, Tägliche Wiederholung und Erweitert.
 
-- **Antworten eintippen**: In der täglichen Wiederholung und beim [Üben von Schwachstellen](#schwachstellen-üben)
-  tippst du jede Antwort ein, statt die Karte umzudrehen. Lektionen fragen das beim Start.
+- **Antworten eintippen**: In der täglichen Wiederholung und beim [gezielten Üben](#gezielt-üben) tippst du jede
+  Antwort ein, statt die Karte umzudrehen. Lektionen fragen das beim Start.
 - **Fehlende Akzente akzeptieren** lässt eine Antwort, die sich nur in Akzenten unterscheidet, als fast richtig
   gelten; ausgeschaltet ist sie falsch.
 - **Fehlenden Artikel akzeptieren** lässt ein Nomen ohne Artikel als fast richtig gelten; ausgeschaltet ist es falsch.
@@ -686,8 +672,9 @@ Die Seite hat drei Abschnitte: Antworten, Tägliche Wiederholung und Erweitert.
 - **Wie gründlich**: wie sicher du eine Karte noch können sollst, wenn sie wiederkommt: **Entspannt** (85 %),
   **Normal** (90 %, voreingestellt) oder **Gründlich** (95 %). Gründlicher heißt häufiger wiederholen. Einen genauen
   Wert stellst du unter [Erweitert](#erweitert) ein.
-- **Neue Karten pro Tag** und **Höchstens Wiederholungen pro Tag** begrenzen, wie viel die tägliche Wiederholung
-  enthält.
+- **Neue Wörter pro Tag** (10, wenn du nichts änderst; bei Verben zählt jede Form) und **Höchstens Wiederholungen pro
+  Tag** begrenzen, wie viel die tägliche Wiederholung enthält. „+ weitere neue Wörter“ auf Heute bringt so viele, wie
+  dieses Limit sagt.
 - **Tägliche Erinnerung** und ihre **Uhrzeit**: siehe [Erinnerung und Widget](#erinnerung-und-widget).
 
 #### Erweitert
@@ -697,8 +684,8 @@ Feineinstellungen, die die meisten nie brauchen.
 - **Behalten**: der genaue Wert, 80 bis 97 %; der Abschnitt Tägliche Wiederholung bietet ihn in drei Stufen an.
 - **Pfeile zurück und vor**: ob die Pfeile auf einer Karte **Seite für Seite** oder **Karte für Karte** blättern; siehe
   [Zurückblättern und korrigieren](#zurückblättern-und-korrigieren).
-- **Gefestigte Karten in Lektionen**: ob eine Sitzung aus der Bibliothek gefestigte Karten **Immer**, als
-  **Stichprobe** von einem Fünftel (normal) oder **Nie** abfragt. Die heutige Wiederholung betrifft das nicht; siehe
+- **Gefestigte Karten in Lektionen**: ob eine Lektionssitzung gefestigte Karten **Immer**, als **Stichprobe** von
+  einem Fünftel (normal) oder **Nie** abfragt. Die heutige Wiederholung betrifft das nicht; siehe
   [Eine Sitzung starten](#eine-sitzung-starten).
 
 Ganz unten, abgesetzt und rot: **Lernfortschritt zurücksetzen** löscht alle Antworten und Sitzungen, auch die des
@@ -718,7 +705,8 @@ rückgängig machen.
 - **Kindermodus** schaltet das verspielte Aussehen, den Jubel und die Coins ein oder aus; siehe
   [Kindermodus und Coins](#kindermodus-und-coins).
 - **Coin und Jubel alle … Karten**: 3, 5, 10, 15 oder 20 (normalerweise 5).
-- **Statistik zeigen**: die ausführliche Statistik im Kindermodus, geöffnet über den Statistik-Tab (normalerweise aus).
+- **Statistik zeigen**: die ausführliche Statistik im Kindermodus, geöffnet über den Tab „Fortschritt“ (normalerweise
+  aus).
 
 ### Sprachpakete
 
@@ -738,8 +726,6 @@ Ausschalten fragt wörds beim Einschalten erneut.
 Minuten** (voreingestellt sind 10) oder **Nie**. Die Zeit läuft ab dem Einschalten und beginnt neu, wenn du sie änderst.
 Ein laufender Austausch wird noch beendet.
 
-![Einstellungen: die Seite Experimentell](../../images/de/70-settings-experimental.png) ![Die Frage vor dem Einschalten](../../images/de/71-nearby-consent.png)
-
 ### Infos
 
 - **Über dieses Projekt** sagt, was wörds ist: ein Hobbyprojekt mit offenem Quellcode unter der Apache-Lizenz 2.0, ohne
@@ -748,16 +734,15 @@ Ein laufender Austausch wird noch beendet.
   lesen.
 - **Version** zeigt, welche Version von wörds installiert ist.
 
-![Einstellungen: die Seite Infos](../../images/de/72-settings-about.png)
-
 ## Tablets und Foldables
 
-Auf großen Bildschirmen wandert die Navigation an die Seite. Die Bibliothek zeigt links die Lektionen und rechts die
-Wörter der Lektion, die du antippst. Die GitHub-Quellen zeigen die Liste der Quellen
-und die Pakete der gewählten Quelle nebeneinander. Der Paket-Editor zeigt die Wortliste und das Wort, das du
-bearbeitest, nebeneinander, die Prüfung eines Foto-Imports die Zeilen und das Foto. Auf einem halb geöffneten Foldable (Tischmodus) liegt die Karte
-über dem Knick und die Bewertungstasten darunter – so kannst du mit dem Gerät auf dem Tisch lernen. Solange die
-Bildschirmtastatur für eine eingetippte Antwort offen ist, rückt alles über den Knick.
+Auf großen Bildschirmen wandert die Navigation an die Seite. Heute zeigt links die heutige Wiederholung und rechts das
+gezielte Üben und die Lernpläne. Die Bibliothek zeigt links die Lektionen und rechts die Wörter der Lektion, die du
+antippst. Die GitHub-Quellen zeigen die Liste der Quellen und die Pakete der gewählten Quelle nebeneinander. Der
+Paket-Editor zeigt die Wortliste und das Wort, das du bearbeitest, nebeneinander, die Prüfung eines Foto-Imports die
+Zeilen und das Foto. Auf einem halb geöffneten Foldable (Tischmodus) liegt die Karte über dem Knick und die
+Bewertungstasten darunter – so kannst du mit dem Gerät auf dem Tisch lernen. Solange die Bildschirmtastatur für eine
+eingetippte Antwort offen ist, rückt alles über den Knick.
 
 ![Die Bibliothek auf einem Tablet](../../images/tablet/de_1_library.png)
 
@@ -772,6 +757,14 @@ Bildschirmtastatur für eine eingetippte Antwort offen ist, rückt alles über d
   Zugriffstokens nicht: Nach einer Wiederherstellung fragt wörds erneut danach.
 
 ## Fragen und Probleme
+
+**Wo ist der Tab Statistik hin?** Seit 3.0.0 stehen seine Zahlen im Tab **Fortschritt**, und die Statistik im Detail
+öffnest du von dort. Was du heute lernst, das gezielte Üben und die Lernpläne stehen auf **Heute**; die Seite einer
+Lektion öffnest du in der Bibliothek. Dein Lernstand, deine Pläne, Coins und offenen Sitzungen bleiben, wie sie waren.
+
+**Warum kommen weniger neue Wörter am Tag als früher?** Seit 3.0.0 zählt das Tageslimit Wörter, bei Verben jede Form,
+und nicht mehr jede Richtung einer Karte. Ein Update hat dein Limit einmal halbiert, damit ein Tag gleich viel bringt
+wie vorher.
 
 **Eine Karte hat keinen Ton.** Deinem Gerät fehlt die Stimme der Sprachausgabe für diese Sprache. Tippe in der
 Meldung auf der Karte auf **Installieren** oder füge die Stimme in den Sprachausgabe-Einstellungen deines Geräts
@@ -792,8 +785,8 @@ Prüfung berichtigen, bevor etwas importiert wird.
 Ausblenden**. Sind alle Pakete ausgeblendet, sagt die Bibliothek das; importiere oder erstelle ein Paket oder blende
 eins wieder ein.
 
-**Mir kommen Wörter, die ich sicher kann.** Tippe in einer Sitzung aus der Bibliothek über den Bewertungen auf **Kann
-ich – seltener abfragen**; die Karte kommt dann nur noch ab und an. Karten, die du seit Wochen sicher weißt, lassen
+**Mir kommen Wörter, die ich sicher kann.** Tippe über den Bewertungen auf **Kann ich – seltener abfragen** (oder
+wische die Karte nach oben); die Karte kommt dann nur noch ab und an. Karten, die du seit Wochen sicher weißt, lassen
 Lektionssitzungen ohnehin bis auf wenige aus; **Einstellungen → Lernen → Gefestigte Karten in Lektionen** ändert das.
 
 **Ich will von vorn anfangen.** **Einstellungen → Lernen → Lernfortschritt zurücksetzen** löscht alle Antworten; die Pakete
