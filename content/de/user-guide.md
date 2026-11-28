@@ -354,7 +354,8 @@ konjugiert; sonst nur den ersten:
   nur die gelernten Nomen der Lektion (siehe [Artikel üben](#artikel-üben)).
 - **Verben** zeigt die gelernten Verben. Ein Tipp auf ein Verb zeigt alle seine Formen; **Formen üben** startet eine
   Sitzung mit diesen Verben im Verbpaket. Willst du nur einige üben, hake sie an: Unten erscheint eine Leiste, deren
-  **Diese üben** nur die angehakten Verben übt.
+  **Diese üben** nur die angehakten Verben übt. Unter **Reihenfolge** listest du die Verben wie in der Lektion, von
+  A bis Z oder von Z bis A; wörds merkt sich deine Wahl für alle Lektionen.
 
 Jeder Tab behält seine Stelle in der Liste, auch wenn du ein Wort oder ein Verb öffnest und zurückgehst.
 
