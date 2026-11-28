@@ -8,7 +8,7 @@ wörds funktioniert offline, braucht kein Konto und zeigt keine Werbung. Mitgeli
 Deutschsprachige (Verben A1 und 120 Wörter des Alltags); weitere Sprachpakete lassen sich aus einer Datei oder von
 GitHub hinzufügen, und du kannst eigene erstellen, auch aus Fotos einer Wortliste.
 
-Dieses Handbuch beschreibt wörds 2.6.2. Die Bildschirmfotos zeigen das Farbschema Terrakotta; deine App kann
+Dieses Handbuch beschreibt wörds 2.7.0. Die Bildschirmfotos zeigen das Farbschema Terrakotta; deine App kann
 andere Farben haben.
 
 ## Erste Schritte
@@ -60,7 +60,7 @@ Lektionen gegliedert, jede Lektion in Einträge: ein Verb mit all seinen Formen 
 - **Lernplan erstellen** unter dem Knopf plant das gewählte Paket und den Chip über die nächsten Wochen; siehe
   [Lernpläne](#lernpläne).
 - Sind zwei oder mehr Sprachpaare installiert, tippst du auf das Sprachpaar unter dem Titel, um zu wechseln.
-- Das **Kisten-Symbol** oben rechts öffnet die [Sprachpakete](#sprachpakete).
+- Das **Paket-Symbol** oben rechts öffnet die [Sprachpakete](#sprachpakete).
 
 Willst du nur einige Einträge lernen, hakst du sie an. **Alle auswählen** hakt eine ganze Lektion an;
 **Leeren** oben hebt die Auswahl auf. Die Taste unten zeigt, wie viele Einträge du gewählt hast, und startet sie mit
@@ -133,14 +133,15 @@ Eine Karte zeigt eine Aufgabe. Sag oder denk die Antwort, dann tippe auf die Kar
 
 ![Die Vorderseite einer Karte](../../images/de/04-card-front.png) ![Die Antwort](../../images/de/05-card-answer.png)
 
-Unter der Karte steht **Antwort zeigen** (ein Tipp auf die Karte dreht sie genauso um). An derselben Stelle
-erscheinen dann die Bewertungen; nichts auf dem Bildschirm verrutscht:
+Unter der Karte steht **Antwort zeigen** (ein Tipp auf die Karte dreht sie genauso um). Die umgedrehte Karte zeigt
+die Frage klein über der Antwort, damit du vergleichen kannst. An derselben Stelle wie **Antwort zeigen** erscheinen
+dann die Bewertungen; nichts auf dem Bildschirm verrutscht:
 
 - **Nicht gewusst** – oder die Karte nach links wischen.
 - **Gewusst** – oder die Karte nach rechts wischen.
-- **Kann ich** – oder die Karte nach oben wischen. Damit sagst du wörds, dass du die Karte sicher kannst: Sie kommt
-  ab jetzt nur noch ab und an. Einen Moment lang zeigt die nächste Karte
-  **Als gekonnt markiert** mit **Rückgängig** statt **Antwort zeigen**, falls es ein Versehen war.
+- **Kann ich – seltener abfragen**, der kleinere Knopf darüber – oder die Karte nach oben wischen. Damit sagst du
+  wörds, dass du die Karte sicher kannst: Sie kommt ab jetzt nur noch ab und an. Einen Moment lang zeigt die nächste
+  Karte **Als gekonnt markiert** mit **Rückgängig** statt **Antwort zeigen**, falls es ein Versehen war.
 
 Sei ehrlich: wörds plant deine Wiederholungen nach diesen Antworten. Deshalb kannst du erst bewerten, wenn die
 Antwort zu sehen ist. Die Karte gleitet danach in die Richtung der Bewertung hinaus: grün nach rechts, rot nach
@@ -149,7 +150,7 @@ links, nach oben bei **Kann ich**. Im Kindermodus gibt es nur **Nicht gewusst** 
 Außerdem auf dem Kartenbildschirm:
 
 - **Oben** stehen die Lektion und die wievielte Karte der ganzen Sitzung gerade dran ist, zum Beispiel *Karte 12 von
-  47*. Der Balken darunter zeigt, wie viele du schon bewertet hast.
+  47*. Eine lange Lektion wird in Runden zu 20 Karten abgefragt; oben steht trotzdem nur ihr Name. Der Balken darunter zeigt, wie viele du schon bewertet hast.
 - Der **Lautsprecher** spielt die Aussprache mit der Sprachausgabe deines Geräts ab. Fehlt die Stimme für die
   Sprache, bietet wörds an, sie zu installieren.
 - **Rückgängig** (der Pfeil oben rechts) nimmt die letzte Antwort zurück. Nach jeder Bewertung pulsiert er kurz,
@@ -214,8 +215,7 @@ Liegt wörds daneben, tippe auf **Ich hatte recht**, dann zählt die Antwort als
 steht an derselben Stelle **Kann ich**: Damit markierst du die Karte als sicher gewusst. **Lösung zeigen** gibt eine
 Karte auf; sie zählt dann als nicht gewusst. Was du eintippst, wird nie gespeichert.
 
-Eintippen geht in beiden Richtungen. Für die heutige Wiederholung schaltest du es unter **Einstellungen → Tägliche
-Wiederholung → Antworten eintippen** ein.
+Eintippen geht in beiden Richtungen. Für die heutige Wiederholung schaltest du es unter **Einstellungen → Lernen → Antworten eintippen** ein.
 
 ## Per Sprache abfragen lassen (experimentell)
 
@@ -259,8 +259,8 @@ Hat eine andere Inhaltsart heute noch Karten zur Wiederholung, bietet die Zusamm
 
 ![Eine Gruppe ist geschafft](../../images/de/06-group-done.png) ![Die Zusammenfassung der Sitzung](../../images/de/07-session-complete.png)
 
-**Unbekannte Karten nochmal üben** startet eine kurze Sitzung nur mit den Karten, die du nicht wusstest.
-**Fertig** führt zurück in die Bibliothek.
+***n* Wörter nochmal üben** startet eine kurze Sitzung nur mit den Wörtern, die du nicht wusstest, in den Richtungen,
+in denen du sie nicht wusstest. **Fertig** führt zurück in die Bibliothek.
 
 ## Heutige Wiederholung
 
@@ -284,7 +284,7 @@ Jede Antwort fließt in deinen Plan ein: in einer normalen Sitzung genauso wie i
 
 ## Erinnerung und Widget
 
-**Einstellungen → Tägliche Wiederholung → Tägliche Erinnerung** schickt zur gewählten Uhrzeit eine Benachrichtigung
+**Einstellungen → Lernen → Tägliche Erinnerung** schickt zur gewählten Uhrzeit eine Benachrichtigung
 (19:00 Uhr, wenn du nichts änderst), aber nur an Tagen, an denen die heutige Wiederholung noch Karten für dich hat.
 Beim Einschalten fragt sie nach der Erlaubnis für Benachrichtigungen; die Benachrichtigung nennt keine Wörter.
 
@@ -308,11 +308,11 @@ Unter der Wiederholung zeigt der Fortschritt:
   und **Beenden**, um sie zu schließen. Es ist immer nur eine Übung offen: Startest du eine andere (Schwachstellen, die
   heutigen neuen Wörter noch einmal), fragt wörds, ob du die offene fortsetzen oder an ihrer Stelle die neue beginnen
   willst.
-- **Gelernt nach Lektionen**: was du schon gelernt hast, zum Wiederholen (siehe [Mein Fortschritt](#mein-fortschritt)).
+- **Gelernt nach Lektionen**: was du schon gelernt hast, zum Üben (siehe [Gelernt nach Lektionen](#gelernt-nach-lektionen)).
 - **Artikel üben**, wenn deine Pakete Nomen haben (siehe [Artikel üben](#artikel-üben)).
 - **Schwierige Wörter**: Wörter, die du dreimal oder öfter vergessen hast, nachdem du sie schon konntest. Tippe auf
-  die Karte, um sie zu sehen. In der Liste kannst du ein Wort **bearbeiten** (ein Wort eines installierten Pakets
-  bearbeitest du in einer Kopie des Pakets, die deinen Fortschritt übernimmt) oder **zurücksetzen**, um es von vorn
+  die Karte, um sie zu sehen. Im Menü (⋮) eines Worts kannst du es **bearbeiten** (ein Wort eines installierten Pakets
+  bearbeitest du in einer Kopie des Pakets, die deinen Fortschritt übernimmt) oder seinen **Fortschritt zurücksetzen**, um es von vorn
   zu lernen. Ein Wort verschwindet aus der Liste, sobald du es drei Wochen lang behältst. In der Bibliothek, im Editor
   und auf der Antwortseite einer Karte sind diese Wörter als **Schwierig** markiert.
 - **Coins**, im Kindermodus (siehe [Kindermodus und Coins](#kindermodus-und-coins)).
@@ -321,10 +321,10 @@ Unter der Wiederholung zeigt der Fortschritt:
 
 ![Schwierige Wörter](../../images/de/26-difficult-words.png)
 
-## Mein Fortschritt
+## Gelernt nach Lektionen
 
 Im Bereich **Fortschritt** steht unter der heutigen Wiederholung **Gelernt nach Lektionen**: alles, was du schon
-gelernt hast, Lektion für Lektion, damit du es ohne Lernplan wiederholen kannst. Die Liste entsteht von selbst: Ein
+gelernt hast, Lektion für Lektion, damit du es ohne Lernplan üben kannst. Die Liste entsteht von selbst: Ein
 Wort gilt als gelernt, sobald du es einmal beantwortet hast, egal wie du es bewertet hast. Lektionen, in denen du noch
 nichts gelernt hast, fehlen, ebenso die Wörter einer Lektion, die du noch nicht gelernt hast.
 
@@ -332,10 +332,10 @@ nichts gelernt hast, fehlen, ebenso die Wörter einer Lektion, die du noch nicht
   wechseln die Chips oben, und die Bibliothek wechselt mit.
 - **Was du gelernt hast.** Zum Beispiel *38 Wörter gelernt, von 120 im Paket*, mit einem Balken ihrer
   [Stufen](#statistik).
-- **Alles wiederholen** fragt alles Gelernte ab, in Runden zu 40 Karten, die unsichersten zuerst. Für die nächste
+- **Alles üben** fragt alles Gelernte ab, in Runden zu 40 Karten, die unsichersten zuerst. Für die nächste
   Runde tippst du danach wieder darauf.
 - **Lektionen.** Jede sagt, wie viel du von ihr gelernt hast (*12 von 15 gelernt*). Hake mehrere an, um sie zusammen
-  zu wiederholen: Die Leiste unten nennt, wie viele Lektionen und Wörter angehakt sind, **Wiederholen** startet, **✕**
+  zu üben: Die Leiste unten nennt, wie viele Lektionen und Wörter angehakt sind, **Üben** startet, **✕**
   hebt die Auswahl auf. Ein Tipp auf die Lektion selbst öffnet sie.
 
 Vor dem Start zeigt wörds, wie viele Wörter und Karten drankommen und wie lange es etwa dauert. Du wählst die Richtung
@@ -344,13 +344,13 @@ kommt auch in dieser dran; solche Karten zählen zu den neuen Karten von heute, 
 sind. Die Antworten zählen wie bei jeder Übung für deine Wiederholungen; es ist immer nur eine Übung offen (siehe
 [Fortschritt](#fortschritt)).
 
-![Mein Fortschritt mit zwei angehakten Lektionen](../../images/de/66-my-progress.png) ![Gelerntes wiederholen](../../images/de/68-go-over.png)
+![Gelernt nach Lektionen mit zwei angehakten Lektionen](../../images/de/66-my-progress.png) ![Gelerntes üben](../../images/de/68-go-over.png)
 
 **Die Seite einer Lektion** hat zwei Tabs, wenn die Lektion gelernte Verben hat, die ein Verbpaket des Sprachpaars
 konjugiert; sonst nur den ersten:
 
 - **Wörter** zeigt alle gelernten Wörter der Lektion, auch die Verben, mit ihrer Stufe in jeder Richtung; ein Tipp
-  öffnet die Details. Darüber fragt **Lektion wiederholen** sie alle ab, in jeder Richtung, und **Artikel üben** übt
+  öffnet die Details. Darüber fragt **Lektion üben** sie alle ab, in jeder Richtung, und **Artikel üben** übt
   nur die gelernten Nomen der Lektion (siehe [Artikel üben](#artikel-üben)).
 - **Verben** zeigt die gelernten Verben. Ein Tipp auf ein Verb zeigt alle seine Formen; **Formen üben** startet eine
   Sitzung mit diesen Verben im Verbpaket. Willst du nur einige üben, hake sie an: Unten erscheint eine Leiste, deren
@@ -384,8 +384,8 @@ Der Bereich **Statistik** zeigt die Zahlen:
 
 | Angabe | Bedeutung |
 |---|---|
-| **begonnen** | Karten, die du mindestens einmal beantwortet hast |
-| **Gefestigt** | Karten, die du auch nach drei Wochen oder mehr noch wüsstest |
+| **gelernt** | Karten, die du mindestens einmal beantwortet hast |
+| **3 Wochen sicher** | Karten, die du auch nach drei Wochen oder mehr noch wüsstest |
 | **Fällig** | Karten, die jetzt zur Wiederholung anstehen |
 | **Trefferquote** | Anteil der Antworten mit *Gewusst* |
 
@@ -426,8 +426,8 @@ Details: wann sie wieder drankommt, wie wahrscheinlich du sie heute noch weißt,
 
 ![Die Karten einer Lektion](../../images/de/64-lesson-cards.png) ![Die Details einer Karte](../../images/de/65-card-detail.png)
 
-Bei den Karten einer Lektion öffnet **In Mein Fortschritt wiederholen** diese Lektion in
-[Mein Fortschritt](#mein-fortschritt), und **Plan** beginnt einen [Lernplan](#lernpläne) mit ihr. Ein Lektionsziel aus einer
+Bei den Karten einer Lektion öffnet **Im Fortschritt üben** diese Lektion unter
+[Gelernt nach Lektionen](#gelernt-nach-lektionen), und **Plan** beginnt einen [Lernplan](#lernpläne) mit ihr. Ein Lektionsziel aus einer
 früheren Version ist zu so einem Plan geworden.
 
 ## Schwachstellen üben
@@ -497,7 +497,7 @@ Der Kindermodus macht wörds für Schulkinder motivierender. Er ist aus, bis du 
 
 ![Coins einlösen](../../images/de/54-kid-redeem.png) ![Den Kindermodus ausschalten](../../images/de/55-kid-off.png)
 
-Manche Teile von wörds sind für Eltern und bleiben im Kindermodus verborgen: GitHub-Quellen, Pakete anlegen und
+Manche Teile von wörds sind für Eltern und bleiben im Kindermodus verborgen: die Liste der schwierigen Wörter, GitHub-Quellen, Pakete anlegen und
 ändern (Editor und Foto-Import), Pakete löschen und [Lernpläne](#lernpläne) anlegen oder ändern (Pläne wirken weiter).
 Auch die ausführliche [Statistik](#statistik) bleibt verborgen, außer du schaltest **Statistik zeigen** ein; dann zeigt
 sie, was dein Kind schon kann, als eine große Zahl und Sterne für jede Lektion; Fehler, das Konjugationsraster und
@@ -509,12 +509,12 @@ Sprachpaare. Den Lernfortschritt zurückzusetzen behält die Coins.
 
 ## Sprachpakete
 
-Alle Inhalte kommen in Sprachpaketen. Du öffnest sie über das Kisten-Symbol in der Bibliothek oder über
+Alle Inhalte kommen in Sprachpaketen. Du öffnest sie über das Paket-Symbol in der Bibliothek oder über
 **Einstellungen → Sprachpakete**.
 
 ![Installierte Pakete](../../images/de/30-packs-installed.png) ![GitHub-Quellen](../../images/de/31-packs-github.png)
 
-**Installiert** listet deine Pakete nach Sprachpaar, mit Version (eigene Pakete haben keine, in der Nähe empfangene zeigen die Version der anderen Seite, bis du sie änderst) und Herkunft (*Integriert*, *Importierte Datei*
+**Installiert** listet deine Pakete nach Sprachpaar, mit Version (eigene Pakete haben keine, in der Nähe empfangene zeigen die Version der anderen Seite, bis du sie änderst) und Herkunft (*Mitgeliefert*, *Importierte Datei*
 oder *GitHub*).
 
 - **Datei importieren** installiert oder aktualisiert ein Paket aus einer `.linguapack`-Datei, zum Beispiel aus
@@ -559,7 +559,7 @@ jedem anderen Paket.
 **Ein Paket erstellen.** Tippe in den **Sprachpaketen** auf die Plus-Taste und wähle **Neues Paket** (oder **Neues
 Paket aus Foto**, siehe [Wörter aus Fotos](#wörter-aus-fotos)). Gib einen Titel ein, die Sprache, die du kannst, und
 die, die du lernst, in welche Richtungen die Karten gelernt werden können (**Beide**, **Erkennen** oder **Bilden**)
-und eine Lizenz, dann tippe auf **Erstellen**. Der Editor öffnet sich. Mit **Paket-Einstellungen** oben im Editor
+und eine Lizenz, dann tippe auf **Erstellen**. Der Editor öffnet sich. Mit **Paket-Einstellungen** im Menü (⋮) oben im Editor
 änderst du das alles später; die Sprachen stehen fest, sobald das Paket Wörter enthält.
 
 **Wörter hinzufügen.** Tippe unten auf die Plus-Taste und wähle **Wort hinzufügen**. Ein Wort und seine Übersetzung
@@ -673,17 +673,15 @@ Ergebnis hell und dunkel.
 
 ### Lernen
 
-- **Frage auf der Rückseite zeigen**: Die umgedrehte Karte zeigt die Frage klein über der Antwort, zum Vergleichen
-  (normalerweise aus).
+Die Seite hat drei Abschnitte: Antworten, Tägliche Wiederholung und Erweitert.
+
 - **Antworten eintippen**: In der täglichen Wiederholung und beim [Üben von Schwachstellen](#schwachstellen-üben)
   tippst du jede Antwort ein, statt die Karte umzudrehen. Lektionen fragen das beim Start.
 - **Fehlende Akzente akzeptieren** lässt eine Antwort, die sich nur in Akzenten unterscheidet, als fast richtig
   gelten; ausgeschaltet ist sie falsch.
 - **Fehlenden Artikel akzeptieren** lässt ein Nomen ohne Artikel als fast richtig gelten; ausgeschaltet ist es falsch.
-- **Lernfortschritt zurücksetzen** löscht alle Antworten und Sitzungen, auch die des Artikeltrainings. Installierte
-  Pakete und die Coins des Kindermodus bleiben. Das lässt sich nicht rückgängig machen.
 
-### Tägliche Wiederholung
+#### Tägliche Wiederholung
 
 - **Wie gründlich**: wie sicher du eine Karte noch können sollst, wenn sie wiederkommt: **Entspannt** (85 %),
   **Normal** (90 %, voreingestellt) oder **Gründlich** (95 %). Gründlicher heißt häufiger wiederholen. Einen genauen
@@ -692,16 +690,20 @@ Ergebnis hell und dunkel.
   enthält.
 - **Tägliche Erinnerung** und ihre **Uhrzeit**: siehe [Erinnerung und Widget](#erinnerung-und-widget).
 
-### Erweitert
+#### Erweitert
 
 Feineinstellungen, die die meisten nie brauchen.
 
-- **Behalten**: der genaue Wert, 80 bis 97 %; die Seite Tägliche Wiederholung bietet ihn in drei Stufen an.
+- **Behalten**: der genaue Wert, 80 bis 97 %; der Abschnitt Tägliche Wiederholung bietet ihn in drei Stufen an.
 - **Pfeile zurück und vor**: ob die Pfeile auf einer Karte **Seite für Seite** oder **Karte für Karte** blättern; siehe
   [Zurückblättern und korrigieren](#zurückblättern-und-korrigieren).
 - **Gefestigte Karten in Lektionen**: ob eine Sitzung aus der Bibliothek gefestigte Karten **Immer**, als
   **Stichprobe** von einem Fünftel (normal) oder **Nie** abfragt. Die heutige Wiederholung betrifft das nicht; siehe
   [Eine Sitzung starten](#eine-sitzung-starten).
+
+Ganz unten, abgesetzt und rot: **Lernfortschritt zurücksetzen** löscht alle Antworten und Sitzungen, auch die des
+Artikeltrainings. Installierte Pakete und die Coins des Kindermodus bleiben. wörds fragt vorher; es lässt sich nicht
+rückgängig machen.
 
 ### Aussprache
 
@@ -790,9 +792,9 @@ Prüfung berichtigen, bevor etwas importiert wird.
 Ausblenden**. Sind alle Pakete ausgeblendet, sagt die Bibliothek das; importiere oder erstelle ein Paket oder blende
 eins wieder ein.
 
-**Mir kommen Wörter, die ich sicher kann.** Tippe in einer Sitzung aus der Bibliothek unter den Bewertungen auf **Kann
+**Mir kommen Wörter, die ich sicher kann.** Tippe in einer Sitzung aus der Bibliothek über den Bewertungen auf **Kann
 ich – seltener abfragen**; die Karte kommt dann nur noch ab und an. Karten, die du seit Wochen sicher weißt, lassen
-Lektionssitzungen ohnehin bis auf wenige aus; **Einstellungen → Gefestigte Karten in Lektionen** ändert das.
+Lektionssitzungen ohnehin bis auf wenige aus; **Einstellungen → Lernen → Gefestigte Karten in Lektionen** ändert das.
 
 **Ich will von vorn anfangen.** **Einstellungen → Lernen → Lernfortschritt zurücksetzen** löscht alle Antworten; die Pakete
 bleiben installiert.

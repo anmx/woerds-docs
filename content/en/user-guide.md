@@ -8,7 +8,7 @@ wörds works offline, needs no account and shows no ads. It comes with Italian f
 120 everyday words); more language packs can be added from a file or from GitHub, and you can make your own,
 also from photos of a word list.
 
-This guide describes wörds 2.6.2. The screenshots show the Terracotta color scheme; your app may use other colors.
+This guide describes wörds 2.7.0. The screenshots show the Terracotta color scheme; your app may use other colors.
 
 ## Getting started
 
@@ -59,7 +59,7 @@ divided into lessons, and each lesson into items: a verb with all its forms, or 
 - **Make a study plan** under the button plans the selected pack and chip over the coming weeks; see
   [Study plans](#study-plans).
 - With two or more language pairs installed, tap the pair under the title to switch between them.
-- The **box icon** at the top right opens the [language packs](#language-packs).
+- The **package icon** at the top right opens the [language packs](#language-packs).
 
 To study only some items, tick them. **Select all** ticks a whole lesson; **Clear** at the top removes the
 selection. The button at the bottom shows how many items you have chosen and starts them with your last setup; the
@@ -129,14 +129,15 @@ A card shows a prompt. Say or think the answer, then tap the card to flip it.
 
 ![The front of a card](../../images/en/04-card-front.png) ![The answer](../../images/en/05-card-answer.png)
 
-Below the card is **Reveal answer** (tapping the card turns it just the same). The grades then appear in the same
-place; nothing on the screen moves:
+Below the card is **Reveal answer** (tapping the card turns it just the same). The flipped card shows the question
+small above the answer, so you can compare. The grades then appear where **Reveal answer** was; nothing on the screen
+moves:
 
 - **Didn't know it**, or swipe the card to the left.
 - **Knew it**, or swipe the card to the right.
-- **I know this**, or swipe the card up. It tells wörds that you know this card well: it comes up only now and then
-  from now on. For a moment the next card shows **Marked as known** with **Undo** in place of **Reveal answer**, in
-  case it was a slip.
+- **I know this – ask rarely**, the smaller button above them, or swipe the card up. It tells wörds that you know this
+  card well: it comes up only now and then from now on. For a moment the next card shows **Marked as known** with
+  **Undo** in place of **Reveal answer**, in case it was a slip.
 
 Be honest: wörds plans your reviews from these answers. That is also why you can grade only once the answer is
 visible. The card then leaves the way it was graded: green to the right, red to the left, up for **I know this**. In
@@ -144,7 +145,8 @@ kid mode there are only **Didn't know it** and **Knew it**.
 
 More on the card screen:
 
-- The **top** shows the lesson and which card of the whole session you are on, for example *Card 12 of 47*. The bar
+- The **top** shows the lesson and which card of the whole session you are on, for example *Card 12 of 47*. A long
+  lesson is asked in rounds of 20 cards; the top still shows only its name. The bar
   below it shows how many you have graded.
 - The **speaker** plays the pronunciation with your device's text-to-speech voice. If the voice for the language is
   missing, wörds offers to install it.
@@ -209,7 +211,7 @@ If wörds got it wrong, tap **I was right** to count the answer as known. After 
 same place marks the card as known well. **Show answer** gives up on a card; it then
 counts as not known. What you type is never stored.
 
-Typing works in both directions. For today's review, turn it on in **Settings → Daily review → Type answers**.
+Typing works in both directions. For today's review, turn it on in **Settings → Learning → Type answers**.
 
 ## Being quizzed by voice (experimental)
 
@@ -248,7 +250,7 @@ more than one. If another kind of content still has cards for today's review, th
 
 ![A finished group](../../images/en/06-group-done.png) ![The session summary](../../images/en/07-session-complete.png)
 
-**Practise unknown cards again** starts a short session with just the cards you did not know. **Done** returns to the
+**Practise *n* words again** starts a short session with just the words you did not know, in the directions you did not know them. **Done** returns to the
 library.
 
 ## Today's review
@@ -272,7 +274,7 @@ Every answer counts towards your schedule: in a normal session as well as in the
 
 ## Reminder and widget
 
-**Settings → Daily review → Daily reminder** sends a notification at the time you choose (19:00 unless you change it),
+**Settings → Learning → Daily reminder** sends a notification at the time you choose (19:00 unless you change it),
 but only on days when today's review still has cards for you. It asks for permission to show notifications when you
 turn it on; the notification names no words.
 
@@ -294,10 +296,10 @@ Below the review, Progress shows:
 - **Open practice**, while one is unfinished: how many cards it has left, **Continue** to go on with it, and **End**
   to close it. Only one practice is open at a time: if you start another one (weak spots, today's new words again),
   wörds asks whether to continue the open one or start the new one in its place.
-- **Learned, by lesson**: what you have learned, to go over again (see [My progress](#my-progress)).
+- **Learned, by lesson**: what you have learned, to go over again (see [Learned, by lesson](#learned-by-lesson)).
 - **Practise articles**, with nouns in your packs (see [Practising articles](#practising-articles)).
 - **Difficult words**: words you forgot three times or more after you had known them. Tap the card to see them. From
-  the list you can **edit** a word (a word of an installed pack is edited in a copy of the pack, which keeps your
+  a word's menu (⋮) you can **edit** it (a word of an installed pack is edited in a copy of the pack, which keeps your
   progress), or **reset** it to learn it from scratch. A word leaves the list once you remember it for three weeks.
   In the library, the editor and on the answer side of a card, these words are marked **Difficult**.
 - **Coins**, in kid mode (see [Kid mode and coins](#kid-mode-and-coins)).
@@ -306,7 +308,7 @@ Below the review, Progress shows:
 
 ![Difficult words](../../images/en/26-difficult-words.png)
 
-## My progress
+## Learned, by lesson
 
 On the **Progress** tab, below today's review, **Learned, by lesson** lists what you have learned, lesson by lesson, so you
 can go over it again without a study plan. It is built by itself: a word counts as learned as soon as you have
@@ -328,7 +330,7 @@ direction (or both) and whether to flip or type. A card you have only ever answe
 in this one too; such cards count among today's new cards, and wörds says up front how many there are. The answers
 count for your reviews, like any practice; only one practice is open at a time (see [Progress](#progress)).
 
-![My progress with two lessons ticked](../../images/en/66-my-progress.png) ![Going over what you learned](../../images/en/68-go-over.png)
+![Learned, by lesson, with two lessons ticked](../../images/en/66-my-progress.png) ![Going over what you learned](../../images/en/68-go-over.png)
 
 **A lesson's page** has two tabs when the lesson has learned verbs that a verb pack of the language pair conjugates;
 otherwise only the first:
@@ -367,8 +369,8 @@ The **Statistics** tab shows the figures:
 
 | Figure | Meaning |
 |---|---|
-| **started** | Cards you have answered at least once |
-| **Remembered** | Cards you would still know after three weeks or more |
+| **learned** | Cards you have answered at least once |
+| **Secure for 3 weeks** | Cards you would still know after three weeks or more |
 | **Due** | Cards that are due for review now |
 | **Accuracy** | Share of answers marked *Knew it* |
 
@@ -408,7 +410,7 @@ from scratch, or **edit** it if it is one of your own words.
 
 ![The cards of a lesson](../../images/en/64-lesson-cards.png) ![A card's details](../../images/en/65-card-detail.png)
 
-On a lesson's cards, **Go over in My progress** opens that lesson in [My progress](#my-progress), and **Plan** starts
+On a lesson's cards, **Go over in Progress** opens that lesson under [Learned, by lesson](#learned-by-lesson), and **Plan** starts
 a [study plan](#study-plans) with it. A lesson goal from an earlier version
 has become such a plan.
 
@@ -475,7 +477,7 @@ Kid mode makes wörds more motivating for school children. It is off until you t
 
 ![Trading coins in](../../images/en/54-kid-redeem.png) ![Turning kid mode off](../../images/en/55-kid-off.png)
 
-Some parts of wörds are for parents and stay hidden in kid mode: GitHub sources, making and changing packs (the editor
+Some parts of wörds are for parents and stay hidden in kid mode: the list of difficult words, GitHub sources, making and changing packs (the editor
 and photo import), deleting packs, and making or changing [study plans](#study-plans) (plans keep working). The
 detailed [statistics](#statistics) are hidden too, unless you turn on **Show the statistics**; then they show what
 your child knows already as one big number, and stars for each lesson; mistakes, the conjugation grid and **I know
@@ -487,7 +489,7 @@ progress keeps the coins.
 
 ## Language packs
 
-All content comes in language packs. Open them from the box icon in the library, or via **Settings → Language
+All content comes in language packs. Open them from the package icon in the library, or via **Settings → Language
 packs**.
 
 ![Installed packs](../../images/en/30-packs-installed.png) ![GitHub sources](../../images/en/31-packs-github.png)
@@ -530,7 +532,7 @@ Make a pack of your own words, for example the vocabulary of your textbook, and 
 **Create a pack.** In **Language packs**, tap the add button and choose **New pack** (or **New pack from photo**, see
 [Words from photos](#words-from-photos)). Enter a title, the language you know and the one you are learning, which
 way the cards can be studied (**Both**, **Recognize** or **Produce**) and a license, then tap **Create**. The editor
-opens. **Pack settings** in the editor's top bar changes all of this later; the languages are fixed once the pack has
+opens. **Pack settings** in the menu (⋮) of the editor's top bar changes all of this later; the languages are fixed once the pack has
 words.
 
 **Add words.** Tap the add button at the bottom and choose **Add word**. A word and its translation are enough. **Save
@@ -634,16 +636,14 @@ light and dark.
 
 ### Learning
 
-- **Show the question on the back**: the flipped card repeats the question small above the answer, to compare with
-  (normally off).
+The page has three sections: Answers, Daily review and Advanced.
+
 - **Type answers**: in the daily review and when [practising weak spots](#practising-weak-spots), you type each answer
   instead of flipping the card. Lessons ask when they start.
 - **Accept missing accents** counts an answer that differs only in accents as almost right; turned off, it is wrong.
 - **Accept a missing article** counts a noun without its article as almost right; turned off, it is wrong.
-- **Reset learning progress** deletes all answers and sessions, including those of the article practice. Installed
-  packs and kid mode coins stay. This cannot be undone.
 
-### Daily review
+#### Daily review
 
 - **How thoroughly**: how sure you want to be that you still know a card when it comes back: **Relaxed** (85 %),
   **Normal** (90 %, the default) or **Thorough** (95 %). More thorough means more frequent reviews. An exact value can be
@@ -651,16 +651,19 @@ light and dark.
 - **New cards per day** and **Reviews per day at most** limit how much each day's review contains.
 - **Daily reminder** and its **Time**: see [Reminder and widget](#reminder-and-widget).
 
-### Advanced
+#### Advanced
 
 Fine tuning most learners never need.
 
-- **Remember**: the exact retention, 80 to 97 %; the Daily review page offers it in three steps.
+- **Remember**: the exact retention, 80 to 97 %; the Daily review section offers it in three steps.
 - **Back and forward arrows**: whether the arrows on a card go **one side at a time** or **one card at a time**; see
   [Looking back and correcting](#looking-back-and-correcting).
 - **Consolidated cards in lessons**: whether a session from the library asks consolidated cards **Always**, a
   **Sample** of a fifth of them (normally), or **Never**. Today's review is not affected; see
   [Starting a session](#starting-a-session).
+
+At the very bottom, set apart and in red: **Reset learning progress** deletes all answers and sessions, including those
+of the article practice. Installed packs and kid mode coins stay. wörds asks first; it cannot be undone.
 
 ### Pronunciation
 
@@ -745,8 +748,8 @@ anything is imported.
 **I do not want to learn Italian.** Hide the built-in Italian packs: **Language packs → ⋮ → Hide**. If every pack is
 hidden, the library says so; import or create a pack, or show one again.
 
-**I keep getting words I know well.** In a session from the library, grade them **I know this** (or swipe them up); the card then comes up only now and then. Cards you know for weeks are left out of lesson sessions anyway,
-apart from a few; **Settings → Consolidated cards in lessons** changes that.
+**I keep getting words I know well.** In a session from the library, tap **I know this – ask rarely** above the grades (or swipe the card up); the card then comes up only now and then. Cards you know for weeks are left out of lesson sessions anyway,
+apart from a few; **Settings → Learning → Consolidated cards in lessons** changes that.
 
 **I want to start over.** **Settings → Learning → Reset learning progress** deletes all answers; the packs stay installed.
 
