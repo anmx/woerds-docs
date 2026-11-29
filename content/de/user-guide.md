@@ -45,9 +45,9 @@ Heute beantwortet eine Frage: Was mache ich jetzt? Von oben nach unten zeigt es:
 
 - **Offene Sitzungen.** Jede Sitzung, die du vor ihrer letzten Karte verlassen hast, hat eine Zeile: *Offene Sitzung*
   über ihrem Namen (das Paket einer Lektion, *Heutige Wiederholung* oder *Übung*), wie viele Wörter sie (noch) hat,
-  **Weiter** und **✕**. **✕** verwirft sie, nachdem du bestätigt hast: Sie lässt sich nicht mehr fortsetzen, und deine
-  bisherigen Antworten bleiben gespeichert. Pro Paket und Art von Inhalt bleibt eine Sitzung offen, dazu eine Übung;
-  Heute zeigt sie alle.
+  **Fortsetzen** und **✕**. **✕** verwirft sie, nachdem du bestätigt hast: Sie lässt sich nicht mehr fortsetzen, und
+  deine bisherigen Antworten bleiben gespeichert. Pro Paket und Art von Inhalt bleibt eine Sitzung offen, dazu eine
+  Übung; Heute zeigt sie alle.
 - **Heutige Wiederholung.** Die Karte *Heute dran* zeigt, wie viele Wörter und Formen heute warten (zum Beispiel
   *12 Wörter und Formen*), wie viele davon fällig und wie viele neu sind und wie lange es etwa dauert. **Heute lernen**
   startet sie; ist sie begonnen, heißt der Knopf **Heutige Wiederholung fortsetzen**. Siehe
@@ -59,7 +59,8 @@ Heute beantwortet eine Frage: Was mache ich jetzt? Von oben nach unten zeigt es:
   - **+ 10 weitere neue Wörter** (dein Tageslimit) startet eine Übung mit so vielen neuen Wörtern über die heutige
     Wiederholung hinaus. Über dein Tageslimit hinaus fragt wörds vorher: Mehr neue Wörter heute bedeuten mehr
     Wiederholungen in den nächsten Tagen. **10 weitere lernen** legt los, mit **Abbrechen** warten sie bis morgen.
-- **Für heute geschafft**, sobald nichts mehr wartet und du heute gelernt hast, mit der Zahl der heute geübten Wörter.
+- **Für heute geschafft**, sobald nichts mehr wartet und du heute gelernt hast, mit der Zahl der heute geübten Wörter
+  (und Formen).
   **Heutige neue Wörter nochmal üben** geht die Wörter, die du heute zum ersten Mal gelernt hast, über alle Pakete noch
   einmal durch. **+ 10 weitere neue Wörter** steht auch hier.
 - **Gerade nichts fällig**, an einem Tag, an dem nichts fällig ist und du noch nicht gelernt hast. **Zur Bibliothek**
@@ -79,8 +80,9 @@ Heute beantwortet eine Frage: Was mache ich jetzt? Von oben nach unten zeigt es:
 Auf einem breiten Bildschirm hat Heute zwei Spalten: links die offenen Sitzungen und die heutige Wiederholung, rechts
 das gezielte Üben und die Lernpläne.
 
-Startest du eine Übung, während eine andere Übung offen ist, fragt wörds zuerst: Mit **Weiter** setzt du die offene fort, mit
-**Neu beginnen** tritt die neue an ihre Stelle. Deine bisherigen Antworten bleiben so oder so gespeichert.
+Startest du eine Übung, während eine andere Übung offen ist, fragt wörds zuerst: Mit **Offene fortsetzen** machst du mit
+der offenen weiter, mit **Neue beginnen** tritt die neue an ihre Stelle, **Abbrechen** lässt beides, wie es ist. Deine
+bisherigen Antworten bleiben so oder so gespeichert.
 
 ## So funktioniert die heutige Wiederholung
 
@@ -393,15 +395,15 @@ Jede Sitzung fragt ihre Karten in gemischter Reihenfolge ab, damit du ein Wort n
 eine Sitzung beide Richtungen ab – etwa die heutige Wiederholung –, kommt erst jede Karte aus deiner Sprache, dann jede
 in der anderen Richtung, jede Runde für sich gemischt. Eine Sitzung, die du fortsetzt, behält ihre Reihenfolge. Die
 Karten kommen in Runden zu 20; jede Karte zeigt, zu welcher Lektion oder welchem Verb und welcher Zeit sie gehört. Nach
-jeder Runde zeigt wörds, wie es lief und was als Nächstes kommt. Am Ende siehst du, wie viele Wörter du wusstest und wie
-viele noch nicht (ein Wort in beiden Richtungen zählt als gewusst, wenn du es in beide Richtungen wusstest), aufgeteilt
-nach Lektion oder Verb und Zeit, wenn es mehrere waren. Hat eine andere Inhaltsart heute noch Wörter zur Wiederholung,
-bietet die Zusammenfassung sie als nächsten Schritt an.
+jeder Runde zeigt wörds, wie es lief und was als Nächstes kommt. Am Ende siehst du, wie viele Wörter (bei Verben Formen)
+du geübt hast, wie viele du wusstest und wie viele noch nicht (ein Wort in beiden Richtungen zählt als gewusst, wenn du
+es in beide Richtungen wusstest), aufgeteilt nach Lektion oder Verb und Zeit, wenn es mehrere waren. Hat eine andere
+Inhaltsart heute noch Wörter zur Wiederholung, bietet die Zusammenfassung sie als nächsten Schritt an.
 
 ![Die Zusammenfassung der Sitzung](../../images/de/07-session-complete.png)
 
-***n* Wörter nochmal üben** startet eine kurze Sitzung nur mit den Wörtern, die du nicht wusstest, in den Richtungen,
-in denen du sie nicht wusstest. **Fertig** führt dorthin zurück, wo du die Sitzung gestartet hast.
+***n* Wörter nochmal üben** (bei Verben *Formen*) startet eine kurze Sitzung nur mit dem, was du nicht wusstest, in den
+Richtungen, in denen du sie nicht wusstest. **Fertig** führt dorthin zurück, wo du die Sitzung gestartet hast.
 
 ## Fortschritt
 
@@ -417,7 +419,8 @@ Der Tab **Fortschritt** zeigt, wie dein Lernen läuft, für das ganze Sprachpaar
   Ein Tipp öffnet die Statistik im Detail.
 - **Lektionen in der Bibliothek ansehen**: Die Lektionen, mit dem, was du von jeder gelernt hast, stehen in der
   Bibliothek.
-- **Die nächsten 7 Tage**: wie viele Karten an jedem Tag fällig sind; überfällige zählen für heute.
+- **Die nächsten 7 Tage**: wie viele Wörter und Formen an jedem Tag fällig sind, gezählt wie auf Heute; überfällige
+  zählen für heute.
 - **Die letzten 12 Wochen**: ein Kalender der Tage, an denen du gelernt hast; je dunkler ein Tag, desto mehr Antworten.
 
 Jedes Diagramm hat **Als Liste zeigen**, um seine Zahlen als Tabelle zu lesen; Screenreader hören eine Zusammenfassung.

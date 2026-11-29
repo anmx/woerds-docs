@@ -54,7 +54,7 @@ Today answers one question: what should I do now? It shows, from top to bottom:
   - **+ 10 more new words** (your daily limit) starts a practice with that many new words beyond today's review. Past
     your daily limit, wörds asks first: more new words today mean more reviews in the next days. **Study 10 more**
     goes ahead, **Cancel** lets them wait until tomorrow.
-- **Done for today**, once nothing waits and you have studied today, with how many words you practised.
+- **Done for today**, once nothing waits and you have studied today, with how many words (and forms) you practised.
   **Practise today's new words again** goes once more through the words you first studied today, across all packs.
   **+ 10 more new words** is here too.
 - **Nothing due right now**, on a day when nothing is due and nothing studied yet. **To the library** leads to new
@@ -73,8 +73,8 @@ Today answers one question: what should I do now? It shows, from top to bottom:
 On a wide screen Today has two columns: the open sessions and today's review on the left, targeted practice and the
 study plans on the right.
 
-If you start a practice while another practice is open, wörds asks first: **Continue** the open one, or **Start anew**
-with the new one in its place. Your answers so far stay saved either way.
+If you start a practice while another practice is open, wörds asks first: **Continue the open one**, **Start the new
+one** in its place, or **Cancel** to leave both as they are. Your answers so far stay saved either way.
 
 ## How today's review works
 
@@ -368,17 +368,17 @@ typing.
 ## End of a session
 
 Every session asks its cards in mixed order, so you cannot guess a word from the one before it. Where a session asks
-both directions – today's review, for example – it first asks every card from your language, then every card the
-other way round, each round mixed on its own. A session you continue keeps its order. The cards come in rounds of 20;
-each card shows the lesson or verb and tense it belongs to. After each round wörds shows how it went and what comes
-next. At the end you see how many words you knew and how many not yet (a word asked in both directions counts as known
-when you knew it both ways), per lesson or verb and tense when there was more than one. If another kind of content
-still has words for today's review, the summary offers it as the next step.
+both directions – today's review, for example – it first asks every card from your language, then every card the other
+way round, each round mixed on its own. A session you continue keeps its order. The cards come in rounds of 20; each
+card shows the lesson or verb and tense it belongs to. After each round wörds shows how it went and what comes next. At
+the end you see how many words (for verbs, forms) you practised, how many you knew and how many not yet (a word asked in
+both directions counts as known when you knew it both ways), per lesson or verb and tense when there was more than one.
+If another kind of content still has words for today's review, the summary offers it as the next step.
 
 ![The session summary](../../images/en/07-session-complete.png)
 
-**Practise *n* words again** starts a short session with just the words you did not know, in the directions you did
-not know them. **Done** returns to where you started the session.
+**Practise *n* words again** (for verbs, *forms*) starts a short session with just what you did not know, in the
+directions you did not know them. **Done** returns to where you started the session.
 
 ## Progress
 
@@ -393,7 +393,7 @@ The **Progress** tab shows how your learning goes, for the whole language pair:
   and with several packs a thin bar per pack that says what is left in it (*12 new · 3 shaky*). Tap it for the
   detailed statistics.
 - **See the lessons in the library**: the lessons, with how much of each you have learned, are in the library.
-- **Next 7 days**: how many cards are due each day, overdue ones counted today.
+- **Next 7 days**: how many words and forms are due each day, counted as Today counts them; overdue ones count today.
 - **Last 12 weeks**: a calendar of the days you studied; the darker a day, the more answers you gave.
 
 Every chart has **Show as list** to read its figures as a table; screen readers hear a summary.
