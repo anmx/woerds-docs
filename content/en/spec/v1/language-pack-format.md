@@ -851,3 +851,4 @@ Each template folder has a built archive next to it, such as `templates/minimal-
 | Revision | Date | Changes |
 | --- | --- | --- |
 | 1.0 | 2026-10-26 | First publication, describing format version 1 as read by wörds 0.11.1 |
+| 1.0.1 | 2026-12-01 | No change to the format. The issue-code catalogue lists the codes of pack links (wörds 3.1.0), and the implementer's guide describes sharing a pack by link. |

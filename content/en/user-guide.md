@@ -482,15 +482,45 @@ packs**.
 
 ![Installed packs](../../images/en/30-packs-installed.png)
 
-**Installed** lists your packs by language pair, with version (your own packs have none; one received nearby shows the other side's version until you change it) and origin (*Built in*, *Imported file* or
-*GitHub*).
+**Installed** lists your packs by language pair, with version (your own packs have none; one received nearby shows the other side's version until you change it) and origin (*Built in*, *Imported file*,
+*GitHub* or *Link*).
 
 - **Import file** installs or updates a pack from a `.linguapack` file, for example from your downloads.
+- **Scan QR code** and **Paste link** load a pack from a web address; see below.
 - **Hide** in a pack's menu (⋮) takes it out of the library, Today, the progress and the article practice,
   for example a built-in language you do not want to learn. The pack stays in this list, marked *Hidden*; **Show**
   brings it back with your progress. A hidden pack stays hidden when wörds or the pack is updated.
 - **Remove** in the menu deletes an imported pack. Your learning progress is kept and comes back if you install the
   pack again. Built-in packs cannot be removed, since every app update brings them back; hide them instead.
+
+### Packs from a QR code or link
+
+A pack can live anywhere on the web, for example on a course's site or in a GitHub repository. Whoever recommends it
+shows you its QR code or sends you the link.
+
+1. In Language packs, tap **+** and choose **Scan QR code**. The first time, wörds asks for the camera; the picture
+   stays on your phone and is not stored. Hold the code inside the frame. If you have a link, for example from a chat,
+   choose **Paste link** instead.
+2. wörds shows which address the pack comes from and asks: **Load** or **Cancel**. Only now does the app connect to
+   that server, which sees your IP address while it does, as any website does.
+3. You see what the pack holds: title, languages, number of words, license and a few examples. Tap **Install** or
+   **Discard**.
+
+The pack then has the origin *Link*. The **QR code icon** in its row shows the code again, so others can load it too,
+or lets you copy and share the link. While the sheet is open the screen is fully bright, so the code scans easily.
+**Check for update** in the menu asks the server whether there is a newer version; then **Update** appears, and your
+progress stays. wörds never asks on its own.
+
+Good to know:
+
+- wörds loads only from `https://` addresses of public servers, not from your home network and not from addresses with
+  a user name or password.
+- A link can only add a new pack or update the pack that came from this very link. It never replaces a built-in pack,
+  one installed another way, or one of your own.
+- A pack someone made in wörds becomes a new pack of yours that you can edit.
+- If you scan a shared code with your normal camera app, the browser opens and only downloads the file. Then use
+  **Import file** in wörds, or scan the code in wörds, so the link stays for updates.
+- If a link ends with `#sha256=…`, wörds checks that the file is exactly that one.
 
 **GitHub** installs packs from GitHub repositories that publish a pack index (`lingua-index.json`):
 
@@ -503,6 +533,11 @@ packs**.
 
 wörds checks once a day, on Wi-Fi, whether your sources have new versions, and shows **Update** where one is
 available. Large downloads continue in the background with a notification.
+
+Share a source from its menu (⋮) with **Share as QR code**: whoever scans the code in wörds gets **Add source** with
+the fields filled in. Share a single pack of a public source from the pack's menu with **Share as QR code**; it arrives
+as a link pack. For private repositories the source is always shared, never your token: whoever scans needs access
+and a token of their own. Kid mode has neither scanner nor sharing.
 
 **Every pack is checked before anything is stored.** A damaged file, a pack that does not match its checksum or
 content that breaks the rules is rejected, and wörds tells you why. Nothing on your device changes in that case.
@@ -554,18 +589,19 @@ internet or an account. Both phones need Android 12 or later and wörds open. Th
 1. The person receiving opens the language packs, taps **+** and chooses **Receive nearby (experimental)**. A QR code appears for one
    minute. wörds asks for the permission for nearby devices and to turn on Bluetooth if needed.
 2. The person sharing opens the menu (⋮) of the pack, chooses **Share nearby (experimental)**, checks what would be sent and taps
-   **Photograph code**. The camera app opens: photograph the code on the other screen and confirm the photo.
+   **Scan code**. The scanner opens (the first time, wörds asks for the camera): hold the code on the other screen
+   inside the frame.
 3. Both phones connect. The person receiving sees what the other phone says it offers. Each of you taps **Send** or
    **Receive**; nothing of the pack moves until both have.
 4. The person receiving sees what really arrived and chooses **Keep pack** or **Discard**. A kept pack is always a new
    editable pack: it never replaces one you have, and receiving the same pack twice gives two copies.
 
 Show the code only to the person you want a pack from. It works once. Your learning progress and your name stay on your
-phone. Leaving the screen or the app ends the exchange, and nothing is kept. If a photo cannot be read, avoid reflections
-and try again. The exchange goes directly from phone to phone, end-to-end encrypted; your own and imported packs can be shared
+phone. Leaving the screen or the app ends the exchange, and nothing is kept. If a code is not recognized, avoid reflections,
+hold the phone a little further away or turn on the scanner's light. The exchange goes directly from phone to phone, end-to-end encrypted; your own and imported packs can be shared
 this way, not built-in ones. Only the words of a pack go along, and they arrive as a new, editable pack; pass a pack on only if its license allows that. A pack can have at most 20 MB. Larger packs take several minutes.
 
-wörds uses Bluetooth only on these two screens, and on the sharing side only once the photo has been read. Otherwise
+wörds uses Bluetooth only on these two screens, and on the sharing side only once the code has been read. Otherwise
 the app neither searches nor can be found. If you turned Bluetooth on for this, it stays on until you turn it off,
 because Android does not let apps do that themselves.
 

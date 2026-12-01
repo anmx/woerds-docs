@@ -179,13 +179,15 @@ repository stays available.
 
 ## Download
 
-Checked after a pack is downloaded from a repository, before it is imported.
+Checked after a pack is downloaded from a repository or a pack link, before it is imported. For a pack link, `download.sha256-mismatch` compares with the `#sha256=` in the link.
 
 | Code | Severity | Meaning and fix |
 | --- | --- | --- |
 | `download.size-mismatch` | Error | The archive's size differs from `sizeBytes` in the index. Generate the index from the final archives. |
 | `download.sha256-mismatch` | Error | The archive's SHA-256 differs from `sha256` in the index. |
 | `download.index-mismatch` | Error | The archive's pack id or version differs from the index entry. |
+| `download.changed-without-version` | Error | A pack link now serves other content under the version the learner has installed from it. Raise the version with every change. |
+| `download.link-pack-mismatch` | Error | A pack link now serves a pack with another id than the one installed from it. Give each pack its own address. |
 
 ## Import
 
@@ -194,4 +196,5 @@ Checks of the app when it installs a pack that is valid in itself.
 | Code | Severity | Meaning and fix |
 | --- | --- | --- |
 | `import.user-pack-conflict` | Error | A pack with a `user.` id came from a repository, and the learner has an editable pack with that id. Publish packs under ids without the `user.` prefix. |
+| `import.link-takeover` | Error | A pack link's archive has the id of an installed pack that was not loaded from this very link (a built-in pack, one from a repository, a file or another link). A link may only add a pack or update its own. |
 | `import.not-editable` | Error | A local file with a `user.` id cannot become an editable pack: it has no vocabulary entries, an entry id is used twice, a title is longer than 100 characters, or a picture has no description. See section 13 of the specification. |

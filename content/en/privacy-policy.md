@@ -1,13 +1,13 @@
 # Privacy policy for wörds
 
-Last updated: 2026-11-19
+Last updated: 2026-12-01
 
 wörds is a flashcard app for learning languages, provided by anmx, anmx-dev _at_ pm _dot_ me ("we").
 
 ## In short
 
 wörds does not collect personal data. Everything you do in the app stays on your device, unless you allow online
-speech recognition for being quizzed by voice (see below). There is no account, no advertising, no analytics and no
+speech recognition for being quizzed by voice, or load a pack from a link or a GitHub repository (see below). There is no account, no advertising, no analytics and no
 crash reporting.
 
 ## Data stored on your device
@@ -17,6 +17,7 @@ crash reporting.
 - The packs you make or edit yourself, with their words and pictures
 - While you import words from photos: copies of those photos, a smaller preview of each and the text read from them
   (see below)
+- The addresses of packs you load from a link or QR code, kept with the pack to check for updates and to share it
 - The GitHub sources you add and, for private repositories, your access token. The token is encrypted with a key
   held in your device's secure hardware (Android Keystore). It is shown again only after you confirm with your
   screen lock, and it is never included in backups.
@@ -27,7 +28,7 @@ uninstall the app.
 ## Photos of word lists
 
 You can take a photo with your device's camera app or choose photos in the system photo picker; wörds sees only the
-photos you choose and needs no camera or storage permission. The text is read on your device by a text recognition
+photos you choose. For this it needs no camera or storage permission of its own. The text is read on your device by a text recognition
 engine built into the app (Tesseract); the photos and their text are never uploaded. While an import is open, wörds
 keeps a copy of each photo, a preview and the text read from it in its private storage, which is excluded from
 backups. They are deleted when you finish or discard the import, or after a day if an import is left unfinished.
@@ -44,26 +45,42 @@ from the app's temporary storage after a day.
 This experimental feature is off unless you turn it on in the settings and agree; wörds asks each time you turn it on. While it is off, wörds does not use Bluetooth.
 
 If you and someone next to you choose to, a pack you made or imported can go directly from one phone to the other over Bluetooth.
-It works only while the app is open, after one of you photographs a QR code on the other's screen and both of you
+It works only while the app is open, after one of you scans a QR code on the other's screen and both of you
 confirm. The transfer is end-to-end encrypted and no server is involved, so we receive nothing. The person receiving
-gets the pack's text and pictures, not your learning progress or your name. The photo of the code is read on the
-device and deleted at once. For this, wörds asks for the permission for nearby devices, and only when an exchange
+gets the pack's text and pictures, not your learning progress or your name. The code is read from the camera picture on
+the device, as described below. For this, wörds asks for the permission for nearby devices, and only when an exchange
 starts; it does not use your location. While a code is shown, the phone sends out a Bluetooth signal with an identifier
 that is new every time and tells nothing about you.
 
+## Reading QR codes with the camera
+
+To read a QR code (a pack link, a GitHub source, or the code of an exchange nearby), wörds shows the camera picture
+in the app. Android asks for the camera permission the first time you open a scanner, not before; wörds uses the
+camera only while a scanner is on the screen. The picture is analyzed on your device to find the code. It is never
+stored, recorded or sent anywhere. Devices without a camera can paste a link instead.
+
+## Loading packs from a link
+
+When you scan a QR code with a link to a pack, or paste such a link, wörds first shows the server it leads to and
+connects only after you tap Load. That server, run by whoever published the pack, then receives the technical data of
+the request, such as your IP address, the time, and "woerds-android" as the app name; no account, no cookies and
+nothing about your learning. Its operator's privacy policy applies to that data; we receive none of it. When you check
+a pack from a link for an update, wörds asks the same server again. It never does so in the background.
+
 ## Connections to GitHub
 
-wörds connects to the internet only to read language packs from GitHub repositories that you add yourself. The app
+Apart from links you load, wörds connects to the internet only to read language packs from GitHub repositories that
+you add yourself. The app
 then sends requests to GitHub (api.github.com), with your access token for private repositories. GitHub receives the
 technical data of these requests, such as your IP address. Its handling is governed by the GitHub Privacy Statement
 (<https://docs.github.com/site-policy/privacy-policies/github-general-privacy-statement>). We receive none of this data.
-If you add no GitHub source, the app makes no internet connections at all.
+If you add no GitHub source and load no pack from a link, the app makes no internet connections at all.
 
 ## Backup
 
 If backup is enabled on your device, Android includes your learning progress, settings and the packs you made
 (with their pictures) in your device backup. Access tokens, the media of installed packs and photos of an open
-import are excluded. Backups are managed by your device and your Google account, not by us.
+import are excluded. The addresses of packs loaded from links are part of the backup. Backups are managed by your device and your Google account, not by us.
 
 ## Being quizzed by voice
 

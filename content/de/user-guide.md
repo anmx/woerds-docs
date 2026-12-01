@@ -511,11 +511,12 @@ Alle Inhalte kommen in Sprachpaketen. Du öffnest sie über das Paket-Symbol in 
 
 ![Installierte Pakete](../../images/de/30-packs-installed.png)
 
-**Installiert** listet deine Pakete nach Sprachpaar, mit Version (eigene Pakete haben keine, in der Nähe empfangene zeigen die Version der anderen Seite, bis du sie änderst) und Herkunft (*Mitgeliefert*, *Importierte Datei*
-oder *GitHub*).
+**Installiert** listet deine Pakete nach Sprachpaar, mit Version (eigene Pakete haben keine, in der Nähe empfangene zeigen die Version der anderen Seite, bis du sie änderst) und Herkunft (*Mitgeliefert*, *Importierte Datei*,
+*GitHub* oder *Link*).
 
 - **Datei importieren** installiert oder aktualisiert ein Paket aus einer `.linguapack`-Datei, zum Beispiel aus
   deinen Downloads.
+- **QR-Code scannen** und **Link einfügen** laden ein Paket von einer Webadresse, siehe unten.
 - **Ausblenden** im Menü eines Pakets (⋮) nimmt es aus der Bibliothek, aus Heute, dem Fortschritt und dem
   Artikel-Üben, zum Beispiel eine mitgelieferte Sprache, die du nicht lernen willst. Das Paket bleibt in dieser
   Liste, markiert als *Ausgeblendet*; **Einblenden** holt es mit deinem Fortschritt zurück. Ein ausgeblendetes Paket
@@ -523,6 +524,35 @@ oder *GitHub*).
 - **Entfernen** im Menü löscht ein importiertes Paket. Dein Lernfortschritt bleibt erhalten und ist wieder da, wenn du
   das Paket erneut installierst. Mitgelieferte Pakete lassen sich nicht entfernen, weil jedes App-Update sie
   zurückbringt; blende sie stattdessen aus.
+
+### Pakete per QR-Code oder Link
+
+Ein Paket kann überall im Netz liegen, zum Beispiel auf der Seite eines Kurses oder in einem GitHub-Repository. Wer
+es dir empfiehlt, zeigt dir seinen QR-Code oder schickt dir den Link.
+
+1. Tippe in den Sprachpaketen auf **+** und wähle **QR-Code scannen**. Beim ersten Mal fragt wörds nach der Kamera;
+   das Bild bleibt auf deinem Handy und wird nicht gespeichert. Halte den Code in den Rahmen. Hast du einen Link, etwa
+   aus einem Chat, wähle stattdessen **Link einfügen**.
+2. wörds zeigt, von welcher Adresse das Paket kommt, und fragt: **Laden** oder **Abbrechen**. Erst jetzt verbindet
+   sich die App mit diesem Server; er sieht dabei deine IP-Adresse, wie jede Webseite.
+3. Du siehst, was im Paket steckt: Titel, Sprachen, Anzahl der Wörter, Lizenz und einige Beispiele. Tippe auf
+   **Installieren** oder **Verwerfen**.
+
+Das Paket trägt dann die Herkunft *Link*. Mit dem **QR-Code-Symbol** in seiner Zeile zeigst du den Code wieder an,
+damit andere es auch laden können, oder kopierst und teilst den Link. Solange das Blatt offen ist, leuchtet der
+Bildschirm voll, damit sich der Code gut scannen lässt. **Nach Update suchen** im Menü fragt den Server, ob es eine
+neuere Version gibt; dann erscheint **Aktualisieren**, und dein Fortschritt bleibt. Von selbst fragt wörds nie nach.
+
+Gut zu wissen:
+
+- wörds lädt nur von `https://`-Adressen öffentlicher Server, nicht aus deinem Heimnetz und nicht von Adressen mit
+  Benutzername oder Passwort.
+- Ein Link kann nur ein neues Paket hinzufügen oder das Paket aktualisieren, das von genau diesem Link kam. Er ersetzt
+  nie ein mitgeliefertes, ein anderweitig installiertes oder ein eigenes Paket.
+- Liegt dort ein Paket, das jemand in wörds erstellt hat, wird es ein neues, eigenes Paket, das du bearbeiten kannst.
+- Scannst du einen geteilten Code mit der normalen Kamera-App, öffnet sich der Browser und lädt die Datei nur herunter.
+  Nutze dann in wörds **Datei importieren**, oder scanne den Code in wörds, damit der Link für Updates erhalten bleibt.
+- Endet ein Link mit `#sha256=…`, prüft wörds, dass die Datei genau diese ist.
 
 **GitHub** installiert Pakete aus GitHub-Repositorys, die ein Paketverzeichnis (`lingua-index.json`)
 veröffentlichen:
@@ -537,6 +567,12 @@ veröffentlichen:
 
 Einmal am Tag prüft wörds im WLAN, ob deine Quellen neue Versionen haben, und zeigt dann **Aktualisieren** an.
 Große Downloads laufen mit einer Benachrichtigung im Hintergrund weiter.
+
+Eine Quelle teilst du über ihr Menü (⋮) mit **Als QR-Code teilen**: Wer den Code in wörds scannt, bekommt **Quelle
+hinzufügen** mit ausgefüllten Feldern. Ein einzelnes Paket aus einer öffentlichen Quelle teilst du im Paketmenü mit
+**Als QR-Code teilen**; es kommt beim anderen als Link-Paket an. Bei privaten Repositorys wird immer die Quelle geteilt,
+nie dein Token: Wer scannt, braucht eigenen Zugriff und ein eigenes Token. Im Kindermodus gibt es weder Scanner noch
+Teilen.
 
 **Jedes Paket wird geprüft, bevor etwas gespeichert wird.** Eine beschädigte Datei, ein Paket, das nicht zu seiner
 Prüfsumme passt, oder Inhalt, der gegen die Regeln verstößt, wird abgelehnt, und wörds sagt dir, warum. Auf
@@ -595,8 +631,8 @@ Kindermodus gibt es das nicht.
    erscheint für eine Minute. wörds fragt nach der Berechtigung für Geräte in der Nähe und, falls nötig, danach,
    Bluetooth einzuschalten.
 2. Die teilende Person öffnet das Menü (⋮) des Pakets, wählt **In der Nähe teilen (experimentell)**, prüft, was gesendet würde, und tippt
-   auf **Code fotografieren**. Die Kamera-App öffnet sich: den Code auf dem anderen Bildschirm fotografieren und das Foto
-   bestätigen.
+   auf **Code scannen**. Der Scanner öffnet sich (beim ersten Mal fragt wörds nach der Kamera): den Code auf dem anderen
+   Bildschirm in den Rahmen halten.
 3. Die Handys verbinden sich. Die empfangende Person sieht, was das andere Handy anbietet. Jede tippt auf **Senden** oder
    **Empfangen**; vom Paket fließt nichts, bevor beide das getan haben.
 4. Die empfangende Person sieht, was wirklich angekommen ist, und wählt **Paket behalten** oder **Verwerfen**. Ein
@@ -604,12 +640,12 @@ Kindermodus gibt es das nicht.
    zu empfangen ergibt zwei Kopien.
 
 Zeige den Code nur der Person, von der du ein Paket möchtest. Er funktioniert einmal. Dein Lernfortschritt und dein Name
-bleiben auf deinem Handy. Verlässt du den Bildschirm oder die App, endet der Austausch, und nichts wird behalten. Lässt
-sich ein Foto nicht lesen, vermeide Spiegelungen und versuche es noch einmal. Der Austausch läuft direkt von Handy zu
+bleiben auf deinem Handy. Verlässt du den Bildschirm oder die App, endet der Austausch, und nichts wird behalten. Wird ein
+Code nicht erkannt, vermeide Spiegelungen, halte das Handy etwas weiter weg oder schalte das Licht des Scanners ein. Der Austausch läuft direkt von Handy zu
 Handy und Ende-zu-Ende-verschlüsselt; so lassen sich eigene und importierte Pakete teilen, keine mitgelieferten. Nur die Wörter eines Pakets gehen mit, und sie kommen als neues, bearbeitbares Paket an; gib ein Paket nur weiter, wenn seine Lizenz das erlaubt. Ein Paket darf höchstens 20 MB
 groß sein. Größere Pakete dauern einige Minuten.
 
-Bluetooth nutzt wörds nur auf diesen beiden Bildschirmen, und auf der teilenden Seite erst, wenn das Foto gelesen ist.
+Bluetooth nutzt wörds nur auf diesen beiden Bildschirmen, und auf der teilenden Seite erst, wenn der Code gelesen ist.
 Sonst sucht die App nicht und ist auch nicht auffindbar. Hast du Bluetooth dafür eingeschaltet, bleibt es danach an, bis
 du es selbst ausschaltest, denn Android lässt Apps das nicht selbst tun.
 

@@ -1,13 +1,14 @@
 # Datenschutzerklärung für wörds
 
-Stand: 2026-11-19
+Stand: 2026-12-01
 
 wörds ist eine Lernkarten-App zum Sprachenlernen, angeboten von anmx, anmx-dev _at_ pm _dot_ me („wir“).
 
 ## Kurz gesagt
 
 wörds erhebt keine personenbezogenen Daten. Alles, was du in der App tust, bleibt auf deinem Gerät, es sei denn, du
-erlaubst für die Abfrage per Sprache die Online-Spracherkennung (siehe unten). Es gibt kein Konto, keine Werbung, keine
+erlaubst für die Abfrage per Sprache die Online-Spracherkennung oder lädst ein Paket von einem Link oder einem
+GitHub-Repository (siehe unten). Es gibt kein Konto, keine Werbung, keine
 Analyse und keine Absturzberichte.
 
 ## Daten auf deinem Gerät
@@ -17,6 +18,8 @@ Analyse und keine Absturzberichte.
 - Die Pakete, die du selbst erstellst oder bearbeitest, mit ihren Wörtern und Bildern
 - Während du Wörter aus Fotos importierst: Kopien dieser Fotos, je eine kleinere Vorschau und der daraus gelesene Text
   (siehe unten)
+- Die Adressen von Paketen, die du über einen Link oder QR-Code lädst; sie bleiben beim Paket, damit du nach Updates
+  suchen und es teilen kannst
 - Die GitHub-Quellen, die du hinzufügst, und bei privaten Repositorys dein Zugriffstoken. Das Token wird mit einem
   Schlüssel aus dem sicheren Speicher deines Geräts (Android Keystore) verschlüsselt. Angezeigt wird es nur, nachdem du
   mit deiner Displaysperre bestätigt hast, und es wird nie gesichert.
@@ -27,7 +30,7 @@ entfernen oder die App deinstallieren.
 ## Fotos von Wortlisten
 
 Du kannst mit der Kamera-App deines Geräts ein Foto aufnehmen oder Fotos in der Fotoauswahl des Systems wählen;
-wörds sieht nur die Fotos, die du auswählst, und braucht keine Kamera- oder Speicherberechtigung. Den Text liest eine
+wörds sieht nur die Fotos, die du auswählst, und braucht dafür keine eigene Kamera- oder Speicherberechtigung. Den Text liest eine
 in die App eingebaute Texterkennung (Tesseract) auf deinem Gerät; die Fotos und ihr Text werden nie hochgeladen.
 Solange ein Import offen ist, bewahrt wörds von jedem Foto eine Kopie, eine Vorschau und den gelesenen Text in seinem
 privaten Speicher auf, der nicht gesichert wird. Sie werden gelöscht, wenn du den Import abschließt oder verwirfst,
@@ -47,27 +50,46 @@ Bluetooth.
 
 Wenn du und jemand neben dir es möchtet, kann ein selbst erstelltes oder importiertes Paket über Bluetooth direkt von einem Handy zum
 anderen gehen. Das geht nur bei geöffneter App, nachdem eine Person einen QR-Code auf dem Bildschirm der anderen
-fotografiert hat und ihr beide bestätigt. Die Übertragung ist Ende-zu-Ende-verschlüsselt und läuft über keinen Server,
+gescannt hat und ihr beide bestätigt. Die Übertragung ist Ende-zu-Ende-verschlüsselt und läuft über keinen Server,
 wir erhalten also nichts. Die empfangende Person bekommt Text und Bilder des Pakets, nicht deinen Lernfortschritt und
-nicht deinen Namen. Das Foto des Codes wird auf dem Gerät gelesen und sofort gelöscht. Dafür fragt wörds nach der
+nicht deinen Namen. Der Code wird auf dem Gerät aus dem Kamerabild gelesen, wie unten beschrieben. Dafür fragt wörds nach der
 Berechtigung für Geräte in der Nähe, und erst, wenn ein Austausch beginnt; dein Standort wird nicht genutzt. Während ein
 Code angezeigt wird, sendet das Handy ein Bluetooth-Signal mit einer Kennung, die jedes Mal neu ist und nichts über dich
 verrät.
 
+## QR-Codes mit der Kamera lesen
+
+Um einen QR-Code zu lesen (einen Paket-Link, eine GitHub-Quelle oder den Code eines Austauschs in der Nähe), zeigt
+wörds das Kamerabild in der App. Android fragt nach der Kameraberechtigung, wenn du zum ersten Mal einen Scanner
+öffnest, nicht vorher; wörds nutzt die Kamera nur, solange ein Scanner auf dem Bildschirm ist. Das Bild wird auf deinem
+Gerät nach dem Code durchsucht. Es wird nie gespeichert, aufgezeichnet oder irgendwohin gesendet. Auf Geräten ohne
+Kamera kannst du stattdessen einen Link einfügen.
+
+## Pakete von einem Link laden
+
+Wenn du einen QR-Code mit dem Link zu einem Paket scannst oder einen solchen Link einfügst, zeigt wörds zuerst den
+Server, zu dem er führt, und verbindet sich erst, wenn du auf „Laden“ tippst. Dieser Server, betrieben von dem, der das
+Paket veröffentlicht hat, erhält dann die technischen Daten der Anfrage, etwa deine IP-Adresse, die Uhrzeit und
+„woerds-android“ als App-Namen; kein Konto, keine Cookies und nichts über dein Lernen. Für diese Daten gilt die
+Datenschutzerklärung seines Betreibers; wir erhalten sie nicht. Wenn du bei einem Paket von einem Link nach einem
+Update suchst, fragt wörds denselben Server erneut. Im Hintergrund geschieht das nie.
+
 ## Verbindungen zu GitHub
 
-wörds verbindet sich nur mit dem Internet, um Sprachpakete aus GitHub-Repositorys zu lesen, die du selbst
-hinzufügst. Die App sendet dann Anfragen an GitHub (api.github.com), bei privaten Repositorys mit deinem
+Abgesehen von Links, die du lädst, verbindet sich wörds nur mit dem Internet, um Sprachpakete aus GitHub-Repositorys
+zu lesen, die du selbst hinzufügst. Die App sendet dann Anfragen an GitHub (api.github.com), bei privaten Repositorys mit deinem
 Zugriffstoken. GitHub erhält dabei die technischen Daten dieser Anfragen, etwa deine IP-Adresse. Für deren
 Verarbeitung gilt das GitHub Privacy Statement
 (https://docs.github.com/site-policy/privacy-policies/github-general-privacy-statement). Wir erhalten diese Daten
-nicht. Wenn du keine GitHub-Quelle hinzufügst, baut die App keine Internetverbindungen auf.
+nicht. Wenn du keine GitHub-Quelle hinzufügst und kein Paket von einem Link lädst, baut die App keine
+Internetverbindungen auf.
 
 ## Sicherung
 
 Wenn die Sicherung auf deinem Gerät eingeschaltet ist, nimmt Android deinen Lernfortschritt, deine Einstellungen und
 deine selbst erstellten Pakete (mit ihren Bildern) in die Gerätesicherung auf. Zugriffstoken, die Medien installierter
-Pakete und die Fotos eines offenen Imports sind davon ausgenommen. Sicherungen verwaltet dein Gerät bzw. dein
+Pakete und die Fotos eines offenen Imports sind davon ausgenommen. Die Adressen von Paketen, die du über Links geladen
+hast, sind Teil der Sicherung. Sicherungen verwaltet dein Gerät bzw. dein
 Google-Konto, nicht wir.
 
 ## Abfrage per Sprache

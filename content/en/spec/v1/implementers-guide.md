@@ -13,6 +13,7 @@ spreadsheets or other flashcard formats. This guide is informative. Where it rep
 - [Validating](#validating)
 - [Writing archives](#writing-archives)
 - [Publishing in a repository](#publishing-in-a-repository)
+- [Sharing a pack by link](#sharing-a-pack-by-link)
 - [Testing with the conformance cases](#testing-with-the-conformance-cases)
 - [Checklist before a release](#checklist-before-a-release)
 
@@ -213,6 +214,31 @@ packs/
 
 Learners add the repository in the app as a source with owner, repository, branch and folder. The
 [template index](https://anmx.github.io/woerds-docs/spec/v1/templates/lingua-index.json) and the [index schema](https://anmx.github.io/woerds-docs/spec/v1/schema/index.schema.json) show the format.
+
+## Sharing a pack by link
+
+Since wörds 3.1.0 a pack can be loaded from any HTTPS address, typed in or read from a QR code. This adds nothing to
+the format: the file at the address is an ordinary `.linguapack` archive, checked like any other. What the app expects:
+
+- The QR code holds only the address, as text. It starts with `https://`, names the host by name (no IP address, no
+  `localhost` or other name of a local network), holds no user name or password, and is at most 2,048 characters long.
+  Shorter addresses make smaller codes that read more reliably from a screen.
+- The server answers with the archive itself; up to five redirects are followed, each to HTTPS again. TLS 1.2 or 1.3
+  is required. The app sends no cookies and no credentials, so the file must be public.
+- An optional fragment `#sha256=<64 hex digits>` pins the archive: the app refuses a file with another SHA-256. The
+  server never sees the fragment. It applies to the first install only; later updates from the same address are
+  checked by pack id and version instead.
+- For updates, serve the same address with a higher version and, ideally, an `ETag` or `Last-Modified` header: the app
+  then asks with `If-None-Match` or `If-Modified-Since` and downloads nothing when the file is unchanged. Changing the
+  content without raising the version is refused (`download.changed-without-version`).
+- A link only adds a pack or updates the pack installed from that same address. An id that is already installed from
+  elsewhere is refused (`import.link-takeover`), and an archive with a `user.` id always becomes a new editable copy.
+
+A pack in a public GitHub repository can be shared as its raw address, for example
+`https://raw.githubusercontent.com/<owner>/<repo>/<branch>/packs/de-it/home.linguapack#sha256=<sha256 from the index>`.
+A repository folder as a whole is shared as `https://github.com/<owner>/<repo>/tree/<branch>/<folder>`; the app then
+offers to add it as a source. When the branch name contains a slash, the app adds `#ref=<branch>` so the boundary
+between branch and folder stays clear.
 
 ## Testing with the conformance cases
 
