@@ -13,3 +13,6 @@
   .figures { gap: 16px; }
   .figures figure.shot { width: calc(50% - 8px); }
 }
+
+.woerds-logo { display: inline-flex; align-items: center; gap: 10px; }
+.woerds-logo svg { flex: none; }
