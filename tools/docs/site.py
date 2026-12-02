@@ -33,10 +33,6 @@ REDIRECTS = {
     "de/datenschutz.html": "de/privacy-policy.html",
     "spec/index.html": "en/spec.html",
     "de/spec.html": "en/spec.html",
-    # GitHub Pages may answer /en, next to the folder en/, with a redirect to /en/.
-    "en/index.html": "en.html",
-    "de/index.html": "de.html",
-    "en/spec/index.html": "en/spec.html",
     **{f"spec/v1/{page}.html": f"en/spec/v1/{page}.html" for page in SPEC_PAGES},
     **{f"de/spec/v1/{page}.html": f"en/spec/v1/{page}.html" for page in SPEC_PAGES},
 }
@@ -123,6 +119,20 @@ def postbuild(out: Path = OUT) -> None:
         path.write_text(redirect_page(target), encoding="utf-8")
     for folder in SPEC_FILES:
         shutil.copytree(ROOT / "spec/v1" / folder, out / "spec/v1" / folder, dirs_exist_ok=True)
+    folder_pages(out)
+
+
+def folder_pages(out: Path) -> None:
+    """Gives every page x.html next to a folder x/ (Next.js keeps its page data there) an x/index.html leading to it.
+
+    GitHub Pages answers /x with a redirect to /x/ when the folder exists, and the folder has no page of its own. The
+    language switch and reloads open such addresses.
+    """
+    for page in sorted(out.rglob("*.html")):
+        folder = page.with_suffix("")
+        index = folder / "index.html"
+        if folder.is_dir() and not index.exists():
+            index.write_text(redirect_page(page.relative_to(out).as_posix()), encoding="utf-8")
 
 
 class _Page(HTMLParser):
@@ -130,9 +140,12 @@ class _Page(HTMLParser):
         super().__init__()
         self.ids: set[str] = set()
         self.links: list[str] = []
+        self.redirect: str | None = None
 
     def handle_starttag(self, tag: str, attrs: list[tuple[str, str | None]]) -> None:
         values = dict(attrs)
+        if tag == "meta" and (values.get("http-equiv") or "").lower() == "refresh":
+            self.redirect = (values.get("content") or "").partition("url=")[2] or None
         if values.get("id"):
             self.ids.add(values["id"] or "")
         if tag == "a" and values.get("href"):
@@ -144,7 +157,12 @@ class _Page(HTMLParser):
 def _resolve(out: Path, path: str) -> Path | None:
     """The file GitHub Pages answers the site path with, if any."""
     relative = path.strip("/")
-    for candidate in (out / relative, out / f"{relative}.html", out / relative / "index.html"):
+    # A folder wins over x.html: Pages redirects /x to /x/ and answers with its index.html, or not at all.
+    if (out / relative).is_dir():
+        candidates = (out / relative / "index.html",)
+    else:
+        candidates = (out / relative, out / f"{relative}.html")
+    for candidate in candidates:
         if candidate.is_file():
             return candidate
     return None
@@ -174,6 +192,11 @@ def verify(out: Path = OUT, urls: Path = ROOT / "tools/docs/urls.txt") -> list[s
                     continue
                 site_path = site_path.removeprefix(BASE_PATH)
                 target = _resolve(out, site_path)
+                # A redirect passes the anchor on, so the anchor belongs to the page it leads to.
+                hops = 0
+                while target in pages and pages[target].redirect and hops < 3:
+                    target = _resolve(out, unquote(pages[target].redirect or "").removeprefix(BASE_PATH))
+                    hops += 1
                 if target is None:
                     problems.append(f"{path.relative_to(out)}: broken link {link}")
                     continue

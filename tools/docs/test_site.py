@@ -55,6 +55,51 @@ class RedirectTest(unittest.TestCase):
             self.assertNotIn(target, site.REDIRECTS)
 
 
+class FolderPageTest(unittest.TestCase):
+    """GitHub Pages answers /x with a redirect to /x/ when a folder x/ exists, even next to x.html."""
+
+    def setUp(self) -> None:
+        self.addCleanup(setattr, site, "BASE_PATH", site.BASE_PATH)
+        site.BASE_PATH = ""
+        tmp = tempfile.TemporaryDirectory()
+        self.addCleanup(tmp.cleanup)
+        self.out = Path(tmp.name)
+
+    def test_a_page_next_to_its_folder_gets_a_folder_index_that_leads_to_it(self) -> None:
+        (self.out / "de/user-guide").mkdir(parents=True)
+        (self.out / "de/user-guide.html").write_text("guide", encoding="utf-8")
+        (self.out / "de/user-guide/__next._tree.txt").write_text("", encoding="utf-8")
+        site.folder_pages(self.out)
+        index = (self.out / "de/user-guide/index.html").read_text(encoding="utf-8")
+        self.assertIn('location.replace("/de/user-guide.html"', index)
+
+    def test_an_existing_folder_index_is_kept(self) -> None:
+        (self.out / "en").mkdir()
+        (self.out / "en.html").write_text("home", encoding="utf-8")
+        (self.out / "en/index.html").write_text("own", encoding="utf-8")
+        site.folder_pages(self.out)
+        self.assertEqual((self.out / "en/index.html").read_text(encoding="utf-8"), "own")
+
+    def test_verify_follows_the_folder_like_pages_does(self) -> None:
+        (self.out / "de/user-guide").mkdir(parents=True)
+        (self.out / "de/user-guide.html").write_text("", encoding="utf-8")
+        (self.out / "a.html").write_text('<a href="/de/user-guide">x</a>', encoding="utf-8")
+        urls = self.out / "urls.txt"
+        urls.write_text("a.html\n", encoding="utf-8")
+        self.assertEqual(site.verify(self.out, urls), ["a.html: broken link /de/user-guide"])
+        site.folder_pages(self.out)
+        self.assertEqual(site.verify(self.out, urls), [])
+
+    def test_verify_checks_an_anchor_on_the_page_a_redirect_leads_to(self) -> None:
+        (self.out / "de/user-guide").mkdir(parents=True)
+        (self.out / "de/user-guide.html").write_text('<h2 id="pakete">x</h2>', encoding="utf-8")
+        (self.out / "a.html").write_text('<a href="/de/user-guide#pakete">x</a><a href="/de/user-guide#gone">y</a>', encoding="utf-8")
+        urls = self.out / "urls.txt"
+        urls.write_text("a.html\n", encoding="utf-8")
+        site.folder_pages(self.out)
+        self.assertEqual(site.verify(self.out, urls), ["a.html: broken anchor /de/user-guide#gone"])
+
+
 class VerifyTest(unittest.TestCase):
     def setUp(self) -> None:
         self.addCleanup(setattr, site, "BASE_PATH", site.BASE_PATH)
