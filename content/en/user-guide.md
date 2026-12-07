@@ -8,7 +8,7 @@ wörds works offline, needs no account and shows no ads. It comes with Italian f
 120 everyday words); more language packs can be added from a file or from GitHub, and you can make your own,
 also from photos of a word list.
 
-This guide describes wörds 3.1.0. The screenshots show the Ocean color scheme, which wörds starts with after
+This guide describes wörds 3.2.0. The screenshots show the Ocean color scheme, which wörds starts with after
 installing; your app may use other colors.
 
 ## Getting started
@@ -63,9 +63,10 @@ Today answers one question: what should I do now? It shows, from top to bottom:
 - **Get started**, before you have learned anything in the language pair: the first lesson with its pack, how many
   words it brings (as many as your daily limit) and about how long it takes. **Study lesson** starts it right away;
   **Choose another lesson** opens the library.
-- **Targeted practice**: **Difficult words**, **Articles**, **Verb forms** and **Choose what to practise**; see
-  [Targeted practice](#targeted-practice). A row appears only when it has something: difficult words once there are
-  some, articles once the packs have at least five nouns with their article, verb forms once you have answered some.
+- **Targeted practice**: **Difficult words**, **Articles**, **Verb forms**, **Numbers** and **Choose what to
+  practise**; see [Targeted practice](#targeted-practice) and [Practising numbers](#practising-numbers). A row appears
+  only when it has something: difficult words once there are some, articles once the packs have at least five nouns
+  with their article, verb forms once you have answered some. **Numbers** is there even before the first lesson.
 - **Study plans**: each plan with how many new words it has left and when it will be done, or *Paused*. Tap one to
   change, pause or delete it. **Make a study plan** plans the first pack and kind of content that has no plan yet; it
   is not offered once each has one. See [Study plans](#study-plans).
@@ -92,8 +93,8 @@ Every day wörds puts together **today's review** for the whole language pair:
 
 With a [study plan](#study-plans), the plan decides which new words come and how many. Long reviews are split into
 rounds of 20 cards. A review you interrupt waits on Today and can be continued the same day. A review day starts at
-4:00 in the morning, so a late evening session still counts for that day. The article practice has no review of its
-own.
+4:00 in the morning, so a late evening session still counts for that day. Practising articles and numbers has no
+review of its own.
 
 Every answer counts towards your schedule: in a lesson, in a practice and in the review alike.
 
@@ -173,6 +174,50 @@ right article until you tap **Continue**, and asks that noun once more at the en
 in mixed order, and the next round includes the nouns you got wrong.
 
 Practising articles does not change your schedule or today's review, but its answers count in the calendar.
+
+## Practising numbers
+
+**Practise numbers** trains numbers in the language you are learning: hearing them, reading them and forming them
+yourself. Open it with **Numbers** on Today under **Targeted practice**. The row is there as soon as wörds knows the
+language's number words (Italian so far) – even before your first lesson. Until you finish a round it is marked
+**New**; after that it shows what you practised last.
+
+![Setting up numbers practice](../../images/en/70-numbers-setup.png) ![Hearing a number](../../images/en/71-numbers-round.png)
+
+In the sheet you choose:
+
+- **Direction**: **Listen** – you hear the number and type the digits; **Read** – you read the number word and type
+  the digits; **Form** – you see the digits and form the number word. When forming, choose the **Answer**: **Flip**
+  (say it aloud, flip the card, grade yourself with **Right** or **Wrong**) or **Type**. Listening needs a voice for
+  the language; without one, Read is chosen, and **Install voice** opens the phone's settings.
+- **Range**: 0–20, 0–100, 0–1,000, 0–10,000, 0–1,000,000 or **Custom** with **From** and **To** (up to 1,000,000, at
+  least five numbers), for example the years from 1900 to 2100.
+- **Step**: 1, 10, 100, 1,000, 10,000 or 100,000 – for example only the hundreds (100, 200 … 1,000). A step can be
+  chosen when the range holds at least five such numbers; 0 is left out for steps above 1.
+
+The sheet shows how many numbers the round has, about how long it takes and two examples. **Start** begins the round,
+and wörds remembers your choice for next time.
+
+A round has 20 numbers (fewer when the range is smaller). Small and large numbers come mixed, along with numbers that
+are easily confused, such as 13 and 30 or 16 and 60. When listening, the number plays by itself; **Play** repeats it
+and **Slowly** says it more slowly. Type the digits with or without group separators, but without a decimal comma, then
+tap **Check**:
+
+- Right digits move on by themselves after a short moment.
+- After wrong ones, wörds shows the answer until you tap **Continue**; when the digits are right but in another order,
+  it points out the swap.
+- A typed number word that only lacks an accent (*ventitre* for *ventitré*) or is written apart counts as **almost
+  right**, which counts as right. The **é** button under the field inserts the accent.
+- **Show answer** gives the number up; it then counts as wrong.
+
+Whatever was not right the first time comes once more at the end of the round. At the end you see how many numbers
+were right the first time, and the numbers **Worth another look**. **Another round** goes on with the same choice. If
+the voice goes missing during a listening round, **Continue with reading** goes on with the same numbers.
+
+Practising numbers is optional and a category of its own: it does not change your schedule or today's review, and it
+does not count towards the daily limit, streak, reminder, widget, study days or the statistics of your words. Its
+rounds have their own **Numbers** card in the history of the [detailed statistics](#detailed-statistics). In kid mode
+the ranges are 0–20 and 0–100, and numbers earn coins like practising articles.
 
 ## Reminder and widget
 
@@ -425,7 +470,9 @@ The detailed statistics have three tabs:
 - **Conjugation** (with verb packs): a grid of tenses and persons. Each cell shows how often that form was right; the
   paler it is, the more it is worth practising. Below it, the verbs answered wrong most often.
 - **History**: right answers per week, consolidated cards over time, the calendar of study days and the outlook for
-  the next seven days.
+  the next seven days. If you have [practised numbers](#practising-numbers), the **Numbers** card comes last: the
+  rounds, the numbers right the first time per direction and the last round. Numbers do not count towards your study
+  days.
 
 Tap a verb, a kind of mistake or **Practise the weakest forms** to practise just that; **Targeted practice** at the
 bottom opens the [sheet](#targeted-practice) with every source.
@@ -454,8 +501,8 @@ Kid mode makes wörds more motivating for school children. It is off until you t
   Whether a word was known does not matter: a child grades themselves when flipping, so an honest "didn't know it"
   must not cost anything. The next card can be answered right away. With reduced animations the picture only fades in
   and out.
-- **Coins**: every cheer earns a coin, and finishing today's review earns a bonus coin once a day. Typed answers and
-  practising articles count too. Undoing an answer takes its coin back, and earlier cards cannot be corrected. Coins
+- **Coins**: every cheer earns a coin, and finishing today's review earns a bonus coin once a day. Typed answers,
+  practising articles and practising numbers count too. Undoing an answer takes its coin back, and earlier cards cannot be corrected. Coins
   are counted per language pair; the top bar shows them.
 - **What your child knows**: the Progress tab starts with the coins, then shows one big number – the words your child
   knows well in every direction answered – and stars for each lesson.
@@ -682,7 +729,7 @@ Fine tuning most learners never need.
   [Starting a session](#starting-a-session).
 
 At the very bottom, set apart and in red: **Reset learning progress** deletes all answers and sessions, including those
-of the article practice. Installed packs and kid mode coins stay. wörds asks first; it cannot be undone.
+of practising articles and numbers. Installed packs and kid mode coins stay. wörds asks first; it cannot be undone.
 
 ### Pronunciation
 

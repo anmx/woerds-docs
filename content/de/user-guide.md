@@ -8,7 +8,7 @@ wörds funktioniert offline, braucht kein Konto und zeigt keine Werbung. Mitgeli
 Deutschsprachige (Verben A1 und 120 Wörter des Alltags); weitere Sprachpakete lassen sich aus einer Datei oder von
 GitHub hinzufügen, und du kannst eigene erstellen, auch aus Fotos einer Wortliste.
 
-Dieses Handbuch beschreibt wörds 3.1.0. Die Bildschirmfotos zeigen das Farbschema Ozean, mit dem wörds nach der
+Dieses Handbuch beschreibt wörds 3.2.0. Die Bildschirmfotos zeigen das Farbschema Ozean, mit dem wörds nach der
 Installation startet; deine App kann andere Farben haben.
 
 ## Erste Schritte
@@ -68,10 +68,10 @@ Heute beantwortet eine Frage: Was mache ich jetzt? Von oben nach unten zeigt es:
 - **Fang an**, bevor du im Sprachpaar etwas gelernt hast: die erste Lektion mit ihrem Paket, wie viele Wörter sie
   bringt (so viele wie dein Tageslimit) und wie lange es etwa dauert. **Lektion lernen** startet sie sofort; **Andere
   Lektion wählen** öffnet die Bibliothek.
-- **Gezielt üben**: **Schwierige Wörter**, **Artikel**, **Verbformen** und **Selbst zusammenstellen**; siehe
-  [Gezielt üben](#gezielt-üben). Eine Zeile erscheint erst, wenn sie etwas hat: schwierige Wörter, sobald es welche
-  gibt, Artikel, sobald die Pakete mindestens fünf Nomen mit Artikel haben, Verbformen, sobald du einige beantwortet
-  hast.
+- **Gezielt üben**: **Schwierige Wörter**, **Artikel**, **Verbformen**, **Zahlen** und **Selbst zusammenstellen**;
+  siehe [Gezielt üben](#gezielt-üben) und [Zahlen üben](#zahlen-üben). Eine Zeile erscheint erst, wenn sie etwas hat:
+  schwierige Wörter, sobald es welche gibt, Artikel, sobald die Pakete mindestens fünf Nomen mit Artikel haben,
+  Verbformen, sobald du einige beantwortet hast. **Zahlen** steht schon vor der ersten Lektion da.
 - **Lernpläne**: jeder Plan mit der Zahl der neuen Wörter, die er noch hat, und wann er fertig ist, oder *Pausiert*.
   Ein Tipp darauf ändert, pausiert oder löscht ihn. **Lernplan anlegen** plant das erste Paket und die erste Art von
   Inhalt, die noch keinen Plan haben; hat jede einen, fehlt der Knopf. Siehe [Lernpläne](#lernpläne).
@@ -100,7 +100,7 @@ Jeden Tag stellt wörds die **heutige Wiederholung** für das ganze Sprachpaar z
 Mit einem [Lernplan](#lernpläne) bestimmt der Plan, welche und wie viele neue Wörter kommen. Lange Wiederholungen sind
 in Runden zu 20 Karten aufgeteilt. Eine unterbrochene Wiederholung wartet auf Heute und lässt sich am selben Tag
 fortsetzen. Ein Lerntag beginnt um 4 Uhr morgens, damit eine Sitzung spät am Abend noch zu diesem Tag zählt. Das
-Artikeltraining hat keine eigene Wiederholung.
+Artikeltraining und das Zahlenüben haben keine eigene Wiederholung.
 
 Jede Antwort fließt in deinen Plan ein: in einer Lektion, in einer Übung und in der Wiederholung gleichermaßen.
 
@@ -187,6 +187,52 @@ zeigt wörds den richtigen Artikel, bis du auf **Weiter** tippst, und fragt das 
 Nomen einer Runde kommen in gemischter Reihenfolge, und die nächste Runde enthält die Nomen, die falsch waren.
 
 Das Artikeltraining ändert weder deinen Plan noch die heutige Wiederholung, aber seine Antworten zählen im Kalender.
+
+## Zahlen üben
+
+**Zahlen üben** trainiert Zahlen in der Sprache, die du lernst: sie hören, lesen und selbst bilden. Du öffnest es mit
+**Zahlen** auf Heute unter **Gezielt üben**. Die Zeile ist da, sobald wörds die Zahlwörter der Sprache kennt (bisher
+Italienisch) – auch schon vor deiner ersten Lektion. Bis du eine Runde beendet hast, trägt sie die Marke **Neu**;
+danach zeigt sie, was du zuletzt geübt hast.
+
+![Zahlen üben einrichten](../../images/de/70-numbers-setup.png) ![Eine Zahl hören](../../images/de/71-numbers-round.png)
+
+Im Blatt wählst du:
+
+- **Richtung**: **Hören** – du hörst die Zahl und tippst die Ziffern; **Lesen** – du liest das Zahlwort und tippst die
+  Ziffern; **Bilden** – du siehst die Ziffern und bildest das Zahlwort. Beim Bilden wählst du die **Antwort**:
+  **Umdrehen** (laut sagen, Karte umdrehen, selbst mit **Richtig** oder **Falsch** bewerten) oder **Eintippen**. Hören
+  braucht eine Stimme für die Sprache; fehlt sie, ist Lesen gewählt, und **Stimme installieren** öffnet die
+  Einstellungen des Telefons.
+- **Bereich**: 0–20, 0–100, 0–1.000, 0–10.000, 0–1.000.000 oder **Eigener** mit **Von** und **Bis** (bis 1.000.000,
+  mindestens fünf Zahlen), zum Beispiel Jahreszahlen von 1900 bis 2100.
+- **Schritt**: 1, 10, 100, 1.000, 10.000 oder 100.000 – zum Beispiel nur die Hunderter (100, 200 … 1.000). Ein Schritt
+  lässt sich wählen, wenn der Bereich mindestens fünf solcher Zahlen hat; die 0 ist bei Schritten über 1 nicht dabei.
+
+Das Blatt zeigt, wie viele Zahlen die Runde hat, wie lange sie etwa dauert und zwei Beispiele. **Starten** beginnt die
+Runde, und wörds merkt sich deine Wahl für das nächste Mal.
+
+Eine Runde hat 20 Zahlen (weniger, wenn der Bereich kleiner ist). Kleine und große Zahlen kommen gemischt, dazu Zahlen,
+die man leicht verwechselt, wie 13 und 30 oder 16 und 60. Beim Hören spielt die Zahl von selbst; **Abspielen** wiederholt
+sie, **Langsam** spricht sie langsamer. Tippe die Ziffern ohne Punkte oder mit, aber ohne Komma, und dann auf
+**Prüfen**:
+
+- Richtige Ziffern gehen nach einem kurzen Moment von selbst weiter.
+- Bei falschen zeigt wörds die Lösung, bis du auf **Weiter** tippst; stimmen die Ziffern nur in anderer Reihenfolge,
+  weist es auf den Zahlendreher hin.
+- Ein eingetipptes Zahlwort, dem nur ein Akzent fehlt (*ventitre* statt *ventitré*) oder das getrennt geschrieben ist,
+  gilt als **fast richtig** und zählt als richtig. Der Knopf **é** unter dem Feld fügt den Akzent ein.
+- **Lösung zeigen** gibt die Zahl auf; sie zählt dann als falsch.
+
+Was beim ersten Mal nicht richtig war, kommt am Ende der Runde noch einmal. Zum Schluss siehst du, wie viele Zahlen du
+beim ersten Mal richtig hattest, und die Zahlen zum **Noch einmal anschauen**. **Noch eine Runde** übt mit derselben
+Wahl weiter. Geht die Stimme mitten in einer Hör-Runde verloren, macht **Mit Lesen weitermachen** mit denselben Zahlen
+weiter.
+
+Zahlen üben ist freiwillig und eine eigene Kategorie: Es ändert weder deinen Plan noch die heutige Wiederholung, zählt
+nicht für Tageslimit, Serie, Erinnerung, Widget oder Lerntage und nicht in der Statistik der Wörter. Seine Runden stehen
+in einer eigenen Karte **Zahlen** im [Verlauf der Statistik](#statistik-im-detail). Im Kindermodus gibt es die Bereiche
+0–20 und 0–100, und Zahlen bringen Coins wie das Artikeltraining.
 
 ## Erinnerung und Widget
 
@@ -451,7 +497,9 @@ Die Statistik im Detail hat drei Reiter:
 - **Konjugation** (mit Verb-Paketen): ein Raster aus Zeiten und Personen. Jedes Feld zeigt, wie oft diese Form
   richtig war; je blasser es ist, desto mehr lohnt sich Üben. Darunter die Verben, die am häufigsten falsch waren.
 - **Verlauf**: richtige Antworten pro Woche, gefestigte Karten im Lauf der Zeit, der Kalender der Lerntage und der
-  Ausblick auf die nächsten sieben Tage.
+  Ausblick auf die nächsten sieben Tage. Hast du [Zahlen geübt](#zahlen-üben), folgt zuletzt die Karte **Zahlen**: die
+  Runden, pro Richtung die beim ersten Mal richtigen Zahlen und die letzte Runde. Zahlen zählen nicht zu deinen
+  Lerntagen.
 
 Ein Tipp auf ein Verb, eine Fehlerart oder **Schwächste Formen üben** übt genau das; **Gezielt üben** unten öffnet das
 [Blatt](#gezielt-üben) mit allen Quellen.
@@ -482,7 +530,7 @@ Der Kindermodus macht wörds für Schulkinder motivierender. Er ist aus, bis du 
   „Nicht gewusst“ nichts kosten. Die nächste Karte lässt sich sofort beantworten. Mit reduzierten Animationen blendet
   das Bild nur ein und aus.
 - **Coins**: Jeder Jubel bringt einen Coin, und die geschaffte heutige Wiederholung einmal am Tag einen Bonus-Coin.
-  Eingetippte Antworten und das Artikeltraining zählen mit. Wird eine Antwort rückgängig gemacht, ist auch ihr Coin
+  Eingetippte Antworten, das Artikeltraining und das Zahlenüben zählen mit. Wird eine Antwort rückgängig gemacht, ist auch ihr Coin
   wieder weg, und frühere Karten lassen sich nicht korrigieren. Coins werden pro Sprachpaar gezählt; die obere Leiste
   zeigt sie.
 - **Was dein Kind schon kann**: Der Tab Fortschritt beginnt mit den Coins und zeigt dann eine große Zahl – die Wörter,
@@ -729,7 +777,7 @@ Feineinstellungen, die die meisten nie brauchen.
   [Eine Sitzung starten](#eine-sitzung-starten).
 
 Ganz unten, abgesetzt und rot: **Lernfortschritt zurücksetzen** löscht alle Antworten und Sitzungen, auch die des
-Artikeltrainings. Installierte Pakete und die Coins des Kindermodus bleiben. wörds fragt vorher; es lässt sich nicht
+Artikeltrainings und des Zahlenübens. Installierte Pakete und die Coins des Kindermodus bleiben. wörds fragt vorher; es lässt sich nicht
 rückgängig machen.
 
 ### Aussprache
