@@ -195,7 +195,7 @@ Das Artikeltraining ändert weder deinen Plan noch die heutige Wiederholung, abe
 Italienisch) – auch schon vor deiner ersten Lektion. Bis du eine Runde beendet hast, trägt sie die Marke **Neu**;
 danach zeigt sie, was du zuletzt geübt hast.
 
-![Zahlen üben einrichten](../../images/de/70-numbers-setup.png) ![Eine Zahl hören](../../images/de/71-numbers-round.png)
+![Zahlen üben einrichten](../../images/de/70-numbers-setup.png) ![Ein Zahlendreher wird erkannt](../../images/de/71-numbers-round.png)
 
 Im Blatt wählst du:
 

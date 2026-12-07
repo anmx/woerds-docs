@@ -182,7 +182,7 @@ yourself. Open it with **Numbers** on Today under **Targeted practice**. The row
 language's number words (Italian so far) – even before your first lesson. Until you finish a round it is marked
 **New**; after that it shows what you practised last.
 
-![Setting up numbers practice](../../images/en/70-numbers-setup.png) ![Hearing a number](../../images/en/71-numbers-round.png)
+![Setting up numbers practice](../../images/en/70-numbers-setup.png) ![A swapped digit pointed out](../../images/en/71-numbers-round.png)
 
 In the sheet you choose:
 
