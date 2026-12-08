@@ -45,10 +45,14 @@ Today answers one question: what should I do now? It shows, from top to bottom:
 - **Open sessions.** Each session you left before its last card has a row: *Open session* above its name (a lesson's
   pack, *Today's review* or *Practice*), how many words it has (left), **Continue** and **✕**. **✕** discards it after
   you confirm: it can no longer be continued, and your answers so far stay saved. One session per pack and kind of
-  content stays open, and one practice; Today lists them all.
+  content stays open, and one practice; Today lists them all. A session that does not flip names its answer mode, such
+  as *12 words left · Speak*.
 - **Today's review.** The card shows how many words and forms wait today (for example *12 words and forms*), how many
   are due for review and how many are new, and about how long it takes. **Study today** starts it; once it is started,
   the button reads **Continue today's review**. See [How today's review works](#how-todays-review-works).
+  - With [Speak](#speaking-the-answers-experimental) turned on, **Answer: …** under the button shows the answer mode
+    the next session starts in: **Flip**, **Type** or **Speak**. It is the same choice as **Settings → Learning →
+    Answer mode**.
   - With more than one kind of content, a row for each one sits above the button, such as **Vocabulary only** and
     **Verb conjugation only**, with *To review: 8 · up to 4 new*. Tap a row to study that kind alone. The rows are
     choices, not parts of the total: as the line under them says, new words and forms share your daily limit. A kind
@@ -152,7 +156,7 @@ Under **Words**, choose where they come from – each with its number of words:
 - The source you opened it for: a verb or a kind of mistake (*Typos*, *Accents*, *Articles*, *Typed wrong*).
 
 Then choose how many words at most (**At most** 10, 20 or 40), the **Direction** (one of the two, or **Mixed**) and
-the **Answer**: **Flip** or **Type**. The sheet shows how many words that makes and about how long it takes; tap
+the **Answer**: **Flip**, **Type** or, when turned on, **Speak**. The sheet shows how many words that makes and about how long it takes; tap
 **Start**. The words you are least likely to remember come first. The session works like any other, and its answers
 count for your reviews.
 
@@ -383,35 +387,45 @@ If wörds got it wrong, tap **I was right** to count the answer as known. After 
 same place marks the card as known well. **Show answer** gives up on a card; it then
 counts as not known. What you type is never stored.
 
-Typing works in both directions. For today's review and targeted practice, turn it on in **Settings → Learning → Type
-answers**.
+Typing works in both directions. To start every session that way, choose **Type** under **Settings → Learning → Answer
+mode**.
 
-## Being quizzed by voice (experimental)
+## Speaking the answers (experimental)
 
-The voice quiz is experimental and off by default: turn it on under **Settings → Experimental → Voice quiz**. Only
-then does the session setup offer **Speak**; a session you started with it goes on by flipping once you turn it off.
+Speaking is experimental and off by default: turn it on under **Settings → Experimental → Speak answers**. Only then
+can you choose the answer mode **Speak**: under **Settings → Learning → Answer mode** for every session, on Today under
+**Study today**, and when you start a lesson or practice for that one. Kid mode has no speaking. A session you started
+with it goes on by flipping once you turn it off.
 
 With **Answer: Speak**, wörds quizzes you like another person would: it reads the card aloud, listens to your answer,
 tells you whether it is right and moves on to the next card by itself. For verbs it reads the tense too (a German
 prompt *"ich mache / tue"* in the present tense is read *"ich mache, tue. Präsens"*).
 
-- A short tone tells you that wörds is listening. Say the answer with its article, as you would type it.
-- A bright tone confirms a **right** answer. After a wrong one, wörds says the solution.
-- If wörds may have misheard you, it says the solution and asks: *"Did you have that?"* Answer **yes** or **no**.
+- At the start wörds says how many questions come (*"Here we go – 20 questions."*), before the last ten and five
+  *"10 to go."* and *"5 to go."*, and at the end how many you knew.
+- When wörds listens, the phone gives a light vibration and the screen says *Listening – say the answer*. wörds itself
+  plays no tones. Say the answer with its article, as you would type it.
+- A right answer gets praise (*"Exactly."*, *"Right!"*, *"That's it."*) and wörds moves straight on. After an almost
+  right or wrong answer, or *"non lo so"*, wörds says *"Almost"*, *"Not quite"* or *"No problem"* and then the
+  solution.
+- If wörds may have misheard you, it asks: *"I heard: … Did you mean: …?"* Answer **yes** or **no**.
 - What it heard and the solution are on the screen too. **I was right** counts a rejected answer as known.
 - You can say or tap the commands **I don't know**, **Again**, **Pause** and **Continue**. While you answer, wörds
   understands them in the language you are learning (such as *"non lo so"*, *"ripeti"*, *"pausa"*); the words are on
   the screen.
+- **Flip instead of speaking** under the commands answers the rest of the session by flipping.
 - If you do not answer twice, wörds pauses. When you leave the app, it stops listening at once.
 
-The first time a round can run, wörds asks for the microphone. It records nothing and stores nothing; what it understood stays in
-memory only until the next card. Recognition runs on the device. If the speech model of the language is missing,
-wörds offers to download it (Android downloads about 60 MB). If your device can recognize the language only online,
-wörds asks first and names the service that would then receive the audio; in kid mode this never happens. If speaking
-is not possible, or you would rather not allow something, **Flip instead** answers the rest of the session by flipping.
+Some devices play a short sound of their own when speech recognition starts; that comes from Android, not from wörds.
 
-Speaking is available for lessons and your own selections; today's review and targeted practice keep flipping or
-typing.
+The first time a round can run, wörds asks for the microphone. If you refused it for good, **Allow the microphone in
+the settings** takes you straight to Android's settings. wörds records nothing and stores nothing; what it understood
+stays in memory only until the next card. Recognition runs on the device. If the speech model of the language is
+missing, wörds offers to download it (Android downloads about 60 MB). If your device can recognize the language only
+online, wörds asks first and names the service that would then receive the audio; in kid mode this never happens. If
+speaking is not possible, or you would rather not allow something, **Flip instead** answers the rest of the session by
+flipping. If your device cannot recognize the language at all, **Always flip** also sets the answer mode of all later
+sessions to flip.
 
 ## End of a session
 
@@ -705,8 +719,9 @@ light and dark.
 
 The page has three sections: Answers, Daily review and Advanced.
 
-- **Type answers**: in the daily review and in [targeted practice](#targeted-practice), you type each answer
-  instead of flipping the card. Lessons ask when they start.
+- **Answer mode**: **Flip**, **Type** or **Speak** for every session: today's review, study plans,
+  [targeted practice](#targeted-practice) and lessons. Lessons and targeted practice can change it for one session
+  when they start. **Speak** is greyed out while it is off under Experimental or kid mode is on.
 - **Accept missing accents** counts an answer that differs only in accents as almost right; turned off, it is wrong.
 - **Accept a missing article** counts a noun without its article as almost right; turned off, it is wrong.
 
@@ -738,7 +753,7 @@ of practising articles and numbers. Installed packs and kid mode coins stay. wö
 - **Play automatically** speaks the answer when a card is flipped.
 - **Play the learned language when shown** speaks it as soon as a card appears with it on the front.
 - **Speech rate** makes the voice slower or faster.
-- **Online speech recognition** appears only once you allowed it for being quizzed by voice, with the service and
+- **Online speech recognition** appears only once you allowed it for speaking your answers, with the service and
   **Take back**.
 
 ### Kid mode
@@ -753,8 +768,8 @@ This row opens the [pack management](#language-packs) directly.
 
 ### Experimental
 
-**Voice quiz** offers **Speak** as a way to answer when you start a session (see
-[Being quizzed by voice](#being-quizzed-by-voice-experimental)). It is off by default.
+**Speak answers** lets you choose **Speak** as the answer mode (see
+[Speaking the answers](#speaking-the-answers-experimental)). It is off by default.
 
 **Share packs nearby** turns on [sharing a pack with someone next to you](#your-own-packs). It is off by default. Turning
 it on shows what that means: your device can then make connections with other devices over Bluetooth, and the risks that

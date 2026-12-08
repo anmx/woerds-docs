@@ -47,11 +47,15 @@ Heute beantwortet eine Frage: Was mache ich jetzt? Von oben nach unten zeigt es:
   über ihrem Namen (das Paket einer Lektion, *Heutige Wiederholung* oder *Übung*), wie viele Wörter sie (noch) hat,
   **Fortsetzen** und **✕**. **✕** verwirft sie, nachdem du bestätigt hast: Sie lässt sich nicht mehr fortsetzen, und
   deine bisherigen Antworten bleiben gespeichert. Pro Paket und Art von Inhalt bleibt eine Sitzung offen, dazu eine
-  Übung; Heute zeigt sie alle.
+  Übung; Heute zeigt sie alle. Fragt eine Sitzung nicht mit Umdrehen ab, steht ihre Antwortart dabei, etwa
+  *noch 12 Wörter · Sprechen*.
 - **Heutige Wiederholung.** Die Karte *Heute dran* zeigt, wie viele Wörter und Formen heute warten (zum Beispiel
   *12 Wörter und Formen*), wie viele davon fällig und wie viele neu sind und wie lange es etwa dauert. **Heute lernen**
   startet sie; ist sie begonnen, heißt der Knopf **Heutige Wiederholung fortsetzen**. Siehe
   [So funktioniert die heutige Wiederholung](#so-funktioniert-die-heutige-wiederholung).
+  - Ist [Sprechen](#antworten-sprechen-experimentell) eingeschaltet, steht unter dem Knopf **Antwort: …** mit der
+    Antwortart, mit der die nächste Sitzung beginnt: **Umdrehen**, **Eintippen** oder **Sprechen**. Es ist dieselbe
+    Wahl wie unter **Einstellungen → Lernen → Antwortart**.
   - Bei mehr als einer Art von Inhalt steht über dem Knopf eine Zeile für jede, etwa **Nur Wortschatz** und **Nur
     Verbkonjugation**, mit *Fällig: 8 · bis zu 4 neu*. Ein Tipp auf eine Zeile lernt nur diese Art. Die Zeilen sind
     Möglichkeiten, keine Teile der Summe: Wie die Zeile darunter sagt, teilen sich neue Wörter und Formen dein
@@ -164,7 +168,7 @@ Unter **Wörter** wählst du, woher sie kommen – jeweils mit der Zahl der Wör
   getippt*).
 
 Dann wählst du, wie viele Wörter höchstens (**Höchstens** 10, 20 oder 40), die **Richtung** (eine der beiden oder
-**Gemischt**) und die **Antwort**: **Umdrehen** oder **Eintippen**. Das Blatt zeigt, wie viele Wörter das sind und wie
+**Gemischt**) und die **Antwort**: **Umdrehen**, **Eintippen** oder, wenn eingeschaltet, **Sprechen**. Das Blatt zeigt, wie viele Wörter das sind und wie
 lange es etwa dauert; tippe auf **Starten**. Die Wörter, die du am ehesten vergessen hast, kommen zuerst. Die Sitzung
 läuft wie jede andere, und ihre Antworten zählen für deine Wiederholungen.
 
@@ -404,38 +408,47 @@ Liegt wörds daneben, tippe auf **Ich hatte recht**, dann zählt die Antwort als
 steht an derselben Stelle **Kann ich**: Damit markierst du die Karte als sicher gewusst. **Lösung zeigen** gibt eine
 Karte auf; sie zählt dann als nicht gewusst. Was du eintippst, wird nie gespeichert.
 
-Eintippen geht in beiden Richtungen. Für die heutige Wiederholung und das gezielte Üben schaltest du es unter
-**Einstellungen → Lernen → Antworten eintippen** ein.
+Eintippen geht in beiden Richtungen. Damit jede Sitzung so beginnt, wähle unter **Einstellungen → Lernen →
+Antwortart** **Eintippen**.
 
-## Per Sprache abfragen lassen (experimentell)
+## Antworten sprechen (experimentell)
 
-Die Sprachabfrage ist experimentell und anfangs aus: Schalte sie unter **Einstellungen → Experimentell →
-Sprachabfrage** ein. Erst dann bietet der Start einer Sitzung **Sprechen** an; eine damit begonnene Sitzung geht nach
-dem Ausschalten mit Umdrehen weiter.
+Sprechen ist experimentell und anfangs aus: Schalte es unter **Einstellungen → Experimentell → Antworten sprechen**
+ein. Erst dann lässt sich die Antwortart **Sprechen** wählen: unter **Einstellungen → Lernen → Antwortart** für jede
+Sitzung, auf Heute unter **Heute lernen** und beim Start einer Lektion oder Übung für diese eine. Im Kindermodus gibt es
+Sprechen nicht. Eine Sitzung, die mit Sprechen begonnen hat, geht nach dem Ausschalten mit Umdrehen weiter.
 
 Mit **Antwort: Sprechen** fragt dich wörds ab wie eine andere Person: Die App liest die Karte vor, hört deine Antwort,
 sagt dir, ob sie stimmt, und macht von selbst mit der nächsten Karte weiter. Bei Verben liest sie die Zeit mit vor
 (*„ich mache, tue. Präsens“*).
 
-- Ein kurzer Ton zeigt an, dass wörds zuhört. Sag die Antwort mit Artikel, wie du sie eintippen würdest.
-- **Richtig** bestätigt ein heller Ton. Bei einer falschen Antwort sagt wörds die Lösung.
-- Hat wörds dich womöglich falsch verstanden, sagt es die Lösung und fragt: *„Hattest du das?“* Antworte mit **ja**
-  oder **nein**.
+- Zu Beginn sagt wörds, wie viele Fragen kommen (*„Los geht's – 20 Fragen.“*), vor den letzten zehn und fünf
+  *„Noch 10.“* und *„Noch 5.“* und am Ende, wie viele du wusstest.
+- Wenn wörds zuhört, vibriert das Handy ganz leicht, und auf dem Bildschirm steht *Ich höre zu – sag die Antwort*.
+  wörds selbst spielt keine Töne. Sag die Antwort mit Artikel, wie du sie eintippen würdest.
+- Ist die Antwort richtig, lobt dich wörds (*„Genau.“*, *„Richtig!“*, *„Stimmt.“*) und macht gleich weiter. Ist sie
+  fast richtig, falsch oder sagst du *„non lo so“*, sagt wörds *„Fast“*, *„Nicht ganz“* oder *„Kein Problem“* und
+  dann die Lösung.
+- Hat wörds dich womöglich falsch verstanden, fragt es nach: *„Ich habe verstanden: … Meintest du: …?“* Antworte mit
+  **ja** oder **nein**.
 - Das Gehörte und die Lösung stehen auch auf dem Bildschirm. **Ich hatte recht** zählt eine abgelehnte Antwort als
   gewusst.
 - Befehle kannst du sagen oder tippen: **Weiß nicht**, **Nochmal**, **Pause** und **Weiter**. Während du antwortest,
   versteht wörds sie in der Lernsprache (etwa *„non lo so“*, *„ripeti“*, *„pausa“*); die Wörter stehen auf dem
   Bildschirm.
+- **Umdrehen statt sprechen** unter den Befehlen beantwortet den Rest der Sitzung durch Umdrehen.
 - Antwortest du zweimal nicht, macht wörds eine Pause. Verlässt du die App, hört es sofort auf zuzuhören.
 
-Sobald eine Sprechrunde laufen kann, fragt wörds beim ersten Mal nach dem Mikrofon. Es nimmt nichts auf und speichert nichts; was es verstanden hat, bleibt
-nur bis zur nächsten Karte im Speicher. Die Erkennung läuft auf dem Gerät. Fehlt das Sprachpaket der Lernsprache,
-bietet wörds an, es zu laden (Android lädt etwa 60 MB). Kann dein Gerät die Sprache nur online erkennen, fragt wörds
-vorher und nennt den Dienst, der das Audio dann bekäme; im Kindermodus gibt es das nie. Geht Sprechen nicht oder
-möchtest du etwas nicht erlauben, beantwortest du mit **Stattdessen umdrehen** den Rest der Sitzung durch Umdrehen.
+Manche Geräte spielen selbst einen kurzen Ton, wenn die Spracherkennung startet; das kommt von Android, nicht von wörds.
 
-Die Abfrage per Sprache gibt es für Lektionen und eigene Auswahlen; die heutige Wiederholung und das gezielte Üben
-fragen weiter mit Umdrehen oder Eintippen ab.
+Sobald eine Sprechrunde laufen kann, fragt wörds beim ersten Mal nach dem Mikrofon. Hast du es endgültig abgelehnt,
+führt **Mikrofon in den Einstellungen erlauben** direkt in die Einstellungen von Android. wörds nimmt nichts auf und
+speichert nichts; was es verstanden hat, bleibt nur bis zur nächsten Karte im Speicher. Die Erkennung läuft auf dem
+Gerät. Fehlt das Sprachpaket der Lernsprache, bietet wörds an, es zu laden (Android lädt etwa 60 MB). Kann dein Gerät
+die Sprache nur online erkennen, fragt wörds vorher und nennt den Dienst, der das Audio dann bekäme; im Kindermodus
+gibt es das nie. Geht Sprechen nicht oder möchtest du etwas nicht erlauben, beantwortest du mit **Stattdessen
+umdrehen** den Rest der Sitzung durch Umdrehen. Kann dein Gerät die Sprache gar nicht erkennen, stellt **Immer
+umdrehen** auch die Antwortart für alle weiteren Sitzungen auf Umdrehen.
 
 ## Ende einer Sitzung
 
@@ -751,8 +764,9 @@ Ergebnis hell und dunkel.
 
 Die Seite hat drei Abschnitte: Antworten, Tägliche Wiederholung und Erweitert.
 
-- **Antworten eintippen**: In der täglichen Wiederholung und beim [gezielten Üben](#gezielt-üben) tippst du jede
-  Antwort ein, statt die Karte umzudrehen. Lektionen fragen das beim Start.
+- **Antwortart**: **Umdrehen**, **Eintippen** oder **Sprechen** für jede Sitzung: die heutige Wiederholung, Lernpläne,
+  das [gezielte Üben](#gezielt-üben) und Lektionen. Lektionen und gezieltes Üben können es beim Start für diese eine
+  Sitzung ändern. **Sprechen** ist ausgegraut, solange es unter Experimentell aus ist oder der Kindermodus an ist.
 - **Fehlende Akzente akzeptieren** lässt eine Antwort, die sich nur in Akzenten unterscheidet, als fast richtig
   gelten; ausgeschaltet ist sie falsch.
 - **Fehlenden Artikel akzeptieren** lässt ein Nomen ohne Artikel als fast richtig gelten; ausgeschaltet ist es falsch.
@@ -787,7 +801,7 @@ rückgängig machen.
 - **Automatisch abspielen** spricht die Antwort, sobald eine Karte umgedreht wird.
 - **Lernsprache beim Anzeigen abspielen** spricht die Lernsprache, sobald eine Karte sie auf der Vorderseite zeigt.
 - **Sprechtempo** macht die Stimme langsamer oder schneller.
-- **Online-Spracherkennung** erscheint nur, wenn du sie für die Abfrage per Sprache erlaubt hast, mit dem Dienst und
+- **Online-Spracherkennung** erscheint nur, wenn du sie zum Sprechen erlaubt hast, mit dem Dienst und
   **Zurücknehmen**.
 
 ### Kindermodus
@@ -804,8 +818,8 @@ Diese Zeile öffnet direkt die [Paketverwaltung](#sprachpakete).
 
 ### Experimentell
 
-**Sprachabfrage** bietet beim Start einer Sitzung **Sprechen** als Antwortart an (siehe
-[Per Sprache abfragen lassen](#per-sprache-abfragen-lassen-experimentell)). Sie ist anfangs aus.
+**Antworten sprechen** macht **Sprechen** als Antwortart wählbar (siehe
+[Antworten sprechen](#antworten-sprechen-experimentell)). Es ist anfangs aus.
 
 **Pakete in der Nähe teilen** schaltet das [Teilen mit jemandem neben dir](#eigene-pakete) ein. Es ist anfangs aus. Beim
 Einschalten sagt wörds, was das bedeutet: Dein Gerät kann dann über Bluetooth Verbindungen mit anderen Geräten aufbauen,
