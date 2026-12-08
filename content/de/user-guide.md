@@ -55,7 +55,9 @@ Heute beantwortet eine Frage: Was mache ich jetzt? Von oben nach unten zeigt es:
   - Bei mehr als einer Art von Inhalt steht über dem Knopf eine Zeile für jede, etwa **Nur Wortschatz** und **Nur
     Verbkonjugation**, mit *Fällig: 8 · bis zu 4 neu*. Ein Tipp auf eine Zeile lernt nur diese Art. Die Zeilen sind
     Möglichkeiten, keine Teile der Summe: Wie die Zeile darunter sagt, teilen sich neue Wörter und Formen dein
-    Tageslimit.
+    Tageslimit. Eine Art, die du heute fertig gelernt hast, behält ihre Zeile mit *Für heute erledigt*, damit du siehst,
+    welche Art noch offen ist. Sind die neuen Wörter des Tages aufgebraucht, steht in einer Zeile *Tageslimit für Neue
+    erreicht*.
   - **+ 10 weitere neue Wörter** (dein Tageslimit) startet eine Übung mit so vielen neuen Wörtern über die heutige
     Wiederholung hinaus. Über dein Tageslimit hinaus fragt wörds vorher: Mehr neue Wörter heute bedeuten mehr
     Wiederholungen in den nächsten Tagen. **10 weitere lernen** legt los, mit **Abbrechen** warten sie bis morgen.

@@ -51,7 +51,9 @@ Today answers one question: what should I do now? It shows, from top to bottom:
   the button reads **Continue today's review**. See [How today's review works](#how-todays-review-works).
   - With more than one kind of content, a row for each one sits above the button, such as **Vocabulary only** and
     **Verb conjugation only**, with *To review: 8 · up to 4 new*. Tap a row to study that kind alone. The rows are
-    choices, not parts of the total: as the line under them says, new words and forms share your daily limit.
+    choices, not parts of the total: as the line under them says, new words and forms share your daily limit. A kind
+    you finished today keeps its row, marked *Done for today*, so you still see which kind is left. Once the new words
+    of the day are used up, a row says *daily limit for new ones reached*.
   - **+ 10 more new words** (your daily limit) starts a practice with that many new words beyond today's review. Past
     your daily limit, wörds asks first: more new words today mean more reviews in the next days. **Study 10 more**
     goes ahead, **Cancel** lets them wait until tomorrow.
