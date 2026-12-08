@@ -320,8 +320,8 @@ More on the card screen:
 - The **top** shows the lesson and which card of the whole session you are on, for example *Card 12 of 47*. A long
   lesson is asked in rounds of 20 cards; the top still shows only its name. The bar
   below it shows how many you have graded.
-- The **speaker** plays the pronunciation with your device's text-to-speech voice. If the voice for the language is
-  missing, wörds offers to install it.
+- The **speaker** plays the pronunciation with your device's text-to-speech voice, the one you chose there for the
+  language. If the voice for the language is missing, wörds offers to install it.
 - **Undo** (the arrow at the top right) takes back the last answer. It pulses briefly after each grade so you find
   it; with TalkBack you hear the grade and a hint to it.
 - The **arrows** at the card's sides go back to earlier cards and forward again; see
@@ -805,6 +805,10 @@ no longer each direction of a card. An update halved your limit once, so a day b
 
 **A card has no sound.** Your device lacks the text-to-speech voice for the language. Tap **Install** in the message
 on the card, or add the voice in your device's speech settings.
+
+**The pronunciation sounds different than expected.** wörds speaks with the voice chosen for the language in your
+device's text-to-speech settings (usually Settings → Accessibility → Text-to-speech, the gear next to the engine,
+then **Install voice data** and the language). Choose another voice there; wörds uses it from the next word on.
 
 **A pack was not installed.** The message says what is wrong with it. Nothing has been changed on your device. Ask
 the author of the pack for a corrected version.

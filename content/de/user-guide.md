@@ -340,8 +340,8 @@ Außerdem auf dem Kartenbildschirm:
 
 - **Oben** stehen die Lektion und die wievielte Karte der ganzen Sitzung gerade dran ist, zum Beispiel *Karte 12 von
   47*. Eine lange Lektion wird in Runden zu 20 Karten abgefragt; oben steht trotzdem nur ihr Name. Der Balken darunter zeigt, wie viele du schon bewertet hast.
-- Der **Lautsprecher** spielt die Aussprache mit der Sprachausgabe deines Geräts ab. Fehlt die Stimme für die
-  Sprache, bietet wörds an, sie zu installieren.
+- Der **Lautsprecher** spielt die Aussprache mit der Sprachausgabe deines Geräts ab, mit der Stimme, die du dort
+  für die Sprache gewählt hast. Fehlt die Stimme für die Sprache, bietet wörds an, sie zu installieren.
 - **Rückgängig** (der Pfeil oben rechts) nimmt die letzte Antwort zurück. Nach jeder Bewertung pulsiert er kurz,
   damit du ihn findest; mit TalkBack hörst du die Bewertung und den Hinweis darauf.
 - Die **Pfeile** an den Seiten der Karte führen zu früheren Karten und wieder vor; siehe
@@ -859,6 +859,11 @@ wie vorher.
 **Eine Karte hat keinen Ton.** Deinem Gerät fehlt die Stimme der Sprachausgabe für diese Sprache. Tippe in der
 Meldung auf der Karte auf **Installieren** oder füge die Stimme in den Sprachausgabe-Einstellungen deines Geräts
 hinzu.
+
+**Die Aussprache klingt anders als erwartet.** wörds spricht mit der Stimme, die in den Sprachausgabe-Einstellungen
+deines Geräts für die Sprache gewählt ist (meist unter Einstellungen → Bedienungshilfen → Text-in-Sprache, bei der
+Engine auf das Zahnrad, dann **Stimmdaten installieren** und die Sprache). Wähle dort eine andere Stimme; wörds nutzt
+sie ab dem nächsten Wort.
 
 **Ein Paket wurde nicht installiert.** Die Meldung sagt, was damit nicht stimmt. Auf deinem Gerät wurde nichts
 geändert. Bitte den Autor des Pakets um eine korrigierte Fassung.
