@@ -344,8 +344,8 @@ Außerdem auf dem Kartenbildschirm:
 
 - **Oben** stehen die Lektion und die wievielte Karte der ganzen Sitzung gerade dran ist, zum Beispiel *Karte 12 von
   47*. Eine lange Lektion wird in Runden zu 20 Karten abgefragt; oben steht trotzdem nur ihr Name. Der Balken darunter zeigt, wie viele du schon bewertet hast.
-- Der **Lautsprecher** spielt die Aussprache mit der Sprachausgabe deines Geräts ab, mit der Stimme, die du dort
-  für die Sprache gewählt hast. Fehlt die Stimme für die Sprache, bietet wörds an, sie zu installieren.
+- Der **Lautsprecher** spielt die Aussprache mit der Sprachausgabe deines Geräts ab, mit der Stimme, die du unter
+  Einstellungen › Aussprache oder in Android für die Sprache gewählt hast. Fehlt die Stimme für die Sprache, bietet wörds an, sie zu installieren.
 - **Rückgängig** (der Pfeil oben rechts) nimmt die letzte Antwort zurück. Nach jeder Bewertung pulsiert er kurz,
   damit du ihn findest; mit TalkBack hörst du die Bewertung und den Hinweis darauf.
 - Die **Pfeile** an den Seiten der Karte führen zu früheren Karten und wieder vor; siehe
@@ -801,6 +801,11 @@ rückgängig machen.
 - **Automatisch abspielen** spricht die Antwort, sobald eine Karte umgedreht wird.
 - **Lernsprache beim Anzeigen abspielen** spricht die Lernsprache, sobald eine Karte sie auf der Vorderseite zeigt.
 - **Sprechtempo** macht die Stimme langsamer oder schneller.
+- **Stimme · Italienisch** (eine Zeile je Sprache deines Sprachpaars) öffnet die Stimmen der Sprachausgabe. Jede Zeile
+  hat eine Hörprobe (▶); tippst du eine Stimme an, gilt sie ab dem nächsten Wort und spielt den Beispielsatz.
+  **Wie in Android eingestellt** nimmt wieder die Stimme aus den Android-Einstellungen. Stimmen mit **online** klingen
+  oft natürlicher, schicken den vorgelesenen Text aber an den Dienst der Sprachausgabe; vor der ersten fragt wörds
+  einmal nach. Im Kindermodus gibt es keine Online-Stimmen.
 - **Online-Spracherkennung** erscheint nur, wenn du sie zum Sprechen erlaubt hast, mit dem Dienst und
   **Zurücknehmen**.
 
@@ -874,7 +879,8 @@ wie vorher.
 Meldung auf der Karte auf **Installieren** oder füge die Stimme in den Sprachausgabe-Einstellungen deines Geräts
 hinzu.
 
-**Die Aussprache klingt anders als erwartet.** wörds spricht mit der Stimme, die in den Sprachausgabe-Einstellungen
+**Die Aussprache klingt anders als erwartet.** Wähle in Einstellungen › Aussprache unter **Stimme · …** eine andere
+Stimme und hör sie dir vorher an. Ohne eigene Wahl spricht wörds mit der Stimme, die in den Sprachausgabe-Einstellungen
 deines Geräts für die Sprache gewählt ist (meist unter Einstellungen → Bedienungshilfen → Text-in-Sprache, bei der
 Engine auf das Zahnrad, dann **Stimmdaten installieren** und die Sprache). Wähle dort eine andere Stimme; wörds nutzt
 sie ab dem nächsten Wort.

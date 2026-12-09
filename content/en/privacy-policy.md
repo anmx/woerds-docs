@@ -1,13 +1,13 @@
 # Privacy policy for wörds
 
-Last updated: 2026-12-01
+Last updated: 2026-12-09
 
 wörds is a flashcard app for learning languages, provided by anmx, anmx-dev _at_ pm _dot_ me ("we").
 
 ## In short
 
 wörds does not collect personal data. Everything you do in the app stays on your device, unless you allow online
-speech recognition for being quizzed by voice, or load a pack from a link or a GitHub repository (see below). There is no account, no advertising, no analytics and no
+speech recognition for being quizzed by voice, pick an online voice, or load a pack from a link or a GitHub repository (see below). There is no account, no advertising, no analytics and no
 crash reporting.
 
 ## Data stored on your device
@@ -99,7 +99,12 @@ screen; it stops listening as soon as you pause or leave the app. Android asks f
 
 ## Pronunciation and biometrics
 
-The pronunciation uses the speech voices installed on your device. Confirming access to a saved token uses your
+The pronunciation uses your device's speech output. By default the voice you set in Android speaks, and no text leaves
+the device. In Settings › Pronunciation you can pick another voice per language. If you pick an online voice, your
+device's speech output (for example Google's) sends the text read aloud – words and sentences of your cards, the
+phrases of the voice quiz – to its service on the internet, under its own privacy policy; we receive nothing. The app
+asks once before the first online voice. You can go back to a voice on the device or "As set in Android" at any time.
+In kid mode online voices are never used. Confirming access to a saved token uses your
 device's screen lock or biometric prompt. The app never receives biometric data.
 
 ## Children

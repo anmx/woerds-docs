@@ -324,8 +324,8 @@ More on the card screen:
 - The **top** shows the lesson and which card of the whole session you are on, for example *Card 12 of 47*. A long
   lesson is asked in rounds of 20 cards; the top still shows only its name. The bar
   below it shows how many you have graded.
-- The **speaker** plays the pronunciation with your device's text-to-speech voice, the one you chose there for the
-  language. If the voice for the language is missing, wörds offers to install it.
+- The **speaker** plays the pronunciation with your device's text-to-speech voice, the one you picked for the
+  language in Settings › Pronunciation or in Android. If the voice for the language is missing, wörds offers to install it.
 - **Undo** (the arrow at the top right) takes back the last answer. It pulses briefly after each grade so you find
   it; with TalkBack you hear the grade and a hint to it.
 - The **arrows** at the card's sides go back to earlier cards and forward again; see
@@ -753,6 +753,10 @@ of practising articles and numbers. Installed packs and kid mode coins stay. wö
 - **Play automatically** speaks the answer when a card is flipped.
 - **Play the learned language when shown** speaks it as soon as a card appears with it on the front.
 - **Speech rate** makes the voice slower or faster.
+- **Voice · Italian** (one row per language of your pair) opens the voices of the speech output. Every row has a sample
+  (▶); tap a voice to use it from the next word on, and it plays the sample sentence. **As set in Android** goes back to
+  the voice of the Android settings. Voices marked **online** often sound more natural but send the text read aloud to
+  the speech output's service; wörds asks once before the first one. Kid mode offers no online voices.
 - **Online speech recognition** appears only once you allowed it for speaking your answers, with the service and
   **Take back**.
 
@@ -821,8 +825,9 @@ no longer each direction of a card. An update halved your limit once, so a day b
 **A card has no sound.** Your device lacks the text-to-speech voice for the language. Tap **Install** in the message
 on the card, or add the voice in your device's speech settings.
 
-**The pronunciation sounds different than expected.** wörds speaks with the voice chosen for the language in your
-device's text-to-speech settings (usually Settings → Accessibility → Text-to-speech, the gear next to the engine,
+**The pronunciation sounds different than expected.** Pick another voice under **Voice · …** in Settings ›
+Pronunciation and listen to it first. Without a choice of your own, wörds speaks with the voice chosen for the language
+in your device's text-to-speech settings (usually Settings → Accessibility → Text-to-speech, the gear next to the engine,
 then **Install voice data** and the language). Choose another voice there; wörds uses it from the next word on.
 
 **A pack was not installed.** The message says what is wrong with it. Nothing has been changed on your device. Ask

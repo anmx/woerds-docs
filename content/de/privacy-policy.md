@@ -1,13 +1,13 @@
 # Datenschutzerklärung für wörds
 
-Stand: 2026-12-01
+Stand: 2026-12-09
 
 wörds ist eine Lernkarten-App zum Sprachenlernen, angeboten von anmx, anmx-dev _at_ pm _dot_ me („wir“).
 
 ## Kurz gesagt
 
 wörds erhebt keine personenbezogenen Daten. Alles, was du in der App tust, bleibt auf deinem Gerät, es sei denn, du
-erlaubst für die Abfrage per Sprache die Online-Spracherkennung oder lädst ein Paket von einem Link oder einem
+erlaubst für die Abfrage per Sprache die Online-Spracherkennung, wählst eine Online-Stimme oder lädst ein Paket von einem Link oder einem
 GitHub-Repository (siehe unten). Es gibt kein Konto, keine Werbung, keine
 Analyse und keine Absturzberichte.
 
@@ -110,7 +110,13 @@ Mikrofon-Berechtigung.
 
 ## Aussprache und Biometrie
 
-Die Aussprache nutzt die Sprachausgabe-Stimmen auf deinem Gerät. Den Zugriff auf ein gespeichertes Token bestätigst
+Die Aussprache nutzt die Sprachausgabe deines Geräts. Standardmäßig spricht die Stimme, die du in Android eingestellt
+hast, und kein Text verlässt das Gerät. In Einstellungen › Aussprache kannst du je Sprache eine andere Stimme wählen.
+Wählst du eine Online-Stimme, schickt die Sprachausgabe deines Geräts (zum Beispiel die von Google) den vorgelesenen
+Text – Wörter und Sätze deiner Karten, die Sätze der Abfrage per Sprache – an ihren Dienst im Internet. Dafür gilt
+deren Datenschutzerklärung; wir erhalten nichts. Vor der ersten Online-Stimme fragt die App einmal nach. Du kannst
+jederzeit wieder eine Stimme auf dem Gerät oder „Wie in Android eingestellt“ wählen. Im Schulkind-Modus werden
+Online-Stimmen nie genutzt. Den Zugriff auf ein gespeichertes Token bestätigst
 du über die Displaysperre oder die biometrische Abfrage deines Geräts; die App erhält dabei keine biometrischen
 Daten.
 
