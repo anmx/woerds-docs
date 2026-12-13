@@ -8,7 +8,7 @@ wörds works offline, needs no account and shows no ads. It comes with Italian f
 120 everyday words); more language packs can be added from a file or from GitHub, and you can make your own,
 also from photos of a word list.
 
-This guide describes wörds 3.2.0. The screenshots show the Ocean color scheme, which wörds starts with after
+This guide describes wörds 3.3.0. The screenshots show the Ocean color scheme, which wörds starts with after
 installing; your app may use other colors.
 
 ## Getting started
@@ -224,6 +224,39 @@ Practising numbers is optional and a category of its own: it does not change you
 does not count towards the daily limit, streak, reminder, widget, study days or the statistics of your words. Its
 rounds have their own **Numbers** card in the history of the [detailed statistics](#detailed-statistics). In kid mode
 the ranges are 0–20 and 0–100, and numbers earn coins like practising articles.
+
+## Practising dialogues
+
+**Practise dialogues** shows short dialogues for the lessons of a pack that brings some – so far the Italian verb pack,
+with three dialogues per lesson. Each dialogue uses only the words and forms of its lesson and earlier lessons; the
+lesson's forms are bold. Dialogues are off until you switch them on: in **Settings → Learning → Show dialogues**, or
+once with **Switch on** on the **New: practise dialogues** card on Today. **No thanks** hides the card for good.
+
+Once on, open them with **Dialogues** on Today under **Targeted practice** (the row names the next dialogue and says
+**New** while a new dialogue of a well-learned lesson waits), with **Practise dialogues** in the library, or with the
+**Practise dialogues** card on a lesson's page. The **Dialogues** page lists them by lesson, those whose forms you know
+well first. A lesson of which you have learned less than 80 % says **Best after this lesson**; all are open anyway. A
+practised dialogue shows when you last practised it.
+
+A dialogue has three stages:
+
+- **Listen**: **Play** reads the dialogue line by line, the second person in a slightly lower voice. **Translation**
+  shows the lines in your language. Afterwards, **Did you get it?** asks one or two things about it. Without a voice
+  for the language, the stage is called **Read**, and you tap **Done reading**.
+- **Gaps**: some forms of the lesson are missing. The first time, you pick one of three forms; **Hint** shows verb and
+  person. **Another round: type the gaps** then has you type them; an answer missing only an accent counts as right.
+- **Role**: you play one of the two people. The other's last line stands above the task, your line in your language
+  below it. **Type** checks your sentence (punctuation, capitals and one typo don't count), **Flip** shows it, and you
+  grade yourself with **Right** or **Wrong**.
+
+Tap a line or use **Explain words**: a sheet lists all its words with their meaning and where they come from. What you
+are looking for in a gap or the role stays **still open** there.
+
+At the end, **Round done** shows how many gaps and lines you knew, and the forms you missed. **Practise these forms**
+starts targeted practice with exactly these cards. **Swap roles** plays the dialogue as the other person. Dialogues
+change neither your plan nor today's review and don't count for the daily limit, streak or learning days. In kid mode
+there is listening, gaps to choose and the role as a choice of three lines, and dialogues earn coins like the article
+drill.
 
 ## Reminder and widget
 
@@ -717,13 +750,14 @@ light and dark.
 
 ### Learning
 
-The page has three sections: Answers, Daily review and Advanced.
+The page has four sections: Answers, Dialogues, Daily review and Advanced.
 
 - **Answer mode**: **Flip**, **Type** or **Speak** for every session: today's review, study plans,
   [targeted practice](#targeted-practice) and lessons. Lessons and targeted practice can change it for one session
   when they start. **Speak** is greyed out while it is off under Experimental or kid mode is on.
 - **Accept missing accents** counts an answer that differs only in accents as almost right; turned off, it is wrong.
 - **Accept a missing article** counts a noun without its article as almost right; turned off, it is wrong.
+- **Show dialogues** switches on [practising dialogues](#practising-dialogues); turned off, dialogues show nowhere.
 
 #### Daily review
 

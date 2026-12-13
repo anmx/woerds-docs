@@ -8,7 +8,7 @@ wörds funktioniert offline, braucht kein Konto und zeigt keine Werbung. Mitgeli
 Deutschsprachige (Verben A1 und 120 Wörter des Alltags); weitere Sprachpakete lassen sich aus einer Datei oder von
 GitHub hinzufügen, und du kannst eigene erstellen, auch aus Fotos einer Wortliste.
 
-Dieses Handbuch beschreibt wörds 3.2.0. Die Bildschirmfotos zeigen das Farbschema Ozean, mit dem wörds nach der
+Dieses Handbuch beschreibt wörds 3.3.0. Die Bildschirmfotos zeigen das Farbschema Ozean, mit dem wörds nach der
 Installation startet; deine App kann andere Farben haben.
 
 ## Erste Schritte
@@ -239,6 +239,42 @@ Zahlen üben ist freiwillig und eine eigene Kategorie: Es ändert weder deinen P
 nicht für Tageslimit, Serie, Erinnerung, Widget oder Lerntage und nicht in der Statistik der Wörter. Seine Runden stehen
 in einer eigenen Karte **Zahlen** im [Verlauf der Statistik](#statistik-im-detail). Im Kindermodus gibt es die Bereiche
 0–20 und 0–100, und Zahlen bringen Coins wie das Artikeltraining.
+
+## Gespräche üben
+
+**Gespräche üben** zeigt kurze Gespräche zu den Lektionen eines Pakets, das welche mitbringt – bisher das italienische
+Verb-Paket mit drei Gesprächen je Lektion. Jedes Gespräch nutzt nur Wörter und Formen seiner Lektion und früherer
+Lektionen; die Formen der Lektion sind fett. Gespräche sind ausgeschaltet, bis du sie einschaltest: in **Einstellungen
+→ Lernen → Gespräche anzeigen** oder einmal mit **Einschalten** auf der Karte **Neu: Gespräche üben** auf Heute. **Nein
+danke** blendet die Karte für immer aus.
+
+Eingeschaltet öffnest du sie mit **Gespräche** auf Heute unter **Gezielt üben** (die Zeile nennt das nächste Gespräch
+und trägt **Neu**, solange ein neues Gespräch einer gut gelernten Lektion wartet), mit **Gespräche üben** in der
+Bibliothek oder mit der Karte **Gespräche üben** auf der Seite einer Lektion. Die Seite **Gespräche** ordnet sie nach
+Lektionen: zuerst die, deren Formen du schon gut kannst. Bei einer Lektion, von der du noch weniger als 80 % gelernt
+hast, steht **Am besten nach dieser Lektion**; offen sind trotzdem alle. Ein geübtes Gespräch zeigt, wann du es zuletzt
+geübt hast.
+
+Ein Gespräch hat drei Stufen:
+
+- **Hören**: **Abspielen** liest das Gespräch Zeile für Zeile vor, die zweite Person mit etwas tieferer Stimme.
+  **Übersetzung** blendet die deutschen Zeilen ein. Danach fragt **Verstanden?** ein, zwei Dinge zum Inhalt. Ohne
+  Stimme für die Sprache heißt die Stufe **Lesen**, und du tippst auf **Fertig gelesen**.
+- **Lücken**: Einige Formen der Lektion fehlen. Beim ersten Mal wählst du aus drei Formen, **Hinweis** zeigt Verb und
+  Person. **Noch eine Runde – Lücken eintippen** übt sie danach eingetippt; fehlt nur ein Akzent, gilt die Antwort als
+  richtig.
+- **Rolle**: Du sprichst eine der beiden Personen. Die letzte Zeile der anderen steht über der Aufgabe, deine Zeile auf
+  Deutsch darunter. **Eintippen** prüft deinen Satz (Satzzeichen, Groß- und Kleinschreibung und ein Tippfehler zählen
+  nicht), **Umdrehen** zeigt ihn, und du bewertest dich mit **Richtig** oder **Falsch**.
+
+Tippe auf eine Zeile oder nutze **Wörter erklären**: Ein Blatt zeigt alle Wörter der Zeile mit Übersetzung und woher sie
+kommen. Was du in einer Lücke oder Rolle gerade suchst, bleibt dort **noch offen**.
+
+Zum Schluss zeigt **Runde geschafft**, wie viele Lücken und Sätze du wusstest, und die Formen, die noch fehlten.
+**Diese Formen üben** startet gezieltes Üben mit genau diesen Karten. **Rolle tauschen** spielt das Gespräch als die
+andere Person. Gespräche ändern weder deinen Plan noch die heutige Wiederholung und zählen nicht für Tageslimit, Serie
+oder Lerntage. Im Kindermodus gibt es Hören, Lücken zum Auswählen und die Rolle als Wahl aus drei Sätzen, und Gespräche
+bringen Coins wie das Artikeltraining.
 
 ## Erinnerung und Widget
 
@@ -762,7 +798,7 @@ Ergebnis hell und dunkel.
 
 ### Lernen
 
-Die Seite hat drei Abschnitte: Antworten, Tägliche Wiederholung und Erweitert.
+Die Seite hat vier Abschnitte: Antworten, Gespräche, Tägliche Wiederholung und Erweitert.
 
 - **Antwortart**: **Umdrehen**, **Eintippen** oder **Sprechen** für jede Sitzung: die heutige Wiederholung, Lernpläne,
   das [gezielte Üben](#gezielt-üben) und Lektionen. Lektionen und gezieltes Üben können es beim Start für diese eine
@@ -770,6 +806,7 @@ Die Seite hat drei Abschnitte: Antworten, Tägliche Wiederholung und Erweitert.
 - **Fehlende Akzente akzeptieren** lässt eine Antwort, die sich nur in Akzenten unterscheidet, als fast richtig
   gelten; ausgeschaltet ist sie falsch.
 - **Fehlenden Artikel akzeptieren** lässt ein Nomen ohne Artikel als fast richtig gelten; ausgeschaltet ist es falsch.
+- **Gespräche anzeigen** schaltet [Gespräche üben](#gespräche-üben) ein; ausgeschaltet erscheinen Gespräche nirgends.
 
 #### Tägliche Wiederholung
 
