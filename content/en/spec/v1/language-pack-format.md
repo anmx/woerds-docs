@@ -625,8 +625,8 @@ the pack's cards, so the pack's own build SHOULD check it. The packs built into 
   sections (by `order`), the `knownWords`, common function words of the target language such as articles,
   prepositions, pronouns and conjunctions, a few set phrases such as greetings, the speakers' names, and its
   `helperWords`.
-- At most five different helper words per dialogue, and at least half of the content words come from the dialogue's
-  own section.
+- At most five different helper words per dialogue, each of them used, and at least three words of the dialogue's own
+  section, so it practises what the section teaches.
 - Gaps are forms of the dialogue's own section, so the gap stage practises what the section teaches.
 - Known words are copied from the other pack with their translation, so the pack works without it. Keep them in step
   when the other pack changes.
