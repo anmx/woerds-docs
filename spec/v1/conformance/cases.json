@@ -39,6 +39,14 @@
       "description": "Every warning a conjugation block can raise."
     },
     {
+      "path": "valid/dialogues",
+      "stage": "read",
+      "valid": true,
+      "errors": [],
+      "warnings": [],
+      "description": "A dialogue block with every field: known words, helper words, accepted wordings, gaps and a question."
+    },
+    {
       "path": "valid/include-with-schema-key",
       "stage": "read",
       "valid": true,
@@ -342,6 +350,16 @@
       "description": "A conjugation of an undeclared tense."
     },
     {
+      "path": "invalid/content-dialogues-only",
+      "stage": "read",
+      "valid": false,
+      "errors": [
+        "content.no-supported-type"
+      ],
+      "warnings": [],
+      "description": "Dialogues alone: they make no cards, so the pack has nothing to study."
+    },
+    {
       "path": "invalid/content-empty",
       "stage": "read",
       "valid": false,
@@ -372,6 +390,136 @@
         "content.unknown-type"
       ],
       "description": "Only blocks of unknown types: each is skipped, then the pack has nothing left."
+    },
+    {
+      "path": "invalid/dialogues-blank",
+      "stage": "read",
+      "valid": false,
+      "errors": [
+        "dialogues.blank"
+      ],
+      "warnings": [],
+      "description": "A dialogue title that is only white space."
+    },
+    {
+      "path": "invalid/dialogues-duplicate-dialogue",
+      "stage": "read",
+      "valid": false,
+      "errors": [
+        "dialogues.duplicate-dialogue"
+      ],
+      "warnings": [],
+      "description": "Two dialogues of one block with the same id."
+    },
+    {
+      "path": "invalid/dialogues-duplicate-speaker",
+      "stage": "read",
+      "valid": false,
+      "errors": [
+        "dialogues.duplicate-speaker"
+      ],
+      "warnings": [],
+      "description": "Two speakers of one dialogue with the same id."
+    },
+    {
+      "path": "invalid/dialogues-gap-not-in-line",
+      "stage": "read",
+      "valid": false,
+      "errors": [
+        "dialogues.gap-not-in-line"
+      ],
+      "warnings": [],
+      "description": "A gap that is only part of a word of the line."
+    },
+    {
+      "path": "invalid/dialogues-invalid-id",
+      "stage": "read",
+      "valid": false,
+      "errors": [
+        "dialogues.invalid-id"
+      ],
+      "warnings": [],
+      "description": "A dialogue id that does not match the id pattern."
+    },
+    {
+      "path": "invalid/dialogues-line-count",
+      "stage": "read",
+      "valid": false,
+      "errors": [
+        "dialogues.line-count"
+      ],
+      "warnings": [],
+      "description": "A dialogue with one line; it needs two to twelve."
+    },
+    {
+      "path": "invalid/dialogues-line-too-long",
+      "stage": "read",
+      "valid": false,
+      "errors": [
+        "dialogues.line-too-long"
+      ],
+      "warnings": [],
+      "description": "A line text longer than 200 characters."
+    },
+    {
+      "path": "invalid/dialogues-no-dialogues",
+      "stage": "read",
+      "valid": false,
+      "errors": [
+        "dialogues.no-dialogues"
+      ],
+      "warnings": [],
+      "description": "A dialogue block without dialogues."
+    },
+    {
+      "path": "invalid/dialogues-question-answer",
+      "stage": "read",
+      "valid": false,
+      "errors": [
+        "dialogues.question-answer"
+      ],
+      "warnings": [],
+      "description": "A question whose answer is not the index of an option."
+    },
+    {
+      "path": "invalid/dialogues-question-options",
+      "stage": "read",
+      "valid": false,
+      "errors": [
+        "dialogues.question-options"
+      ],
+      "warnings": [],
+      "description": "A question with one option; it needs two to four."
+    },
+    {
+      "path": "invalid/dialogues-speaker-count",
+      "stage": "read",
+      "valid": false,
+      "errors": [
+        "dialogues.speaker-count"
+      ],
+      "warnings": [],
+      "description": "A dialogue with three speakers; it needs exactly two."
+    },
+    {
+      "path": "invalid/dialogues-unknown-section",
+      "stage": "read",
+      "valid": false,
+      "errors": [
+        "dialogues.unknown-section"
+      ],
+      "warnings": [],
+      "description": "A dialogue in a section the manifest does not declare."
+    },
+    {
+      "path": "invalid/dialogues-unknown-speaker",
+      "stage": "read",
+      "valid": false,
+      "errors": [
+        "dialogues.unknown-speaker"
+      ],
+      "warnings": [],
+      "description": "A line whose speaker is not one of the dialogue's speakers."
     },
     {
       "path": "invalid/files-audio-wrong-kind",

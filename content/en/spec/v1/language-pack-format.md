@@ -5,7 +5,7 @@ manifest `pack.json`, the content blocks, the rules a valid pack follows and the
 for download. It is written for developers of tools that create, convert or edit packs outside the app, for example
 web, macOS or Windows editors.
 
-Specification revision 1.0 of 2026-10-26, for format version 1. It describes the behaviour of wörds 0.11.1. The text
+Specification revision 1.1 of 2026-12-13, for format version 1. It describes the behaviour of wörds 3.3.0. The text
 is licensed under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/); the schemas, templates and conformance
 cases are [CC0](https://creativecommons.org/publicdomain/zero/1.0/).
 
@@ -21,13 +21,14 @@ cases are [CC0](https://creativecommons.org/publicdomain/zero/1.0/).
 - [8. Content blocks](#8-content-blocks)
 - [9. Vocabulary blocks](#9-vocabulary-blocks)
 - [10. Conjugation blocks](#10-conjugation-blocks)
-- [11. Media files](#11-media-files)
-- [12. Identity, progress and updates](#12-identity-progress-and-updates)
-- [13. Editable packs](#13-editable-packs)
-- [14. Validation](#14-validation)
-- [15. Repository index](#15-repository-index)
-- [16. Security considerations](#16-security-considerations)
-- [17. Appendix](#17-appendix)
+- [11. Dialogue blocks](#11-dialogue-blocks)
+- [12. Media files](#12-media-files)
+- [13. Identity, progress and updates](#13-identity-progress-and-updates)
+- [14. Editable packs](#14-editable-packs)
+- [15. Validation](#15-validation)
+- [16. Repository index](#16-repository-index)
+- [17. Security considerations](#17-security-considerations)
+- [18. Appendix](#18-appendix)
 
 ## 1. Introduction
 
@@ -38,7 +39,7 @@ their own in the app. The app turns each pack into cards and schedules them with
 This specification is accompanied by:
 
 - [`schema/pack.schema.json`](https://anmx.github.io/woerds-docs/spec/v1/schema/pack.schema.json): the JSON Schema (draft 2020-12) of `pack.json` and of
-  included content files. It is generated from the app's code and covers the structure; section 14 lists what it
+  included content files. It is generated from the app's code and covers the structure; section 15 lists what it
   cannot check.
 - [`schema/index.schema.json`](https://anmx.github.io/woerds-docs/spec/v1/schema/index.schema.json): the JSON Schema of the repository index.
 - [Issue codes](/en/spec/v1/issue-codes): every code a reader reports, with its severity and meaning.
@@ -113,8 +114,9 @@ A complete minimal pack, with one lection and three words:
 }
 ```
 
-Two content types exist in format version 1: **vocabulary** (words and phrases, section 9) and **conjugation** (verb
-forms by person and tense, section 10). A pack may contain blocks of both.
+Three content types exist in format version 1: **vocabulary** (words and phrases, section 9), **conjugation** (verb
+forms by person and tense, section 10) and **dialogues** (short dialogues with the pack's words, section 11). A pack
+may contain blocks of all three; dialogues accompany cards and cannot make a pack on their own.
 
 ## 3. Archive
 
@@ -155,7 +157,7 @@ archive declares.
 ### Deterministic archives
 
 Writers SHOULD write archives so that the same pack always gives the same bytes, as the app does when it exports a
-pack. The checksum in a repository index (section 15) then only changes when the content changes. The app writes:
+pack. The checksum in a repository index (section 16) then only changes when the content changes. The app writes:
 
 - entries in ascending order of their path (compared as strings), without directory entries;
 - the modification time 1980-01-01 00:00 on every entry, and no extra fields;
@@ -262,10 +264,10 @@ Every string in every JSON file, including ids and paths, follows these rules:
 - The id MUST match `^[a-z0-9]+([._-][a-z0-9]+)*$` and MUST NOT be longer than 100 characters
   (`manifest.invalid-id`): lowercase letters and digits in segments joined by `.`, `_` or `-`.
 - It identifies the pack for good: updates replace the installed pack with the same id, and learning progress is
-  stored by it (section 12). Writers MUST NOT change the id of a published pack.
+  stored by it (section 13). Writers MUST NOT change the id of a published pack.
 - Writers SHOULD make ids globally unique with a reversed domain name or another prefix they control, for example
   `org.example.de-it.a1`.
-- Ids starting with `user.` mark packs that the app imports as editable (section 13). Writers MUST use the prefix only
+- Ids starting with `user.` mark packs that the app imports as editable (section 14). Writers MUST use the prefix only
   for packs meant to be edited in the app, and MUST NOT use it for packs they publish for installation.
 
 ### Version
@@ -274,7 +276,7 @@ Every string in every JSON file, including ids and paths, follows these rules:
   `1.4.0` or `2.0.0-beta.1` (`manifest.invalid-version`).
 - Readers compare versions number by number. A pre-release sorts before its release; two pre-release labels are
   compared as plain strings, so `1.0.0-beta.10` sorts before `1.0.0-beta.9`. Build metadata (`+…`) is ignored.
-- Every published change MUST raise the version (section 12).
+- Every published change MUST raise the version (section 13).
 
 ### Title, description, license and authors
 
@@ -336,7 +338,7 @@ Rules:
 
 Items (vocabulary entries and verbs) name their sections in `sectionIds`. An item MAY belong to several sections; the
 first one that exists in the pack decides the group the item is studied in. An item in no section is a warning, except
-in editable packs (section 13).
+in editable packs (section 14).
 
 ## 8. Content blocks
 
@@ -345,8 +347,10 @@ A content block is a JSON object with a `type` and the fields of that type.
 - A block without a string `type` is an error (`content.missing-type`).
 - A block of a type the reader does not know is skipped with a warning (`content.unknown-type`). This is the format's
   extension point: a pack can carry blocks for newer apps next to blocks every app understands. A pack MUST contain
-  at least one block of a known type (`content.no-supported-type`).
-- Format version 1 defines the types `vocabulary` (section 9) and `conjugation` (section 10).
+  at least one block of a known type that makes cards, that is `vocabulary` or `conjugation`
+  (`content.no-supported-type`).
+- Format version 1 defines the types `vocabulary` (section 9), `conjugation` (section 10) and `dialogues`
+  (section 11). Readers older than wörds 3.3.0 do not know `dialogues` and skip it with `content.unknown-type`.
 
 ### Included files
 
@@ -400,9 +404,9 @@ A vocabulary block holds words and phrases. Each entry becomes one card.
 | `plural` | string | no | The plural in the target language, with its article, such as `le case` |
 | `sectionIds` | array of strings | no | The sections the entry belongs to |
 | `example` | object | no | `{ "target": "…", "source": "…" }`: an example sentence and its translation, both required |
-| `audio` | string | no | Path of a recording of the term (section 11) |
+| `audio` | string | no | Path of a recording of the term (section 12) |
 | `tts` | string | no | Text for speech synthesis when it should differ from the term |
-| `image` | string | no | Path of a still picture of the meaning (section 11) |
+| `image` | string | no | Path of a still picture of the meaning (section 12) |
 | `imageDescription` | string | no | What the picture shows, in the source language; read by screen readers |
 | `sourceHint` | string | no | A second line under the translation, for example to tell meanings apart |
 | `targetHint` | string | no | A second line under the term; replaces the plural there |
@@ -499,7 +503,7 @@ are defined once per block, so the block works for any language.
 | form | `personId` | string | yes | The person of the form |
 | form | `prompt` | string | no | The source-language form shown on the card, such as `I am` |
 | form | `answer` | string | yes | The target-language form with its pronoun, such as `io sono` |
-| form | `audio` | string | no | Path of a recording of the answer (section 11) |
+| form | `audio` | string | no | Path of a recording of the answer (section 12) |
 | form | `tts` | string | no | Text for speech synthesis when it should differ from the answer |
 | form | `sourceHint` | string | no | A second line under the prompt |
 | form | `targetHint` | string | no | A second line under the answer |
@@ -531,7 +535,112 @@ Informative. The card shows the prompt with the tense's `sourceLabel` (or `label
 and tense; tenses and persons follow the order of their lists. The library shows each verb with its full grid and an
 "irregular" badge.
 
-## 11. Media files
+## 11. Dialogue blocks
+
+A dialogue block holds short dialogues between two people, written with the words of the pack. Dialogues make no
+cards: the app offers them next to the cards of their section, so learners meet the words they study in use. A pack
+without dialogue blocks shows no dialogues at all.
+
+```json
+{
+  "type": "dialogues",
+  "knownWords": [
+    { "term": "la nonna", "translation": "die Großmutter", "packId": "org.example.de-it.words" }
+  ],
+  "dialogues": [
+    {
+      "id": "l3-tonight",
+      "sectionId": "lesson-3",
+      "title": "Heute Abend",
+      "speakers": [
+        { "id": "anna", "name": "Anna" },
+        { "id": "luca", "name": "Luca" }
+      ],
+      "helperWords": [
+        { "term": "stasera", "translation": "heute Abend" }
+      ],
+      "lines": [
+        { "speaker": "anna", "target": "Vuoi venire stasera?", "source": "Willst du heute Abend kommen?",
+          "gaps": ["Vuoi"] },
+        { "speaker": "luca", "target": "Stasera non posso, devo andare dalla nonna.",
+          "source": "Heute Abend kann ich nicht, ich muss zu meiner Großmutter.",
+          "accepted": ["Non posso stasera, devo andare dalla nonna."], "gaps": ["posso", "devo"] }
+      ],
+      "questions": [
+        { "prompt": "Warum kann Luca nicht?", "options": ["Er muss zu seiner Großmutter.", "Er ist krank."],
+          "answer": 0 }
+      ]
+    }
+  ]
+}
+```
+
+| Object | Field | Type | Required | Meaning |
+| --- | --- | --- | --- | --- |
+| block | `knownWords` | array | no | Words of other packs the dialogues use, copied with their translation |
+| block | `dialogues` | array | yes | The dialogues, in the order learners should meet them |
+| known word | `term` | string | yes | The word in the target language, as in the other pack |
+| known word | `translation` | string | yes | Its meaning in the source language |
+| known word | `packId` | string | yes | Id of the pack the word comes from |
+| dialogue | `id` | string | yes | Id of the dialogue; unique among all dialogue blocks of the pack |
+| dialogue | `sectionId` | string | yes | The section whose words the dialogue practises |
+| dialogue | `title` | string | yes | A short title in the source language |
+| dialogue | `speakers` | array | yes | Exactly two speakers: `id` and `name` |
+| dialogue | `helperWords` | array | no | Words the pack does not teach: `term` and `translation` |
+| dialogue | `lines` | array | yes | The lines in order |
+| dialogue | `questions` | array | no | Comprehension questions in the source language |
+| line | `speaker` | string | yes | Id of one of the dialogue's speakers |
+| line | `target` | string | yes | The line in the target language |
+| line | `source` | string | yes | Its translation into the source language |
+| line | `accepted` | array of strings | no | Other wordings of `target` that count as right |
+| line | `gaps` | array of strings | no | Words of `target` that are left out as gaps, in their order |
+| question | `prompt` | string | yes | The question |
+| question | `options` | array of strings | yes | Two to four answers |
+| question | `answer` | integer | yes | Index of the right option, counted from 0 |
+
+Rules:
+
+- A block MUST have at least one dialogue (`dialogues.no-dialogues`).
+- Dialogue and speaker ids and the `packId` of known words MUST match the id pattern and be at most 100 characters
+  (`dialogues.invalid-id`). Dialogue ids MUST be unique in the block (`dialogues.duplicate-dialogue`) and among all
+  dialogue blocks of the pack.
+- No text MAY be blank (`dialogues.blank`).
+- `sectionId` MUST name a section of the pack (`dialogues.unknown-section`).
+- A dialogue MUST have exactly two speakers (`dialogues.speaker-count`) with different ids
+  (`dialogues.duplicate-speaker`), and every line MUST name one of them (`dialogues.unknown-speaker`).
+- A dialogue MUST have 2 to 12 lines (`dialogues.line-count`). `target`, `source` and each accepted wording MUST be at
+  most 200 characters, counted in Unicode code points (`dialogues.line-too-long`).
+- Each gap MUST be a whole word of `target`, written as there, and gaps MUST follow the order of the line: the reader
+  looks for each gap after the previous one, so a word that occurs twice can be a gap twice
+  (`dialogues.gap-not-in-line`). A word is whole when no letter or digit touches it, so `è` in `Dov’è` is one.
+- A question MUST have 2 to 4 options (`dialogues.question-options`), and `answer` MUST be the index of one of them
+  (`dialogues.question-answer`).
+
+### Writing dialogues
+
+This part is informative. The reader checks only the structure above. Whether a dialogue suits its section depends on
+the pack's cards, so the pack's own build SHOULD check it. The packs built into wörds follow these rules:
+
+- A dialogue uses only words a learner of its section knows: the forms of the cards of its section and of earlier
+  sections (by `order`), the `knownWords`, common function words of the target language such as articles,
+  prepositions, pronouns and conjunctions, a few set phrases such as greetings, the speakers' names, and its
+  `helperWords`.
+- At most five different helper words per dialogue, and at least half of the content words come from the dialogue's
+  own section.
+- Gaps are forms of the dialogue's own section, so the gap stage practises what the section teaches.
+- Known words are copied from the other pack with their translation, so the pack works without it. Keep them in step
+  when the other pack changes.
+
+### How the app uses dialogue fields
+
+Informative. The app lists the dialogues of a pack by section and recommends a dialogue once its section has been
+studied. A dialogue has three stages: **listen** (the lines are spoken one by one, the second speaker with another
+pitch, then the questions are asked), **gaps** (the learner fills the `gaps`, first by choosing among forms of the
+same section, later by typing) and **role** (the learner answers as one speaker by typing or saying the line;
+`target` and the `accepted` wordings count as right). Tapping a line explains its words with their translations from
+the cards, the known words and the helper words. Progress in dialogues does not change the cards' schedule.
+
+## 12. Media files
 
 Content refers to pictures and recordings by their path relative to the pack root, such as `images/house.png`. The
 same file MAY be referenced several times.
@@ -562,7 +671,7 @@ Recommendations:
   WebP of at most 1,024 pixels. Every picture SHOULD have an `imageDescription`.
 - Recordings: short clips of the term or form alone, without leading silence. Opus is the most compact choice.
 
-## 12. Identity, progress and updates
+## 13. Identity, progress and updates
 
 ### Card keys
 
@@ -613,9 +722,10 @@ for corrections, the minor number for additions, the major number for restructur
 ### Evolution of the format
 
 Readers reject a higher `formatVersion` and, in version 1, every unknown field. New fields therefore come with a new
-format version. New content types do not need one: readers skip types they do not know (section 8).
+format version. New content types do not need one: readers skip types they do not know (section 8). The `dialogues`
+type (revision 1.1) was added this way; a pack with dialogues still opens in older apps, without them.
 
-## 13. Editable packs
+## 14. Editable packs
 
 Packs that learners make in the app have ids starting with `user.`. Every change in the app publishes the pack again,
 and learners can export it as a `.linguapack` file and import it elsewhere. When the app imports a **local file**
@@ -678,7 +788,7 @@ all their text fields and pictures. It drops what the editor cannot edit:
 - To publish an editable pack for everyone, give it a new id without the `user.` prefix and a version of its own.
   Progress made under the `user.` id does not carry over.
 
-## 14. Validation
+## 15. Validation
 
 ### Issues
 
@@ -705,9 +815,9 @@ the next:
 2. **Files**: the set of files (section 4). Validation continues.
 3. **Syntax**: `pack.json` is read, normalized and decoded (section 5). A syntax or schema error in it stops here.
 4. **Manifest and sections** (sections 6 and 7). Any error here stops before the content is checked.
-5. **Content**: included files and each content block, by its type (sections 8 to 10). A block that cannot be
+5. **Content**: included files and each content block, by its type (sections 8 to 11). A block that cannot be
    decoded is skipped; the others are still checked.
-6. **Referenced files**: pictures and recordings of the blocks that could be decoded (section 11).
+6. **Referenced files**: pictures and recordings of the blocks that could be decoded (section 12).
 7. **Installation**: ids across blocks (section 8), and the app's own checks (versions, editable packs, downloads).
 
 ### What the schema does not check
@@ -716,7 +826,8 @@ The JSON Schema describes the structure: fields, types, required fields, pattern
 also check what it cannot express:
 
 - uniqueness of ids, within blocks and across blocks of a type;
-- references: `parentId`, `sectionIds`, `tenseId`, `personId`, and cycles of sections;
+- references: `parentId`, `sectionIds`, `sectionId`, `tenseId`, `personId`, a line's `speaker`, and cycles of sections;
+- counts and positions in dialogues: two speakers, 2 to 12 lines, 2 to 4 options, the `answer` index, the gaps;
 - different source and target languages, and the speech locale's language;
 - NFC normalization, the string length after it (JSON Schema counts code points, not UTF-16 units), control
   characters and blank values;
@@ -725,7 +836,7 @@ also check what it cannot express:
 
 The [implementers' guide](/en/spec/v1/implementers-guide) has a checklist of these rules.
 
-## 15. Repository index
+## 16. Repository index
 
 Packs can be offered for download from a GitHub repository. The learner adds the repository as a source (owner,
 repository, branch and an optional folder), and the app reads `lingua-index.json` from that folder through the GitHub
@@ -781,7 +892,7 @@ Rules:
 - Writers SHOULD sort the entries by id and SHOULD generate the index from the final archives, so the checksums and
   sizes are right. The [template index](https://anmx.github.io/woerds-docs/spec/v1/templates/lingua-index.json) lists the template archives.
 
-## 16. Security considerations
+## 17. Security considerations
 
 Packs come from anyone. Readers MUST treat every pack and every index as untrusted input:
 
@@ -803,7 +914,7 @@ NOT write it.
 Packs often reproduce material from textbooks. Writers SHOULD remind their users that a pack they share must respect
 the rights to that material, and SHOULD ask for a license when a pack is created.
 
-## 17. Appendix
+## 18. Appendix
 
 ### Limits
 
@@ -852,3 +963,4 @@ Each template folder has a built archive next to it, such as `templates/minimal-
 | --- | --- | --- |
 | 1.0 | 2026-10-26 | First publication, describing format version 1 as read by wörds 0.11.1 |
 | 1.0.1 | 2026-12-01 | No change to the format. The issue-code catalogue lists the codes of pack links (wörds 3.1.0), and the implementer's guide describes sharing a pack by link. |
+| 1.1 | 2026-12-13 | New content type `dialogues` (section 11) for wörds 3.3.0, with its issue codes and conformance cases; older readers skip it. A pack needs a block that makes cards. Sections 11 to 17 are now 12 to 18. |

@@ -1,0 +1,52 @@
+{
+  "formatVersion": 1,
+  "id": "org.example.conformance",
+  "version": "1.0.0",
+  "title": "Conformance case",
+  "license": "CC0-1.0",
+  "sourceLanguage": "de",
+  "targetLanguage": "it",
+  "sections": [
+    {
+      "id": "s1",
+      "title": "Lektion 1"
+    }
+  ],
+  "content": [
+    {
+      "type": "dialogues",
+      "dialogues": [
+        {
+          "id": "d1",
+          "sectionId": "s1",
+          "title": "Zu Hause",
+          "speakers": [
+            {
+              "id": "anna",
+              "name": "Anna"
+            },
+            {
+              "id": "luca",
+              "name": "Luca"
+            }
+          ],
+          "lines": [
+            {
+              "speaker": "anna",
+              "target": "Dov’è la casa?",
+              "source": "Wo ist das Haus?"
+            },
+            {
+              "speaker": "luca",
+              "target": "La casa è qui.",
+              "source": "Das Haus ist hier.",
+              "gaps": [
+                "casa"
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

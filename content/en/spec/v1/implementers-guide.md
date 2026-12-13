@@ -37,7 +37,7 @@ round trip. Keep in it:
 - blocks of types your editor does not know, as raw JSON, written back unchanged;
 - the media files by their paths, and documentation files (`LICENSE`, `NOTICE`, `README.md`) as they are.
 
-Ids are the identity of everything that carries learning progress (section 12 of the specification). Store them as
+Ids are the identity of everything that carries learning progress (section 13 of the specification). Store them as
 fields of their own that the user does not edit by accident, not as something derived from a word's text on every
 save.
 
@@ -102,7 +102,7 @@ Users open files from anywhere, so an editor should be as careful as a reader:
 
 ### Editable packs for the app
 
-To hand a pack to the app for further editing, give it an id starting with `user.` and follow section 13 of the
+To hand a pack to the app for further editing, give it an id starting with `user.` and follow section 14 of the
 specification: one vocabulary block, at most one section per entry, titles of at most 100 characters, a description
 for every picture, and no audio or speech texts (the app drops them). The learner imports the file in the app, and it
 becomes an editable pack.
@@ -124,11 +124,13 @@ so text editors such as Visual Studio Code check packs while they are edited.
 | Rule | Codes |
 | --- | --- |
 | NFC normalization, then length and control characters of every string | `syntax.string-too-long`, `syntax.control-character` |
-| Blank titles and texts | `manifest.blank-title`, `sections.blank-title`, `vocabulary.blank`, `conjugation.blank` |
+| Blank titles and texts | `manifest.blank-title`, `sections.blank-title`, `vocabulary.blank`, `conjugation.blank`, `dialogues.blank` |
 | Primary languages differ; speech locale matches the target language | `manifest.same-languages`, `manifest.tts-language-mismatch` |
 | Section ids unique, parents exist, no cycles | `sections.duplicate-id`, `sections.unknown-parent`, `sections.cycle` |
-| Item ids unique within a block and across blocks of a type | `vocabulary.duplicate-entry`, `conjugation.duplicate-verb`, `conjugation.duplicate-id`, `content.duplicate-item` |
-| References to sections, tenses and persons exist | `vocabulary.unknown-section`, `conjugation.unknown-section`, `conjugation.unknown-tense`, `conjugation.unknown-person` |
+| Item ids unique within a block and across blocks of a type | `vocabulary.duplicate-entry`, `conjugation.duplicate-verb`, `conjugation.duplicate-id`, `dialogues.duplicate-dialogue`, `dialogues.duplicate-speaker`, `content.duplicate-item` |
+| References to sections, tenses, persons and speakers exist | `vocabulary.unknown-section`, `conjugation.unknown-section`, `conjugation.unknown-tense`, `conjugation.unknown-person`, `dialogues.unknown-section`, `dialogues.unknown-speaker` |
+| Dialogues: two speakers, 2 to 12 lines of at most 200 code points, gaps in the line, 2 to 4 options with a valid answer | `dialogues.speaker-count`, `dialogues.line-count`, `dialogues.line-too-long`, `dialogues.gap-not-in-line`, `dialogues.question-options`, `dialogues.question-answer` |
+| A block that makes cards, not only dialogues | `content.no-supported-type` |
 | One conjugation per tense, one form per person | `conjugation.duplicate-tense`, `conjugation.duplicate-form` |
 | Warnings that help authors | `vocabulary.duplicate-term`, `vocabulary.no-section`, `vocabulary.no-image-description`, `vocabulary.description-without-image`, `conjugation.no-section`, `conjugation.generated-prompt`, `conjugation.incomplete-grid`, `manifest.missing-license` |
 | Files: allowed names, paths, existence, kind, signature, size, picture headers | `files.*` |

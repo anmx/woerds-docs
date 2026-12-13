@@ -23,6 +23,7 @@ small pack.
 - [Content](#content)
 - [Vocabulary](#vocabulary)
 - [Conjugation](#conjugation)
+- [Dialogues](#dialogues)
 - [Repository index](#repository-index)
 - [Download](#download)
 - [Import](#import)
@@ -111,7 +112,7 @@ Reading `pack.json` and included files.
 | `content.empty` | Error | The pack has no content blocks, inline or included. |
 | `content.missing-type` | Error | A content block has no string `type`. |
 | `content.unknown-type` | Warning | A block has a type the reader does not know; it is skipped. |
-| `content.no-supported-type` | Error | No block of a type the reader knows is left. |
+| `content.no-supported-type` | Error | No block of a type the reader knows and that makes cards is left; dialogues alone are not enough. |
 | `content.duplicate-item` | Error | Two blocks of the same type define an item with the same id. Reported when the pack is installed. |
 | `content.duplicate-card` | Error | Two blocks of the same type define the same card. Reported when the pack is installed, together with `content.duplicate-item`. |
 
@@ -151,6 +152,27 @@ Reading `pack.json` and included files.
 | `conjugation.duplicate-form` | Error | A tense of a verb has two forms of the same person. |
 | `conjugation.generated-prompt` | Warning | A form has no prompt; the app shows the person and the translation instead. |
 | `conjugation.incomplete-grid` | Warning | A tense of a verb lacks forms for some persons. |
+
+## Dialogues
+
+Structure of `dialogues` blocks (section 11 of the specification). Whether a dialogue uses only words the learner
+knows is not checked here; the pack's own build checks that.
+
+| Code | Severity | Meaning and fix |
+| --- | --- | --- |
+| `dialogues.no-dialogues` | Error | A dialogue block has no dialogues. |
+| `dialogues.invalid-id` | Error | A dialogue id, a speaker id or the `packId` of a known word does not match the id pattern, or is longer than 100 characters. |
+| `dialogues.duplicate-dialogue` | Error | Two dialogues of one block have the same id. |
+| `dialogues.blank` | Error | A title, name, word, translation, line, accepted wording, gap, question or option is empty or only white space. |
+| `dialogues.unknown-section` | Error | `sectionId` names no section of the pack. |
+| `dialogues.speaker-count` | Error | A dialogue does not have exactly two speakers. |
+| `dialogues.duplicate-speaker` | Error | Two speakers of one dialogue have the same id. |
+| `dialogues.unknown-speaker` | Error | A line names a speaker the dialogue does not define. |
+| `dialogues.line-count` | Error | A dialogue has fewer than 2 or more than 12 lines. |
+| `dialogues.line-too-long` | Error | A line, its translation or an accepted wording is longer than 200 characters. |
+| `dialogues.gap-not-in-line` | Error | A gap is not a whole word of the line after the previous gap. Write gaps exactly as in the line, in their order. |
+| `dialogues.question-options` | Error | A question has fewer than 2 or more than 4 options. |
+| `dialogues.question-answer` | Error | A question's `answer` is not the index of one of its options. |
 
 ## Repository index
 
@@ -197,4 +219,4 @@ Checks of the app when it installs a pack that is valid in itself.
 | --- | --- | --- |
 | `import.user-pack-conflict` | Error | A pack with a `user.` id came from a repository, and the learner has an editable pack with that id. Publish packs under ids without the `user.` prefix. |
 | `import.link-takeover` | Error | A pack link's archive has the id of an installed pack that was not loaded from this very link (a built-in pack, one from a repository, a file or another link). A link may only add a pack or update its own. |
-| `import.not-editable` | Error | A local file with a `user.` id cannot become an editable pack: it has no vocabulary entries, an entry id is used twice, a title is longer than 100 characters, or a picture has no description. See section 13 of the specification. |
+| `import.not-editable` | Error | A local file with a `user.` id cannot become an editable pack: it has no vocabulary entries, an entry id is used twice, a title is longer than 100 characters, or a picture has no description. See section 14 of the specification. |

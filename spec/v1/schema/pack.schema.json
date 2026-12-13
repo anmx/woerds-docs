@@ -168,6 +168,32 @@
       ],
       "additionalProperties": false
     },
+    "dialogues": {
+      "type": "object",
+      "properties": {
+        "type": {
+          "const": "dialogues"
+        },
+        "knownWords": {
+          "description": "Words of other packs the dialogues use, with their translation, so the pack needs no other pack.",
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/knownWord"
+          }
+        },
+        "dialogues": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/dialogue"
+          }
+        }
+      },
+      "required": [
+        "type",
+        "dialogues"
+      ],
+      "additionalProperties": false
+    },
     "vocabulary": {
       "type": "object",
       "properties": {
@@ -214,6 +240,18 @@
           "if": {
             "properties": {
               "type": {
+                "const": "dialogues"
+              }
+            }
+          },
+          "then": {
+            "$ref": "#/$defs/dialogues"
+          }
+        },
+        {
+          "if": {
+            "properties": {
+              "type": {
                 "const": "vocabulary"
               }
             }
@@ -223,6 +261,57 @@
           }
         }
       ]
+    },
+    "dialogue": {
+      "type": "object",
+      "properties": {
+        "id": {
+          "type": "string"
+        },
+        "sectionId": {
+          "description": "The section the dialogue belongs to; it uses the words of this and earlier sections.",
+          "type": "string"
+        },
+        "title": {
+          "description": "Short title in the source language, e.g. \"Heute Abend\".",
+          "type": "string"
+        },
+        "speakers": {
+          "description": "Exactly two speakers; the second one is spoken with a different pitch.",
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/speaker"
+          }
+        },
+        "helperWords": {
+          "description": "Words the pack does not teach, each with its translation, e.g. \"stasera\".",
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/helperWord"
+          }
+        },
+        "lines": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/line"
+          }
+        },
+        "questions": {
+          "description": "Comprehension questions in the source language, asked after listening.",
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/question"
+          }
+        }
+      },
+      "required": [
+        "id",
+        "sectionId",
+        "title",
+        "speakers",
+        "lines"
+      ],
+      "additionalProperties": false
     },
     "example": {
       "type": "object",
@@ -312,6 +401,84 @@
       ],
       "additionalProperties": false
     },
+    "helperWord": {
+      "type": "object",
+      "properties": {
+        "term": {
+          "description": "The word as the dialogue uses it, in the target language.",
+          "type": "string"
+        },
+        "translation": {
+          "description": "Its meaning in the source language.",
+          "type": "string"
+        }
+      },
+      "required": [
+        "term",
+        "translation"
+      ],
+      "additionalProperties": false
+    },
+    "knownWord": {
+      "type": "object",
+      "properties": {
+        "term": {
+          "description": "The word as the dialogues use it, in the target language, e.g. \"la nonna\".",
+          "type": "string"
+        },
+        "translation": {
+          "description": "Its meaning in the source language, e.g. \"die Oma\".",
+          "type": "string"
+        },
+        "packId": {
+          "description": "Id of the pack the word comes from.",
+          "type": "string"
+        }
+      },
+      "required": [
+        "term",
+        "translation",
+        "packId"
+      ],
+      "additionalProperties": false
+    },
+    "line": {
+      "type": "object",
+      "properties": {
+        "speaker": {
+          "description": "Id of one of the dialogue's speakers.",
+          "type": "string"
+        },
+        "target": {
+          "description": "The line in the target language, at most 200 characters.",
+          "type": "string"
+        },
+        "source": {
+          "description": "Its translation into the source language, at most 200 characters.",
+          "type": "string"
+        },
+        "accepted": {
+          "description": "Other target-language wordings that count as right when the learner plays the role.",
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        },
+        "gaps": {
+          "description": "Words of the target line left out as gaps, in their order in the line.",
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        }
+      },
+      "required": [
+        "speaker",
+        "target",
+        "source"
+      ],
+      "additionalProperties": false
+    },
     "person": {
       "type": "object",
       "properties": {
@@ -331,6 +498,31 @@
         "id",
         "label",
         "prompt"
+      ],
+      "additionalProperties": false
+    },
+    "question": {
+      "type": "object",
+      "properties": {
+        "prompt": {
+          "type": "string"
+        },
+        "options": {
+          "description": "Two to four answers in the source language.",
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        },
+        "answer": {
+          "description": "Index of the right option, counted from 0.",
+          "type": "integer"
+        }
+      },
+      "required": [
+        "prompt",
+        "options",
+        "answer"
       ],
       "additionalProperties": false
     },
@@ -362,6 +554,23 @@
       "required": [
         "id",
         "title"
+      ],
+      "additionalProperties": false
+    },
+    "speaker": {
+      "type": "object",
+      "properties": {
+        "id": {
+          "type": "string"
+        },
+        "name": {
+          "description": "Name shown and spoken, e.g. \"Anna\".",
+          "type": "string"
+        }
+      },
+      "required": [
+        "id",
+        "name"
       ],
       "additionalProperties": false
     },
