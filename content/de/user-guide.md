@@ -255,6 +255,8 @@ Lektionen: zuerst die, deren Formen du schon gut kannst. Bei einer Lektion, von 
 hast, steht **Am besten nach dieser Lektion**; offen sind trotzdem alle. Ein geübtes Gespräch zeigt, wann du es zuletzt
 geübt hast.
 
+![Die Seite Gespräche](../../images/de/72-dialogues.png) ![Lücken füllen](../../images/de/73-dialogue-gaps.png)
+
 Ein Gespräch hat drei Stufen:
 
 - **Hören**: **Abspielen** liest das Gespräch Zeile für Zeile vor, die zweite Person mit etwas tieferer Stimme.

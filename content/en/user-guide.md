@@ -238,6 +238,8 @@ Once on, open them with **Dialogues** on Today under **Targeted practice** (the 
 well first. A lesson of which you have learned less than 80 % says **Best after this lesson**; all are open anyway. A
 practised dialogue shows when you last practised it.
 
+![The Dialogues page](../../images/en/72-dialogues.png) ![Filling the gaps](../../images/en/73-dialogue-gaps.png)
+
 A dialogue has three stages:
 
 - **Listen**: **Play** reads the dialogue line by line, the second person in a slightly lower voice. **Translation**
