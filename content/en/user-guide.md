@@ -242,8 +242,10 @@ practised dialogue shows when you last practised it.
 
 A dialogue has three stages:
 
-- **Listen**: **Play** reads the dialogue line by line, the second person in a slightly lower voice. **Translation**
-  shows the lines in your language. Afterwards, **Did you get it?** asks one or two things about it. Without a voice
+- **Listen**: **Play** reads the dialogue line by line. If the pack says who is a woman and who is a man (as the
+  built-in Italian pack does), wörds uses a female and a male voice; if your device has no such voice, the woman speaks
+  a little higher and the man a little lower. Otherwise the second person speaks a little lower. **Translation** shows
+  the lines in your language. Afterwards, **Did you get it?** asks one or two things about it. Without a voice
   for the language, the stage is called **Read**, and you tap **Done reading**.
 - **Gaps**: some forms of the lesson are missing. The first time, you pick one of three forms; **Hint** shows verb and
   person. **Another round: type the gaps** then has you type them; an answer missing only an accent counts as right.
@@ -793,6 +795,10 @@ of practising articles and numbers. Installed packs and kid mode coins stay. wö
   (▶); tap a voice to use it from the next word on, and it plays the sample sentence. **As set in Android** goes back to
   the voice of the Android settings. Voices marked **online** often sound more natural but send the text read aloud to
   the speech output's service; wörds asks once before the first one. Kid mode offers no online voices.
+- **Female voice in dialogues · Italian** and **Male voice in dialogues · Italian** appear while dialogues are shown.
+  They pick the voices that read [dialogues](#practising-dialogues) aloud, with the same list and samples.
+  **Automatic** uses a fitting voice of your device when wörds knows one (the brackets name it), otherwise the
+  language's voice, a little higher or lower.
 - **Online speech recognition** appears only once you allowed it for speaking your answers, with the service and
   **Take back**.
 

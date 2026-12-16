@@ -259,7 +259,9 @@ geübt hast.
 
 Ein Gespräch hat drei Stufen:
 
-- **Hören**: **Abspielen** liest das Gespräch Zeile für Zeile vor, die zweite Person mit etwas tieferer Stimme.
+- **Hören**: **Abspielen** liest das Gespräch Zeile für Zeile vor. Gibt das Paket an, wer Frau und wer Mann ist (wie
+  das mitgelieferte Italienisch-Paket), nimmt wörds eine Frauen- und eine Männerstimme; hat dein Gerät keine passende,
+  spricht die Frau etwas höher und der Mann etwas tiefer. Sonst spricht die zweite Person etwas tiefer.
   **Übersetzung** blendet die deutschen Zeilen ein. Danach fragt **Verstanden?** ein, zwei Dinge zum Inhalt. Ohne
   Stimme für die Sprache heißt die Stufe **Lesen**, und du tippst auf **Fertig gelesen**.
 - **Lücken**: Einige Formen der Lektion fehlen. Beim ersten Mal wählst du aus drei Formen, **Hinweis** zeigt Verb und
@@ -845,6 +847,10 @@ rückgängig machen.
   **Wie in Android eingestellt** nimmt wieder die Stimme aus den Android-Einstellungen. Stimmen mit **online** klingen
   oft natürlicher, schicken den vorgelesenen Text aber an den Dienst der Sprachausgabe; vor der ersten fragt wörds
   einmal nach. Im Kindermodus gibt es keine Online-Stimmen.
+- **Frauenstimme in Gesprächen · Italienisch** und **Männerstimme in Gesprächen · Italienisch** erscheinen, wenn
+  Gespräche angezeigt werden. Sie wählen die Stimmen, mit denen [Gespräche](#gespräche-üben) vorgelesen werden, mit
+  derselben Liste und Hörprobe. **Automatisch** nimmt eine passende Stimme deines Geräts, wenn wörds eine kennt (in
+  Klammern steht, welche), sonst die Stimme der Sprache, etwas höher oder tiefer.
 - **Online-Spracherkennung** erscheint nur, wenn du sie zum Sprechen erlaubt hast, mit dem Dienst und
   **Zurücknehmen**.
 
