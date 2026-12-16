@@ -14,6 +14,7 @@ spreadsheets or other flashcard formats. This guide is informative. Where it rep
 - [Writing archives](#writing-archives)
 - [Publishing in a repository](#publishing-in-a-repository)
 - [Sharing a pack by link](#sharing-a-pack-by-link)
+- [Format versions](#format-versions)
 - [Testing with the conformance cases](#testing-with-the-conformance-cases)
 - [Checklist before a release](#checklist-before-a-release)
 
@@ -243,6 +244,38 @@ A repository folder as a whole is shared as `https://github.com/<owner>/<repo>/t
 offers to add it as a source. When the branch name contains a slash, the app adds `#ref=<branch>` so the boundary
 between branch and folder stays clear.
 
+## Format versions
+
+Format version 2 adds one optional field, the `voice` of dialogue speakers. An editor written for version 1 needs
+these changes, and nothing else:
+
+1. **Open both versions.** Accept `formatVersion` 1 and 2 with the same model. Refuse a higher value with
+   `format.unsupported-version`, and report `syntax.schema` for a `voice` in a version 1 pack, as readers do.
+2. **Add the field to the model.** A speaker has an optional `voice`: `female`, `male`, or not set. Not set is a value
+   of its own: keep it, do not fill in a default, and write no field for it.
+3. **Let the user choose.** Offer the three choices per speaker, for example as a segmented button
+   *Not set · Female · Male*. Offering only these values makes `dialogues.invalid-voice` impossible; still report it
+   for packs opened from elsewhere. Do not guess the voice from a name without asking: names do not say how a person
+   sounds, and a wrong guess is worse than none.
+4. **Compute the format version when saving.** Write `2` if any speaker of any `dialogues` block has a `voice`, and `1`
+   otherwise. Include dialogue blocks in included files and blocks kept as raw JSON. Do not store the version as a
+   setting of the pack or copy it from the opened file: removing the last `voice` makes the pack version 1 again.
+5. **Tell the user before a pack becomes version 2.** Apps before wörds 3.4.0 refuse it with
+   `format.unsupported-version`; learners who installed an earlier version keep it until they update the app. A short
+   note where the first voice is chosen, and a line in the save summary, are enough.
+6. **Keep indexes in step.** The `formatVersion` of an index entry is the version of the archive it points to. Write
+   it from the saved archive, never from the editor's state, so that an index never offers a version 2 pack as
+   version 1.
+7. **Leave `minAppFormatVersion` out.** It is reserved; a value above 2 makes the app report `format.app-too-old`.
+
+Test with the version 2 conformance cases: `valid/dialogues-voice`, `invalid/dialogues-invalid-voice` and
+`invalid/dialogues-voice-in-format-1` cover the field, and the version 1 cases are all part of version 2. A writer test
+that saves each version 1 template unchanged must still produce version 1.
+
+If you copy the specification into your repository, pin it to a tagged commit of
+[anmx/woerds-docs](https://github.com/anmx/woerds-docs) (version 2 is first in tag `3.4.0`) and copy from `spec/v2`.
+The version 1 files stay at `spec/v1` unchanged, but they do not know the `voice` field.
+
 ## Testing with the conformance cases
 
 [`conformance/cases.json`](https://anmx.github.io/woerds-docs/spec/v2/conformance/cases.json) lists small packs, each with the result the app's validator gives
@@ -282,6 +315,7 @@ The cases are kept in step with the app by a test in the app's repository, so th
   and no files other than the allowed ones (no `.DS_Store`).
 - Ids of existing items never change on save, and new ids never repeat old ones.
 - Every save meant for sharing raises the version.
+- The saved `formatVersion` is 2 exactly when a speaker has a `voice`, and 1 otherwise.
 - Strings are NFC, trimmed, at most 1,000 UTF-16 units, without control characters other than tab and line feed.
 - Pictures are at most 1 MiB and 2,048 pixels, still, without metadata, and described.
 - A pack exported from your tool imports in the app: open the language packs (the box icon in the library, or

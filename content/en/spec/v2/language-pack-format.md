@@ -5,7 +5,7 @@ manifest `pack.json`, the content blocks, the rules a valid pack follows and the
 for download. It is written for developers of tools that create, convert or edit packs outside the app, for example
 web, macOS or Windows editors.
 
-Specification revision 2.0 of 2026-12-16, for format version 2. It describes the behaviour of wörds 3.4.0. The text
+Specification revision 2.0.1 of 2026-12-16, for format version 2. It describes the behaviour of wörds 3.4.0. The text
 is licensed under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/); the schemas, templates and conformance
 cases are [CC0](https://creativecommons.org/publicdomain/zero/1.0/).
 
@@ -981,3 +981,4 @@ Each template folder has a built archive next to it, such as `templates/minimal-
 | 1.0.1 | 2026-12-01 | No change to the format. The issue-code catalogue lists the codes of pack links (wörds 3.1.0), and the implementer's guide describes sharing a pack by link. |
 | 1.1 | 2026-12-13 | New content type `dialogues` (section 11) for wörds 3.3.0, with its issue codes and conformance cases; older readers skip it. A pack needs a block that makes cards. Sections 11 to 17 are now 12 to 18. |
 | 2.0 | 2026-12-16 | Format version 2 for wörds 3.4.0: dialogue speakers can have a `voice` (`female` or `male`, `dialogues.invalid-voice`). Readers read versions 1 and 2; writers use version 2 only for packs with `voice`. The conformance cases test a version 3 pack for `format.unsupported-version`. |
+| 2.0.1 | 2026-12-16 | No change to the format. The implementer's guide describes how an editor moves from version 1 to version 2. |
