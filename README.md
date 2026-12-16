@@ -1,8 +1,8 @@
 # wörds
 
-wörds is a flashcard app for learning languages: vocabulary and verb forms, with spaced repetition, offline.
+wörds is a flashcard app for learning languages: vocabulary, verb forms, numbers and short dialogues, with spaced repetition, offline.
 
-wörds ist eine Lernkarten-App zum Sprachenlernen: Vokabeln und Verbformen, mit verteilter Wiederholung, offline.
+wörds ist eine Lernkarten-App zum Sprachenlernen: Vokabeln, Verbformen, Zahlen und kurze Gespräche, mit verteilter Wiederholung, offline.
 
 The documentation is published at <https://anmx.github.io/woerds-docs/>.
 
@@ -52,6 +52,7 @@ the git history.
 ## Language pack specification
 
 The pages of the specification (English only) are in `content/en/spec/`. `spec/` holds its schemas, templates and
-conformance cases, which are served at their addresses under `spec/v1/`. It is versioned by the pack format (`v1`), not
-by the app. The template archives, the conformance archives and the template index are built by
+conformance cases, which are served at their addresses under `spec/v2/` and `spec/v1/`. It is versioned by the pack
+format, not by the app: `v2` is the current format (wörds 3.4.0 and later), `v1` stays frozen for older packs and
+apps. The template archives, the conformance archives and the template index are built by
 `python3 tools/spec/build-spec.py` (CI runs it with `--check`).

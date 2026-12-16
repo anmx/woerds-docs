@@ -854,6 +854,8 @@ rückgängig machen.
 - **Online-Spracherkennung** erscheint nur, wenn du sie zum Sprechen erlaubt hast, mit dem Dienst und
   **Zurücknehmen**.
 
+![Einstellungen: Aussprache mit den Stimmen für Gespräche](../../images/de/74-settings-pronunciation.png)
+
 ### Kindermodus
 
 - **Kindermodus** schaltet das verspielte Aussehen, den Jubel und die Coins ein oder aus; siehe

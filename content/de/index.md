@@ -1,6 +1,6 @@
 # wörds
 
-wörds ist eine Lernkarten-App zum Sprachenlernen: Vokabeln und Verbformen, mit verteilter Wiederholung, offline.
+wörds ist eine Lernkarten-App zum Sprachenlernen: Vokabeln, Verbformen, Zahlen und kurze Gespräche, mit verteilter Wiederholung, offline.
 
 - [Benutzerhandbuch](/de/user-guide): die App benutzen
 - [Datenschutzerklärung](/de/privacy-policy)

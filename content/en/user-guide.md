@@ -802,6 +802,8 @@ of practising articles and numbers. Installed packs and kid mode coins stay. wö
 - **Online speech recognition** appears only once you allowed it for speaking your answers, with the service and
   **Take back**.
 
+![Settings: pronunciation with the voices for dialogues](../../images/en/74-settings-pronunciation.png)
+
 ### Kid mode
 
 - **Kid mode** turns the playful look, the cheers and the coins on or off; see [Kid mode and coins](#kid-mode-and-coins).

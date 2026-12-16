@@ -1,6 +1,6 @@
 # wörds
 
-wörds is a flashcard app for learning languages: vocabulary and verb forms, with spaced repetition, offline.
+wörds is a flashcard app for learning languages: vocabulary, verb forms, numbers and short dialogues, with spaced repetition, offline.
 
 - [User guide](/en/user-guide): using the app
 - [Privacy policy](/en/privacy-policy)
