@@ -1,11 +1,12 @@
 #!/usr/bin/env python3
 """Builds the archives and the repository index of the language pack specification, and checks them.
 
-The pack directories under spec/v1/templates/ and spec/v1/conformance/ are the sources. This tool writes:
+Every format version has a folder spec/v<n>/ (see VERSIONS); its pack directories under templates/ and conformance/ are
+the sources. For each version this tool writes:
 
-- spec/v1/templates/<name>.linguapack for every template directory, and spec/v1/templates/lingua-index.json, the
+- spec/v<n>/templates/<name>.linguapack for every template directory, and spec/v<n>/templates/lingua-index.json, the
   repository index that lists them (with the SHA-256 and size of each archive).
-- spec/v1/conformance/invalid/archive-*.linguapack, archives that break the rules of the zip container itself. They
+- spec/v<n>/conformance/invalid/archive-*.linguapack, archives that break the rules of the zip container itself. They
   cannot be kept as directories, so they are generated here.
 
 Archives are written the way the app exports packs: entries in path order, all dated 1980-01-01 00:00, JSON deflated
@@ -13,7 +14,7 @@ and every other file stored. The deflated bytes depend on the zlib version, so a
 entries differ from its directory; an unchanged archive keeps its bytes and its checksum in the index.
 
 --check (run by CI) also makes sure that every JSON file parses (except the deliberately broken ones in conformance),
-that spec/v1/conformance/cases.json lists every case exactly once and only cases that exist, and that the schema copy
+that spec/v<n>/conformance/cases.json lists every case exactly once and only cases that exist, and that the schema copy
 is valid JSON. Whether the cases give the codes they promise is checked against the app's validator in the app
 repository (SpecDriftTest), which reads this repository.
 
@@ -31,11 +32,18 @@ import warnings
 import zipfile
 
 ROOT = os.path.dirname(os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
-SPEC = os.path.join(ROOT, "spec", "v1")
-TEMPLATES = os.path.join(SPEC, "templates")
-CONFORMANCE = os.path.join(SPEC, "conformance")
-CASES = os.path.join(CONFORMANCE, "cases.json")
-INDEX = os.path.join(TEMPLATES, "lingua-index.json")
+# Version 1 stays as it was published; version 2 is the current one.
+VERSIONS = ("v1", "v2")
+
+
+def use(version):
+    """Points the functions below at the folder of one format version."""
+    global SPEC, TEMPLATES, CONFORMANCE, CASES, INDEX
+    SPEC = os.path.join(ROOT, "spec", version)
+    TEMPLATES = os.path.join(SPEC, "templates")
+    CONFORMANCE = os.path.join(SPEC, "conformance")
+    CASES = os.path.join(CONFORMANCE, "cases.json")
+    INDEX = os.path.join(TEMPLATES, "lingua-index.json")
 
 ZIP_DATE = (1980, 1, 1, 0, 0, 0)
 DEFLATED_EXTENSIONS = {"json"}
@@ -213,7 +221,7 @@ def check_json():
     """Every JSON file parses, except the content of invalid conformance cases (some are broken on purpose)."""
     problems = []
     skip = os.path.join(CONFORMANCE, "invalid") + os.sep
-    for base, _, names in os.walk(os.path.join(ROOT, "spec")):
+    for base, _, names in os.walk(SPEC):
         for name in names:
             path = os.path.join(base, name)
             if not name.endswith(".json") or path.startswith(skip):
@@ -229,6 +237,21 @@ def check_json():
 def main():
     check = "--check" in sys.argv[1:]
     stale = []
+    problems = []
+    for version in VERSIONS:
+        use(version)
+        problems += build(check, stale)
+    for problem in problems:
+        print(problem, file=sys.stderr)
+    if check and stale:
+        print("Out of date: " + ", ".join(stale) + "\nRun: python3 tools/spec/build-spec.py", file=sys.stderr)
+    if problems or (check and stale):
+        sys.exit(1)
+    print("Up to date" if check else "Written: " + (", ".join(stale) or "nothing changed"))
+
+
+def build(check, stale):
+    """Writes (or with check only compares) the archives and the index of the current version; returns its problems."""
     archives = template_archives()
     for path, data in {**archives, **conformance_archives()}.items():
         current = open(path, "rb").read() if os.path.exists(path) else None
@@ -246,14 +269,7 @@ def main():
         if not check:
             with open(INDEX, "w", encoding="utf-8") as f:
                 f.write(content)
-    problems = check_json() + check_cases()
-    for problem in problems:
-        print(problem, file=sys.stderr)
-    if check and stale:
-        print("Out of date: " + ", ".join(stale) + "\nRun: python3 tools/spec/build-spec.py", file=sys.stderr)
-    if problems or (check and stale):
-        sys.exit(1)
-    print("Up to date" if check else "Written: " + (", ".join(stale) or "nothing changed"))
+    return check_json() + check_cases()
 
 
 if __name__ == "__main__":

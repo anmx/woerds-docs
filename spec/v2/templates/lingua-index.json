@@ -1,0 +1,79 @@
+{
+    "indexVersion": 1,
+    "packs": [
+        {
+            "id": "org.example.de-it.home",
+            "path": "vocabulary-lections-media.linguapack",
+            "version": "1.2.0",
+            "formatVersion": 1,
+            "sha256": "620709ff80a01d63bde5e7f607cbad88d32e1bb491a85564669ab5d2eae33275",
+            "sourceLanguage": "de",
+            "targetLanguage": "it",
+            "contentTypes": [
+                "vocabulary"
+            ],
+            "title": "Italienisch: Zu Hause",
+            "sizeBytes": 2362,
+            "description": "Wörter rund ums Haus, mit Bildern, Beispielsätzen und Pluralformen."
+        },
+        {
+            "id": "org.example.en-es.minimal",
+            "path": "minimal-vocabulary.linguapack",
+            "version": "1.0.0",
+            "formatVersion": 1,
+            "sha256": "b8bfce675af7bc9d1b6f20f2f3346b823deb4b3ddbf44667b36829a2f4b19994",
+            "sourceLanguage": "en",
+            "targetLanguage": "es",
+            "contentTypes": [
+                "vocabulary"
+            ],
+            "title": "Spanish: first words",
+            "sizeBytes": 452
+        },
+        {
+            "id": "org.example.en-fr.basics",
+            "path": "mixed-with-includes.linguapack",
+            "version": "2.0.1",
+            "formatVersion": 1,
+            "sha256": "6232c1107f304e3931eb137e1dbd9e47913257c06330ca6ce983e4d074d4b0e0",
+            "sourceLanguage": "en",
+            "targetLanguage": "fr",
+            "contentTypes": [
+                "conjugation",
+                "vocabulary"
+            ],
+            "title": "French basics: words and verbs",
+            "sizeBytes": 2178,
+            "description": "A vocabulary block and a conjugation block, each in its own file."
+        },
+        {
+            "id": "org.example.en-it.verbs",
+            "path": "conjugation.linguapack",
+            "version": "1.0.0",
+            "formatVersion": 1,
+            "sha256": "6b7609d6f5d07a7242b12855810d5a2e69f3879fe51db18991e79b95a6578674",
+            "sourceLanguage": "en",
+            "targetLanguage": "it",
+            "contentTypes": [
+                "conjugation"
+            ],
+            "title": "Italian verbs: present and perfect",
+            "sizeBytes": 959
+        },
+        {
+            "id": "user.k7m2q4xa3bnd5fpe",
+            "path": "user-pack.linguapack",
+            "version": "1.0.7",
+            "formatVersion": 1,
+            "sha256": "bf3be8873330faafb69dc7ab5c2a4e4874dfcab045619a0f763e12af9332542e",
+            "sourceLanguage": "de",
+            "targetLanguage": "it",
+            "contentTypes": [
+                "vocabulary"
+            ],
+            "title": "Mein Italienischheft",
+            "sizeBytes": 1182,
+            "description": "Wörter aus dem Kurs, Kapitel 1 und 2"
+        }
+    ]
+}

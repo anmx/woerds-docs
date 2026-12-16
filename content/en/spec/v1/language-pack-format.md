@@ -9,6 +9,9 @@ Specification revision 1.1 of 2026-12-13, for format version 1. It describes the
 is licensed under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/); the schemas, templates and conformance
 cases are [CC0](https://creativecommons.org/publicdomain/zero/1.0/).
 
+> Format version 2 (wörds 3.4.0) extends this version with the `voice` of dialogue speakers; see the
+> [version 2 specification](/en/spec/v2/language-pack-format). This page stays as it is for version 1 packs.
+
 ## Contents
 
 - [1. Introduction](#1-introduction)

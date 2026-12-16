@@ -1,0 +1,92 @@
+{
+  "formatVersion": 2,
+  "id": "org.example.conformance",
+  "version": "1.0.0",
+  "title": "Conformance case",
+  "license": "CC0-1.0",
+  "sourceLanguage": "de",
+  "targetLanguage": "it",
+  "sections": [
+    {
+      "id": "s1",
+      "title": "Lektion 1"
+    }
+  ],
+  "content": [
+    {
+      "type": "vocabulary",
+      "entries": [
+        {
+          "id": "casa",
+          "term": "la casa",
+          "translation": "das Haus",
+          "sectionIds": [
+            "s1"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "dialogues",
+      "dialogues": [
+        {
+          "id": "d1",
+          "sectionId": "s1",
+          "title": "Zu Hause",
+          "speakers": [
+            {
+              "id": "anna",
+              "name": "Anna",
+              "voice": "child"
+            },
+            {
+              "id": "luca",
+              "name": "Luca"
+            }
+          ],
+          "lines": [
+            {
+              "speaker": "anna",
+              "target": "Dov’è la casa?",
+              "source": "Wo ist das Haus?"
+            },
+            {
+              "speaker": "luca",
+              "target": "La casa è qui.",
+              "source": "Das Haus ist hier.",
+              "gaps": [
+                "casa"
+              ],
+              "accepted": [
+                "Qui è la casa."
+              ]
+            }
+          ],
+          "helperWords": [
+            {
+              "term": "qui",
+              "translation": "hier"
+            }
+          ],
+          "questions": [
+            {
+              "prompt": "Wo ist das Haus?",
+              "options": [
+                "Hier",
+                "Dort"
+              ],
+              "answer": 0
+            }
+          ]
+        }
+      ],
+      "knownWords": [
+        {
+          "term": "la casa",
+          "translation": "das Haus",
+          "packId": "org.example.words"
+        }
+      ]
+    }
+  ]
+}

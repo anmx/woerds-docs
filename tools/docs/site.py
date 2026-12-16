@@ -38,6 +38,7 @@ REDIRECTS = {
 }
 
 SPEC_FILES = ["schema", "templates", "conformance"]
+SPEC_VERSIONS = ["v1", "v2"]
 
 ROOT_PAGE = """<!doctype html>
 <html lang="en">
@@ -117,8 +118,9 @@ def postbuild(out: Path = OUT) -> None:
         path = out / address
         path.parent.mkdir(parents=True, exist_ok=True)
         path.write_text(redirect_page(target), encoding="utf-8")
-    for folder in SPEC_FILES:
-        shutil.copytree(ROOT / "spec/v1" / folder, out / "spec/v1" / folder, dirs_exist_ok=True)
+    for version in SPEC_VERSIONS:
+        for folder in SPEC_FILES:
+            shutil.copytree(ROOT / "spec" / version / folder, out / "spec" / version / folder, dirs_exist_ok=True)
     folder_pages(out)
 
 

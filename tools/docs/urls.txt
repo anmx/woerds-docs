@@ -17,3 +17,9 @@ spec/v1/conformance/cases.json
 spec/v1/templates/lingua-index.json
 spec/v1/templates/minimal-vocabulary.linguapack
 spec/v1/templates/user-pack.linguapack
+en/spec/v2/language-pack-format.html
+en/spec/v2/issue-codes.html
+en/spec/v2/implementers-guide.html
+spec/v2/schema/pack.schema.json
+spec/v2/conformance/cases.json
+spec/v2/templates/lingua-index.json
