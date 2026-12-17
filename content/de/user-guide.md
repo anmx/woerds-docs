@@ -8,7 +8,7 @@ wörds funktioniert offline, braucht kein Konto und zeigt keine Werbung. Mitgeli
 Deutschsprachige (Verben A1 und 120 Wörter des Alltags); weitere Sprachpakete lassen sich aus einer Datei oder von
 GitHub hinzufügen, und du kannst eigene erstellen, auch aus Fotos einer Wortliste.
 
-Dieses Handbuch beschreibt wörds 3.4.0. Die Bildschirmfotos zeigen das Farbschema Ozean, mit dem wörds nach der
+Dieses Handbuch beschreibt wörds 3.5.0. Die Bildschirmfotos zeigen das Farbschema Ozean, mit dem wörds nach der
 Installation startet; deine App kann andere Farben haben.
 
 ## Erste Schritte
@@ -261,7 +261,8 @@ Ein Gespräch hat drei Stufen:
 
 - **Hören**: **Abspielen** liest das Gespräch Zeile für Zeile vor. Gibt das Paket an, wer Frau und wer Mann ist (wie
   das mitgelieferte Italienisch-Paket), nimmt wörds eine Frauen- und eine Männerstimme; hat dein Gerät keine passende,
-  spricht die Frau etwas höher und der Mann etwas tiefer. Sonst spricht die zweite Person etwas tiefer.
+  spricht die Frau etwas höher und der Mann etwas tiefer. Welche Stimmen das sind, wählst du unter Einstellungen ›
+  [Aussprache](#aussprache) › Stimmen. Sonst spricht die zweite Person etwas tiefer.
   **Übersetzung** blendet die deutschen Zeilen ein. Danach fragt **Verstanden?** ein, zwei Dinge zum Inhalt. Ohne
   Stimme für die Sprache heißt die Stufe **Lesen**, und du tippst auf **Fertig gelesen**.
 - **Lücken**: Einige Formen der Lektion fehlen. Beim ersten Mal wählst du aus drei Formen, **Hinweis** zeigt Verb und
@@ -385,7 +386,7 @@ Außerdem auf dem Kartenbildschirm:
 - **Oben** stehen die Lektion und die wievielte Karte der ganzen Sitzung gerade dran ist, zum Beispiel *Karte 12 von
   47*. Eine lange Lektion wird in Runden zu 20 Karten abgefragt; oben steht trotzdem nur ihr Name. Der Balken darunter zeigt, wie viele du schon bewertet hast.
 - Der **Lautsprecher** spielt die Aussprache mit der Sprachausgabe deines Geräts ab, mit der Stimme, die du unter
-  Einstellungen › Aussprache oder in Android für die Sprache gewählt hast. Fehlt die Stimme für die Sprache, bietet wörds an, sie zu installieren.
+  Einstellungen › Aussprache › Stimmen oder in Android für die Sprache gewählt hast. Fehlt die Stimme für die Sprache, bietet wörds an, sie zu installieren.
 - **Rückgängig** (der Pfeil oben rechts) nimmt die letzte Antwort zurück. Nach jeder Bewertung pulsiert er kurz,
   damit du ihn findest; mit TalkBack hörst du die Bewertung und den Hinweis darauf.
 - Die **Pfeile** an den Seiten der Karte führen zu früheren Karten und wieder vor; siehe
@@ -842,19 +843,26 @@ rückgängig machen.
 - **Automatisch abspielen** spricht die Antwort, sobald eine Karte umgedreht wird.
 - **Lernsprache beim Anzeigen abspielen** spricht die Lernsprache, sobald eine Karte sie auf der Vorderseite zeigt.
 - **Sprechtempo** macht die Stimme langsamer oder schneller.
-- **Stimme · Italienisch** (eine Zeile je Sprache deines Sprachpaars) öffnet die Stimmen der Sprachausgabe. Jede Zeile
-  hat eine Hörprobe (▶); tippst du eine Stimme an, gilt sie ab dem nächsten Wort und spielt den Beispielsatz.
-  **Wie in Android eingestellt** nimmt wieder die Stimme aus den Android-Einstellungen. Stimmen mit **online** klingen
-  oft natürlicher, schicken den vorgelesenen Text aber an den Dienst der Sprachausgabe; vor der ersten fragt wörds
-  einmal nach. Im Kindermodus gibt es keine Online-Stimmen.
-- **Frauenstimme in Gesprächen · Italienisch** und **Männerstimme in Gesprächen · Italienisch** erscheinen, wenn
-  Gespräche angezeigt werden. Sie wählen die Stimmen, mit denen [Gespräche](#gespräche-üben) vorgelesen werden, mit
-  derselben Liste und Hörprobe. **Automatisch** nimmt eine passende Stimme deines Geräts, wenn wörds eine kennt (in
-  Klammern steht, welche), sonst die Stimme der Sprache, etwas höher oder tiefer.
+- **Stimmen** öffnet die Stimmen aller Sprachen deiner Pakete, siehe unten.
 - **Online-Spracherkennung** erscheint nur, wenn du sie zum Sprechen erlaubt hast, mit dem Dienst und
   **Zurücknehmen**.
 
-![Einstellungen: Aussprache mit den Stimmen für Gespräche](../../images/de/74-settings-pronunciation.png)
+**Stimmen** zeigt jede Sprache deiner installierten Pakete, Lern- und Ausgangssprachen, egal welches Sprachpaar gerade
+aktiv ist: die Sprachen des aktiven Paars oben, die übrigen alphabetisch. Lernst du Italienisch und Spanisch, wählst du
+hier beide Stimmen, ohne das Paar zu wechseln. Jede Wahl gilt für alle Pakete der Sprache, in jedem Sprachpaar.
+Ausgeblendete Pakete zählen nicht; ihre Wahl bleibt gespeichert und gilt wieder, wenn du das Paket zurückholst.
+
+- **Stimme** öffnet die Stimmen der Sprachausgabe für die Sprache. Jede Zeile hat eine Hörprobe (▶); tippst du eine
+  Stimme an, gilt sie ab dem nächsten Wort und spielt den Beispielsatz. **Wie in Android eingestellt** nimmt wieder die
+  Stimme aus den Android-Einstellungen. Stimmen mit **online** klingen oft natürlicher, schicken den vorgelesenen Text
+  aber an den Dienst der Sprachausgabe; vor der ersten fragt wörds einmal nach. Im Kindermodus gibt es keine
+  Online-Stimmen.
+- **Frauenstimme in Gesprächen** und **Männerstimme in Gesprächen** gibt es für jede Sprache, die ein Paket lehrt, auch
+  wenn Gespräche gerade nicht angezeigt werden. Sie wählen die Stimmen, mit denen [Gespräche](#gespräche-üben)
+  vorgelesen werden, mit derselben Liste und Hörprobe. **Automatisch** nimmt eine passende Stimme deines Geräts, wenn
+  wörds eine kennt (in der Liste steht in Klammern, welche), sonst die Stimme der Sprache, etwas höher oder tiefer.
+
+![Einstellungen: Aussprache](../../images/de/74-settings-pronunciation.png) ![Einstellungen: die Stimmen aller Sprachen](../../images/de/75-settings-voices.png)
 
 ### Kindermodus
 
@@ -926,8 +934,8 @@ wie vorher.
 Meldung auf der Karte auf **Installieren** oder füge die Stimme in den Sprachausgabe-Einstellungen deines Geräts
 hinzu.
 
-**Die Aussprache klingt anders als erwartet.** Wähle in Einstellungen › Aussprache unter **Stimme · …** eine andere
-Stimme und hör sie dir vorher an. Ohne eigene Wahl spricht wörds mit der Stimme, die in den Sprachausgabe-Einstellungen
+**Die Aussprache klingt anders als erwartet.** Wähle in Einstellungen › Aussprache › Stimmen bei der Sprache unter
+**Stimme** eine andere Stimme und hör sie dir vorher an. Ohne eigene Wahl spricht wörds mit der Stimme, die in den Sprachausgabe-Einstellungen
 deines Geräts für die Sprache gewählt ist (meist unter Einstellungen → Bedienungshilfen → Text-in-Sprache, bei der
 Engine auf das Zahnrad, dann **Stimmdaten installieren** und die Sprache). Wähle dort eine andere Stimme; wörds nutzt
 sie ab dem nächsten Wort.

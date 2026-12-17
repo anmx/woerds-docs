@@ -8,7 +8,7 @@ wörds works offline, needs no account and shows no ads. It comes with Italian f
 120 everyday words); more language packs can be added from a file or from GitHub, and you can make your own,
 also from photos of a word list.
 
-This guide describes wörds 3.4.0. The screenshots show the Ocean color scheme, which wörds starts with after
+This guide describes wörds 3.5.0. The screenshots show the Ocean color scheme, which wörds starts with after
 installing; your app may use other colors.
 
 ## Getting started
@@ -244,7 +244,8 @@ A dialogue has three stages:
 
 - **Listen**: **Play** reads the dialogue line by line. If the pack says who is a woman and who is a man (as the
   built-in Italian pack does), wörds uses a female and a male voice; if your device has no such voice, the woman speaks
-  a little higher and the man a little lower. Otherwise the second person speaks a little lower. **Translation** shows
+  a little higher and the man a little lower. You pick these voices in Settings › [Pronunciation](#pronunciation) ›
+  Voices. Otherwise the second person speaks a little lower. **Translation** shows
   the lines in your language. Afterwards, **Did you get it?** asks one or two things about it. Without a voice
   for the language, the stage is called **Read**, and you tap **Done reading**.
 - **Gaps**: some forms of the lesson are missing. The first time, you pick one of three forms; **Hint** shows verb and
@@ -362,7 +363,7 @@ More on the card screen:
   lesson is asked in rounds of 20 cards; the top still shows only its name. The bar
   below it shows how many you have graded.
 - The **speaker** plays the pronunciation with your device's text-to-speech voice, the one you picked for the
-  language in Settings › Pronunciation or in Android. If the voice for the language is missing, wörds offers to install it.
+  language in Settings › Pronunciation › Voices or in Android. If the voice for the language is missing, wörds offers to install it.
 - **Undo** (the arrow at the top right) takes back the last answer. It pulses briefly after each grade so you find
   it; with TalkBack you hear the grade and a hint to it.
 - The **arrows** at the card's sides go back to earlier cards and forward again; see
@@ -791,18 +792,25 @@ of practising articles and numbers. Installed packs and kid mode coins stay. wö
 - **Play automatically** speaks the answer when a card is flipped.
 - **Play the learned language when shown** speaks it as soon as a card appears with it on the front.
 - **Speech rate** makes the voice slower or faster.
-- **Voice · Italian** (one row per language of your pair) opens the voices of the speech output. Every row has a sample
-  (▶); tap a voice to use it from the next word on, and it plays the sample sentence. **As set in Android** goes back to
-  the voice of the Android settings. Voices marked **online** often sound more natural but send the text read aloud to
-  the speech output's service; wörds asks once before the first one. Kid mode offers no online voices.
-- **Female voice in dialogues · Italian** and **Male voice in dialogues · Italian** appear while dialogues are shown.
-  They pick the voices that read [dialogues](#practising-dialogues) aloud, with the same list and samples.
-  **Automatic** uses a fitting voice of your device when wörds knows one (the brackets name it), otherwise the
-  language's voice, a little higher or lower.
+- **Voices** opens the voices of every language of your packs, see below.
 - **Online speech recognition** appears only once you allowed it for speaking your answers, with the service and
   **Take back**.
 
-![Settings: pronunciation with the voices for dialogues](../../images/en/74-settings-pronunciation.png)
+**Voices** shows every language of your installed packs, learned and known languages, whichever language pair is
+active: the active pair's languages at the top, the others in alphabetical order. If you learn Italian and Spanish,
+you pick both voices here without switching the pair. Each choice applies to every pack in that language, in every
+language pair. Hidden packs do not count; their choices stay stored and apply again when you bring the pack back.
+
+- **Voice** opens the voices of the speech output for the language. Every row has a sample (▶); tap a voice to use it
+  from the next word on, and it plays the sample sentence. **As set in Android** goes back to the voice of the Android
+  settings. Voices marked **online** often sound more natural but send the text read aloud to the speech output's
+  service; wörds asks once before the first one. Kid mode offers no online voices.
+- **Female voice in dialogues** and **Male voice in dialogues** are there for every language a pack teaches, also
+  while dialogues are not shown. They pick the voices that read [dialogues](#practising-dialogues) aloud, with the same
+  list and samples. **Automatic** uses a fitting voice of your device when wörds knows one (the list names it in
+  brackets), otherwise the language's voice, a little higher or lower.
+
+![Settings: pronunciation](../../images/en/74-settings-pronunciation.png) ![Settings: the voices of every language](../../images/en/75-settings-voices.png)
 
 ### Kid mode
 
@@ -869,8 +877,8 @@ no longer each direction of a card. An update halved your limit once, so a day b
 **A card has no sound.** Your device lacks the text-to-speech voice for the language. Tap **Install** in the message
 on the card, or add the voice in your device's speech settings.
 
-**The pronunciation sounds different than expected.** Pick another voice under **Voice · …** in Settings ›
-Pronunciation and listen to it first. Without a choice of your own, wörds speaks with the voice chosen for the language
+**The pronunciation sounds different than expected.** Pick another voice under **Voice** for the language in
+Settings › Pronunciation › Voices and listen to it first. Without a choice of your own, wörds speaks with the voice chosen for the language
 in your device's text-to-speech settings (usually Settings → Accessibility → Text-to-speech, the gear next to the engine,
 then **Install voice data** and the language). Choose another voice there; wörds uses it from the next word on.
 
