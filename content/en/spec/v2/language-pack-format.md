@@ -5,7 +5,7 @@ manifest `pack.json`, the content blocks, the rules a valid pack follows and the
 for download. It is written for developers of tools that create, convert or edit packs outside the app, for example
 web, macOS or Windows editors.
 
-Specification revision 2.0.1 of 2026-12-16, for format version 2. It describes the behaviour of wörds 3.4.0. The text
+Specification revision 2.0.2 of 2026-12-17, for format version 2. It describes the behaviour of wörds 3.4.1. The text
 is licensed under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/); the schemas, templates and conformance
 cases are [CC0](https://creativecommons.org/publicdomain/zero/1.0/).
 
@@ -258,9 +258,13 @@ Every string in every JSON file, including ids and paths, follows these rules:
   `format.unsupported-version` for a higher value and `format.invalid-version` for a value below 1.
 - Version 2 adds one field, `voice` of dialogue speakers (section 11). A pack that does not use it SHOULD be written
   as version `1`, so that apps older than wörds 3.4.0 still open it. A pack that uses it MUST be written as version
-  `2`; in a version 1 pack the field is unknown and readers report `syntax.schema`, as readers of version 1 do.
+  `2`. In a version 1 pack the field is unknown, also with the value `null`, and readers report `syntax.schema`
+  once per speaker, at the field: for example `pack.json:$.content[1].dialogues[0].speakers[0].voice`, or
+  `content/dialogues.json:$.dialogues[0].speakers[0].voice` in an included file. This error is found with the content
+  (stage 5 in section 15), so the block is still decoded and checked, and so are the other blocks. Readers that know
+  only version 1 report the unknown field at the block and skip it.
 - `minAppFormatVersion` is reserved for later format versions. Writers SHOULD leave it out; a value above 2 makes
-  readers report `format.app-too-old`.
+  readers report `format.app-too-old`. Readers treat a value of 1 or 2 like a missing field.
 
 ### Id
 
@@ -615,7 +619,8 @@ Rules:
 - A dialogue MUST have exactly two speakers (`dialogues.speaker-count`) with different ids
   (`dialogues.duplicate-speaker`), and every line MUST name one of them (`dialogues.unknown-speaker`).
 - A speaker's `voice` MUST be `female` or `male` (`dialogues.invalid-voice`), and only a version 2 pack may have it
-  (section 6).
+  (section 6). `"voice": null` means no voice, like a missing field; writers leave the field out instead. In a
+  version 1 pack it is an error even as `null`.
 - A dialogue MUST have 2 to 12 lines (`dialogues.line-count`). `target`, `source` and each accepted wording MUST be at
   most 200 characters, counted in Unicode code points (`dialogues.line-too-long`).
 - Each gap MUST be a whole word of `target`, written as there, and gaps MUST follow the order of the line: the reader
@@ -845,6 +850,8 @@ also check what it cannot express:
 - references: `parentId`, `sectionIds`, `sectionId`, `tenseId`, `personId`, a line's `speaker`, and cycles of sections;
 - counts and positions in dialogues: two speakers, 2 to 12 lines, 2 to 4 options, the `answer` index, the gaps;
 - different source and target languages, and the speech locale's language;
+- that a speaker's `voice` appears only in a version 2 pack, also as `null` (section 6): an included block does not
+  know the pack's version;
 - NFC normalization, the string length after it (JSON Schema counts code points, not UTF-16 units), control
   characters and blank values;
 - every file rule: allowed files, sizes, paths, signatures, picture headers;
@@ -982,3 +989,4 @@ Each template folder has a built archive next to it, such as `templates/minimal-
 | 1.1 | 2026-12-13 | New content type `dialogues` (section 11) for wörds 3.3.0, with its issue codes and conformance cases; older readers skip it. A pack needs a block that makes cards. Sections 11 to 17 are now 12 to 18. |
 | 2.0 | 2026-12-16 | Format version 2 for wörds 3.4.0: dialogue speakers can have a `voice` (`female` or `male`, `dialogues.invalid-voice`). Readers read versions 1 and 2; writers use version 2 only for packs with `voice`. The conformance cases test a version 3 pack for `format.unsupported-version`. |
 | 2.0.1 | 2026-12-16 | No change to the format. The implementer's guide describes how an editor moves from version 1 to version 2. |
+| 2.0.2 | 2026-12-17 | No change to valid packs written as the specification says. The schema lists the allowed values of `voice`. `"voice": null` means no voice, and in a version 1 pack it is `syntax.schema` like any `voice` (wörds 3.4.1; 3.4.0 accepted it). Where and when a `voice` in a version 1 pack is reported, also in included files, and `minAppFormatVersion` in opened packs. New conformance cases for these. |

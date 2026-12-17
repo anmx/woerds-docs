@@ -69,7 +69,7 @@ Reading `pack.json` and included files.
 | Code | Severity | Meaning and fix |
 | --- | --- | --- |
 | `syntax.invalid-json` | Error | Not valid JSON: a byte order mark, a comment, a trailing comma, single quotes, or broken text. |
-| `syntax.schema` | Error | The JSON does not have the expected structure: an unknown field (also a field of version 2, such as a speaker's `voice`, in a version 1 pack), a missing required field, a value of the wrong type, or an included file that holds something other than one object. Compare with the schema. |
+| `syntax.schema` | Error | The JSON does not have the expected structure: an unknown field (also a field of version 2, such as a speaker's `voice`, in a version 1 pack, even as `null` and in an included file), a missing required field, a value of the wrong type, or an included file that holds something other than one object. Compare with the schema. |
 | `syntax.string-too-long` | Error | A string is longer than 1,000 characters after NFC normalization. |
 | `syntax.control-character` | Error | A string contains a control character other than line feed or tab, such as a carriage return. |
 

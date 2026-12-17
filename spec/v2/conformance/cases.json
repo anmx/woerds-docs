@@ -55,6 +55,14 @@
       "description": "A version 2 pack whose dialogue speakers have a female and a male voice."
     },
     {
+      "path": "valid/dialogues-voice-null",
+      "stage": "read",
+      "valid": true,
+      "errors": [],
+      "warnings": [],
+      "description": "A version 2 pack with a speaker whose voice is null, which means no voice."
+    },
+    {
       "path": "valid/include-with-schema-key",
       "stage": "read",
       "valid": true,
@@ -548,6 +556,27 @@
       ],
       "warnings": [],
       "description": "A speaker's voice in a version 1 pack, where the field is unknown."
+    },
+    {
+      "path": "invalid/dialogues-voice-in-format-1-include",
+      "stage": "read",
+      "valid": false,
+      "errors": [
+        "syntax.schema",
+        "syntax.schema"
+      ],
+      "warnings": [],
+      "description": "Speakers with a voice in an included file of a version 1 pack: one issue per speaker, at the field."
+    },
+    {
+      "path": "invalid/dialogues-voice-null-in-format-1",
+      "stage": "read",
+      "valid": false,
+      "errors": [
+        "syntax.schema"
+      ],
+      "warnings": [],
+      "description": "A speaker's voice is null in a version 1 pack, where the field is unknown even without a value."
     },
     {
       "path": "invalid/files-audio-wrong-kind",

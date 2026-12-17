@@ -131,7 +131,7 @@ so text editors such as Visual Studio Code check packs while they are edited.
 | Item ids unique within a block and across blocks of a type | `vocabulary.duplicate-entry`, `conjugation.duplicate-verb`, `conjugation.duplicate-id`, `dialogues.duplicate-dialogue`, `dialogues.duplicate-speaker`, `content.duplicate-item` |
 | References to sections, tenses, persons and speakers exist | `vocabulary.unknown-section`, `conjugation.unknown-section`, `conjugation.unknown-tense`, `conjugation.unknown-person`, `dialogues.unknown-section`, `dialogues.unknown-speaker` |
 | Dialogues: two speakers, 2 to 12 lines of at most 200 code points, gaps in the line, 2 to 4 options with a valid answer | `dialogues.speaker-count`, `dialogues.line-count`, `dialogues.line-too-long`, `dialogues.gap-not-in-line`, `dialogues.question-options`, `dialogues.question-answer` |
-| Speaker voices are `female` or `male`, and only in version 2 packs; write version 1 when no speaker has a voice | `dialogues.invalid-voice`, `syntax.schema` |
+| Speaker voices only in version 2 packs, also as `null`; write version 1 when no speaker has a voice. The allowed values `female` and `male` are in the schema too, but readers report them with their own code | `syntax.schema`, `dialogues.invalid-voice` |
 | A block that makes cards, not only dialogues | `content.no-supported-type` |
 | One conjugation per tense, one form per person | `conjugation.duplicate-tense`, `conjugation.duplicate-form` |
 | Warnings that help authors | `vocabulary.duplicate-term`, `vocabulary.no-section`, `vocabulary.no-image-description`, `vocabulary.description-without-image`, `conjugation.no-section`, `conjugation.generated-prompt`, `conjugation.incomplete-grid`, `manifest.missing-license` |
@@ -250,16 +250,19 @@ Format version 2 adds one optional field, the `voice` of dialogue speakers. An e
 these changes, and nothing else:
 
 1. **Open both versions.** Accept `formatVersion` 1 and 2 with the same model. Refuse a higher value with
-   `format.unsupported-version`, and report `syntax.schema` for a `voice` in a version 1 pack, as readers do.
+   `format.unsupported-version`, and report `syntax.schema` for a `voice` in a version 1 pack, as readers do: once
+   per speaker, at the field, also in included files and also for `null`, and go on checking the rest.
 2. **Add the field to the model.** A speaker has an optional `voice`: `female`, `male`, or not set. Not set is a value
-   of its own: keep it, do not fill in a default, and write no field for it.
+   of its own: keep it, do not fill in a default, and write no field for it, never `null`. A `null` read from a
+   version 2 pack is not set.
 3. **Let the user choose.** Offer the three choices per speaker, for example as a segmented button
    *Not set · Female · Male*. Offering only these values makes `dialogues.invalid-voice` impossible; still report it
    for packs opened from elsewhere. Do not guess the voice from a name without asking: names do not say how a person
    sounds, and a wrong guess is worse than none.
 4. **Compute the format version when saving.** Write `2` if any speaker of any `dialogues` block has a `voice`, and `1`
    otherwise. Include dialogue blocks in included files and blocks kept as raw JSON. Do not store the version as a
-   setting of the pack or copy it from the opened file: removing the last `voice` makes the pack version 1 again.
+   setting of the pack or copy it from the opened file: removing the last `voice` makes the pack version 1 again. A
+   `null` read from a file counts as not set and is not written back.
 5. **Tell the user before a pack becomes version 2.** Apps before wörds 3.4.0 refuse it with
    `format.unsupported-version`; learners who installed an earlier version keep it until they update the app. A short
    note where the first voice is chosen, and a line in the save summary, are enough.
@@ -267,9 +270,12 @@ these changes, and nothing else:
    it from the saved archive, never from the editor's state, so that an index never offers a version 2 pack as
    version 1.
 7. **Leave `minAppFormatVersion` out.** It is reserved; a value above 2 makes the app report `format.app-too-old`.
+   When an opened pack has it, keep a value of 1 or 2 or drop it; readers treat both like a missing field. Do not
+   raise it, and do not add it for version 2 packs: `formatVersion` 2 is enough.
 
-Test with the version 2 conformance cases: `valid/dialogues-voice`, `invalid/dialogues-invalid-voice` and
-`invalid/dialogues-voice-in-format-1` cover the field, and the version 1 cases are all part of version 2. A writer test
+Test with the version 2 conformance cases: `valid/dialogues-voice`, `valid/dialogues-voice-null`,
+`invalid/dialogues-invalid-voice`, `invalid/dialogues-voice-in-format-1`, `invalid/dialogues-voice-in-format-1-include`
+and `invalid/dialogues-voice-null-in-format-1` cover the field, and the version 1 cases are all part of version 2. A writer test
 that saves each version 1 template unchanged must still produce version 1.
 
 If you copy the specification into your repository, pin it to a tagged commit of

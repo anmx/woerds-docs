@@ -576,6 +576,11 @@
             {
               "type": "null"
             }
+          ],
+          "enum": [
+            "female",
+            "male",
+            null
           ]
         }
       },
