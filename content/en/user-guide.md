@@ -8,7 +8,7 @@ wörds works offline, needs no account and shows no ads. It comes with Italian f
 120 everyday words); more language packs can be added from a file or from GitHub, and you can make your own,
 also from photos of a word list.
 
-This guide describes wörds 3.5.0. The screenshots show the Ocean color scheme, which wörds starts with after
+This guide describes wörds 3.6.0. The screenshots show the Ocean color scheme, which wörds starts with after
 installing; your app may use other colors.
 
 ## Getting started
@@ -161,7 +161,7 @@ the **Answer**: **Flip**, **Type** or, when turned on, **Speak**. The sheet show
 count for your reviews.
 
 **The difficult words.** With **Difficult** chosen, **See the list of difficult words** opens them. From a word's menu
-(⋮) you can **Edit** it (a word of an installed pack is edited in a copy of the pack, which keeps your progress), or
+(⋮) you can **Edit** it (a word of an installed pack is [corrected](#correcting-a-word) in place, with your progress), or
 **Reset progress** to learn it from scratch. A word leaves the list once you remember it for three weeks. In the
 library, the editor and on the answer side of a card, these words are marked **Difficult**.
 
@@ -366,6 +366,8 @@ More on the card screen:
   language in Settings › Pronunciation › Voices or in Android. If the voice for the language is missing, wörds offers to install it.
 - **Undo** (the arrow at the top right) takes back the last answer. It pulses briefly after each grade so you find
   it; with TalkBack you hear the grade and a hint to it.
+- The **pencil** next to **Undo** corrects a mistake in a vocabulary card's word; see
+  [Correcting a word](#correcting-a-word).
 - The **arrows** at the card's sides go back to earlier cards and forward again; see
   [Looking back and correcting](#looking-back-and-correcting).
 - The tag at the top left shows the direction, for example *DE → IT*.
@@ -400,6 +402,29 @@ next. A card you have not answered yet never shows the forward arrow.
 In **kid mode** earlier cards can be looked at, but not changed. **Undo** still takes the last answer back, but it
 cannot turn *Didn't know it* into *Knew it*: once the answer has been seen, a card can only get the same or a lower
 grade again.
+
+## Correcting a word
+
+Found a mistake in a pack, a wrong translation or a typo? Tap the **pencil** (*Correct word*) at the top of a
+vocabulary card. The word opens on a page of its own with all its text: the word, the translation, hints, part of
+speech, gender, plural and the example sentence. Change what is wrong and tap **Save**; the session goes on with the
+same card, now with your text. Your progress stays.
+
+![Correcting a word](../../images/en/76-correct-word.png)
+
+- The correction is yours: it replaces the pack's text on this device and **stays when the pack is updated**. When an
+  update already has your text, or no longer has the word, wörds drops your correction by itself.
+- **More options → Restore original** brings the pack's text back.
+- You can also correct a word from the [list of difficult words](#targeted-practice) and from a
+  [card's details](#a-cards-details) (**Edit**). Words of your own packs open in the [editor](#your-own-packs).
+
+**Send your corrections to the pack's author.** A pack with corrections has **Merge N corrections into the pack** in
+its menu (⋮) under [Language packs](#language-packs). wörds makes a copy of the pack with your corrections and a
+higher version, which you choose (the next one is suggested), and opens the share menu, for example to send it to
+the author. The pack installed on your device stays as it is, with your corrections. A pack you imported from a file,
+a link or GitHub before wörds 3.6.0 needs to be imported once more first; wörds tells you.
+
+![Merging corrections into the pack](../../images/en/77-merge-corrections.png)
 
 ## Typing the answer
 
@@ -538,7 +563,7 @@ bottom opens the [sheet](#targeted-practice) with every source.
 Tap a card on a lesson's page or in the list of difficult words for its details: when it comes up next, how likely
 you still know it today, how long it stays remembered, a **forgetting curve** for the coming two months and every
 answer it got. There you can mark it **I know this – ask rarely**, **Forget answers** to learn it from scratch, or
-**Edit** it if it is one of your own words.
+**Edit** it ([correct](#correcting-a-word) a word of an installed pack).
 
 ![A card's details](../../images/en/65-card-detail.png)
 
@@ -568,7 +593,7 @@ Kid mode makes wörds more motivating for school children. It is off until you t
   nothing to trade in, and the button waits.
 
 Some parts of wörds are for parents and stay hidden in kid mode: the difficult words, GitHub sources, making and changing
-packs (the editor and photo import), deleting packs, and making or changing [study plans](#study-plans) (plans keep
+packs (the editor and photo import), correcting words, deleting packs, and making or changing [study plans](#study-plans) (plans keep
 working, and Today shows them). The [detailed statistics](#detailed-statistics) are hidden too, unless you turn on
 **Show the statistics**; then they show what your child knows already as one big number, and stars for each lesson;
 mistakes, the conjugation grid and **I know this** are left out.

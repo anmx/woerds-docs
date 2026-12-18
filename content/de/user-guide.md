@@ -8,7 +8,7 @@ wörds funktioniert offline, braucht kein Konto und zeigt keine Werbung. Mitgeli
 Deutschsprachige (Verben A1 und 120 Wörter des Alltags); weitere Sprachpakete lassen sich aus einer Datei oder von
 GitHub hinzufügen, und du kannst eigene erstellen, auch aus Fotos einer Wortliste.
 
-Dieses Handbuch beschreibt wörds 3.5.0. Die Bildschirmfotos zeigen das Farbschema Ozean, mit dem wörds nach der
+Dieses Handbuch beschreibt wörds 3.6.0. Die Bildschirmfotos zeigen das Farbschema Ozean, mit dem wörds nach der
 Installation startet; deine App kann andere Farben haben.
 
 ## Erste Schritte
@@ -173,8 +173,8 @@ lange es etwa dauert; tippe auf **Starten**. Die Wörter, die du am ehesten verg
 läuft wie jede andere, und ihre Antworten zählen für deine Wiederholungen.
 
 **Die schwierigen Wörter.** Ist **Schwierig** gewählt, öffnet **Liste der schwierigen Wörter ansehen** sie. Im Menü (⋮)
-eines Worts kannst du es **Bearbeiten** (ein Wort eines installierten Pakets bearbeitest du in einer Kopie des Pakets,
-die deinen Fortschritt übernimmt) oder seinen **Fortschritt zurücksetzen**, um es von vorn zu lernen. Ein Wort
+eines Worts kannst du es **Bearbeiten** (ein Wort eines installierten Pakets [korrigierst](#ein-wort-korrigieren) du an Ort und Stelle,
+mit deinem Fortschritt) oder seinen **Fortschritt zurücksetzen**, um es von vorn zu lernen. Ein Wort
 verschwindet aus der Liste, sobald du es drei Wochen lang behältst. In der Bibliothek, im Editor und auf der
 Antwortseite einer Karte sind diese Wörter als **Schwierig** markiert.
 
@@ -389,6 +389,8 @@ Außerdem auf dem Kartenbildschirm:
   Einstellungen › Aussprache › Stimmen oder in Android für die Sprache gewählt hast. Fehlt die Stimme für die Sprache, bietet wörds an, sie zu installieren.
 - **Rückgängig** (der Pfeil oben rechts) nimmt die letzte Antwort zurück. Nach jeder Bewertung pulsiert er kurz,
   damit du ihn findest; mit TalkBack hörst du die Bewertung und den Hinweis darauf.
+- Der **Stift** neben **Rückgängig** korrigiert einen Fehler im Wort einer Vokabelkarte; siehe
+  [Ein Wort korrigieren](#ein-wort-korrigieren).
 - Die **Pfeile** an den Seiten der Karte führen zu früheren Karten und wieder vor; siehe
   [Zurückblättern und korrigieren](#zurückblättern-und-korrigieren).
 - Das Schild oben links zeigt die Richtung, zum Beispiel *DE → IT*.
@@ -423,6 +425,31 @@ dran ist. Eine Karte, die du noch nicht beantwortet hast, zeigt nie den Pfeil na
 Im **Kindermodus** lassen sich frühere Karten ansehen, aber nicht ändern. **Rückgängig** nimmt die letzte Antwort
 weiterhin zurück, macht aber aus *Nicht gewusst* kein *Gewusst*: Wer die Antwort schon gesehen hat, kann für die Karte
 nur dieselbe oder eine schlechtere Bewertung geben.
+
+## Ein Wort korrigieren
+
+Einen Fehler in einem Paket gefunden, eine falsche Übersetzung oder einen Tippfehler? Tippe oben auf einer
+Vokabelkarte auf den **Stift** (*Wort korrigieren*). Das Wort öffnet sich auf einer eigenen Seite mit seinem ganzen
+Text: Wort, Übersetzung, Hinweise, Wortart, Geschlecht, Plural und Beispielsatz. Ändere, was falsch ist, und tippe auf
+**Speichern**; die Sitzung geht mit derselben Karte weiter, jetzt mit deinem Text. Dein Fortschritt bleibt.
+
+![Ein Wort korrigieren](../../images/de/76-correct-word.png)
+
+- Die Korrektur gehört dir: Sie ersetzt den Text des Pakets auf diesem Gerät und **bleibt bei Updates des Pakets
+  erhalten**. Hat ein Update deinen Text schon oder das Wort nicht mehr, verwirft wörds deine Korrektur von selbst.
+- **Weitere Optionen → Original wiederherstellen** holt den Text des Pakets zurück.
+- Du kannst ein Wort auch aus der [Liste der schwierigen Wörter](#gezielt-üben) und aus den
+  [Details einer Karte](#die-details-einer-karte) korrigieren (**Bearbeiten**). Wörter deiner eigenen Pakete öffnen
+  sich im [Editor](#eigene-pakete).
+
+**Korrekturen an den Autor des Pakets schicken.** Ein Paket mit Korrekturen hat in seinem Menü (⋮) unter
+[Sprachpakete](#sprachpakete) **N Korrekturen ins Paket übernehmen**. wörds macht eine Kopie des Pakets mit deinen
+Korrekturen und einer höheren Version, die du wählst (die nächste ist vorgeschlagen), und öffnet das Teilen-Menü, etwa
+um sie dem Autor zu schicken. Das auf deinem Gerät installierte Paket bleibt, wie es ist, mit deinen Korrekturen. Ein
+Paket, das du vor wörds 3.6.0 aus einer Datei, über einen Link oder von GitHub importiert hast, musst du dafür einmal
+neu importieren; wörds sagt dir Bescheid.
+
+![Korrekturen ins Paket übernehmen](../../images/de/77-merge-corrections.png)
 
 ## Die Antwort eintippen
 
@@ -567,8 +594,8 @@ Ein Tipp auf ein Verb, eine Fehlerart oder **Schwächste Formen üben** übt gen
 Ein Tipp auf eine Karte auf der Seite einer Lektion oder in der Liste der schwierigen Wörter zeigt ihre Details: wann
 sie wieder drankommt, wie wahrscheinlich du sie heute noch weißt, wie lange sie sitzt, eine **Vergessenskurve** für die
 nächsten zwei Monate und jede Antwort, die sie bekommen hat. Dort kannst du sie mit **Kann ich – seltener abfragen**
-markieren, ihre **Antworten vergessen**, um sie neu zu lernen, oder sie **Bearbeiten**, wenn sie eins deiner eigenen
-Wörter ist.
+markieren, ihre **Antworten vergessen**, um sie neu zu lernen, oder sie **Bearbeiten** (ein Wort eines installierten
+Pakets [korrigierst](#ein-wort-korrigieren) du).
 
 ![Die Details einer Karte](../../images/de/65-card-detail.png)
 
@@ -599,7 +626,7 @@ Der Kindermodus macht wörds für Schulkinder motivierender. Er ist aus, bis du 
   was noch übrig ist. Ohne Coins gibt es nichts einzulösen, und der Knopf wartet.
 
 Manche Teile von wörds sind für Eltern und bleiben im Kindermodus verborgen: die schwierigen Wörter, GitHub-Quellen,
-Pakete anlegen und ändern (Editor und Foto-Import), Pakete löschen und [Lernpläne](#lernpläne) anlegen oder ändern
+Pakete anlegen und ändern (Editor und Foto-Import), Wörter korrigieren, Pakete löschen und [Lernpläne](#lernpläne) anlegen oder ändern
 (Pläne wirken weiter, und Heute zeigt sie). Auch die [Statistik im Detail](#statistik-im-detail) bleibt verborgen,
 außer du schaltest **Statistik zeigen** ein; dann zeigt sie, was dein Kind schon kann, als eine große Zahl und Sterne
 für jede Lektion; Fehler, das Konjugationsraster und **Kann ich** bleiben weg.
