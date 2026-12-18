@@ -5,7 +5,7 @@ manifest `pack.json`, the content blocks, the rules a valid pack follows and the
 for download. It is written for developers of tools that create, convert or edit packs outside the app, for example
 web, macOS or Windows editors.
 
-Specification revision 2.0.2 of 2026-12-17, for format version 2. It describes the behaviour of wörds 3.4.1. The text
+Specification revision 2.0.3 of 2026-12-18, for format version 2. It describes the behaviour of wörds 3.6.0. The text
 is licensed under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/); the schemas, templates and conformance
 cases are [CC0](https://creativecommons.org/publicdomain/zero/1.0/).
 
@@ -990,3 +990,4 @@ Each template folder has a built archive next to it, such as `templates/minimal-
 | 2.0 | 2026-12-16 | Format version 2 for wörds 3.4.0: dialogue speakers can have a `voice` (`female` or `male`, `dialogues.invalid-voice`). Readers read versions 1 and 2; writers use version 2 only for packs with `voice`. The conformance cases test a version 3 pack for `format.unsupported-version`. |
 | 2.0.1 | 2026-12-16 | No change to the format. The implementer's guide describes how an editor moves from version 1 to version 2. |
 | 2.0.2 | 2026-12-17 | No change to valid packs written as the specification says. The schema lists the allowed values of `voice`. `"voice": null` means no voice, and in a version 1 pack it is `syntax.schema` like any `voice` (wörds 3.4.1; 3.4.0 accepted it). Where and when a `voice` in a version 1 pack is reported, also in included files, and `minAppFormatVersion` in opened packs. New conformance cases for these. |
+| 2.0.3 | 2026-12-18 | No change to the format. The implementer's guide describes the corrected packs that wörds 3.6.0 makes from a learner's corrections: same pack and item ids, a higher version. |

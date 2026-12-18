@@ -74,6 +74,22 @@ Users open files from anywhere, so an editor should be as careful as a reader:
   refused.
 - Offer the minor or major number as a choice when items are added or ids change.
 
+### Corrected packs from learners
+
+Since 3.6.0, wörds lets a learner correct the text of a word in an installed pack and **merge** the corrections into a
+new pack to share, for example with the author. Such a pack:
+
+- has the same pack id, the same item ids and a higher version the learner chose (wörds suggests the next patch
+  number);
+- changes only text fields of vocabulary entries: `term`, `translation`, `partOfSpeech`, `gender`, `plural`,
+  `example`, `sourceHint`, `targetHint`. An emptied optional field is left out. Pictures, recordings, sections, `tts`
+  and every other field stay as they were, unknown fields included;
+- keeps the format version and the file layout of the original, its include files too.
+
+An editor that receives one can open it like any pack and compare it with its own copy item by item. Publishing the
+corrections with a version above the learner's makes every app take them; the learner's own corrections then drop
+away by themselves, because the update already has their text.
+
 ### Text
 
 - Count lengths in UTF-16 code units, as the format does: `string.length` in JavaScript, `string.utf16.count` in
