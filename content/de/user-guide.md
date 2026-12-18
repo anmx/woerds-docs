@@ -8,7 +8,7 @@ wörds funktioniert offline, braucht kein Konto und zeigt keine Werbung. Mitgeli
 Deutschsprachige (Verben A1 und 120 Wörter des Alltags); weitere Sprachpakete lassen sich aus einer Datei oder von
 GitHub hinzufügen, und du kannst eigene erstellen, auch aus Fotos einer Wortliste.
 
-Dieses Handbuch beschreibt wörds 3.6.0. Die Bildschirmfotos zeigen das Farbschema Ozean, mit dem wörds nach der
+Dieses Handbuch beschreibt wörds 3.7.0. Die Bildschirmfotos zeigen das Farbschema Ozean, mit dem wörds nach der
 Installation startet; deine App kann andere Farben haben.
 
 ## Erste Schritte
@@ -174,7 +174,8 @@ läuft wie jede andere, und ihre Antworten zählen für deine Wiederholungen.
 
 **Die schwierigen Wörter.** Ist **Schwierig** gewählt, öffnet **Liste der schwierigen Wörter ansehen** sie. Im Menü (⋮)
 eines Worts kannst du es **Bearbeiten** (ein Wort eines installierten Pakets [korrigierst](#ein-wort-korrigieren) du an Ort und Stelle,
-mit deinem Fortschritt) oder seinen **Fortschritt zurücksetzen**, um es von vorn zu lernen. Ein Wort
+mit deinem Fortschritt), seinen **Fortschritt zurücksetzen**, um es von vorn zu lernen, oder es
+[ausblenden](#ein-wort-ausblenden) (**Wort ausblenden**). Ein Wort
 verschwindet aus der Liste, sobald du es drei Wochen lang behältst. In der Bibliothek, im Editor und auf der
 Antwortseite einer Karte sind diese Wörter als **Schwierig** markiert.
 
@@ -316,6 +317,8 @@ Lektion in Einträge: ein Wort oder ein Verb mit all seinen Formen.
 - Sobald du in einer Lektion etwas beantwortet hast, steht unter ihrem Namen eine Zeile wie *3 von 20 Wörtern gelernt*,
   mit einem Balken der [Stufen](#fortschritt) ihrer Wörter. Bei Verben zählt sie Formen (*12 von 96 Formen gelernt*).
   Ein Tipp auf die Zeile öffnet die [Seite der Lektion](#die-seite-einer-lektion).
+- [Ausgeblendete Wörter](#ein-wort-ausblenden) stehen blass mit dem Etikett **Ausgeblendet** in ihrer Lektion und
+  zählen nicht mit; ein Tipp sagt, wo du sie wieder einblendest.
 - Sind zwei oder mehr Sprachpaare installiert, tippst du auf das Sprachpaar unter dem Titel, um zu wechseln.
 - Das **Paket-Symbol** oben rechts öffnet die [Sprachpakete](#sprachpakete).
 
@@ -391,6 +394,8 @@ Außerdem auf dem Kartenbildschirm:
   damit du ihn findest; mit TalkBack hörst du die Bewertung und den Hinweis darauf.
 - Der **Stift** neben **Rückgängig** korrigiert einen Fehler im Wort einer Vokabelkarte; siehe
   [Ein Wort korrigieren](#ein-wort-korrigieren).
+- Das **durchgestrichene Auge** links vom Stift blendet ein Wort aus, das du nicht brauchst; siehe
+  [Ein Wort ausblenden](#ein-wort-ausblenden).
 - Die **Pfeile** an den Seiten der Karte führen zu früheren Karten und wieder vor; siehe
   [Zurückblättern und korrigieren](#zurückblättern-und-korrigieren).
 - Das Schild oben links zeigt die Richtung, zum Beispiel *DE → IT*.
@@ -450,6 +455,37 @@ Paket, das du vor wörds 3.6.0 aus einer Datei, über einen Link oder von GitHub
 neu importieren; wörds sagt dir Bescheid.
 
 ![Korrekturen ins Paket übernehmen](../../images/de/77-merge-corrections.png)
+
+## Ein Wort ausblenden
+
+Manches Wort brauchst du nicht, zum Beispiel einen Artikel für sich allein oder ein Wort, das du nie benutzen wirst.
+Tippe oben auf einer Vokabelkarte auf das **durchgestrichene Auge** (*Wort ausblenden*) und bestätige mit
+**Ausblenden**. wörds fragt das Wort dann nicht mehr ab, in keiner Richtung und in keiner Sitzung, und zählt es nicht
+mehr mit: nicht im Fortschritt, nicht in der Tagesportion und nicht im Lernplan. Die Sitzung geht mit der nächsten Karte
+weiter.
+
+![Ein Wort ausblenden](../../images/de/78-hide-word.png) ![Ausgeblendete Wörter](../../images/de/79-hidden-words.png)
+
+- **Kann ich oder ausblenden?** Ein Wort, das du schon sicher kannst, markierst du besser mit **Kann ich – seltener
+  abfragen**: Es kommt dann nur noch selten und zählt als gefestigt. Ausblenden ist für Wörter, die du gar nicht lernen
+  willst.
+- Was du schon getan hast, bleibt: deine bisherigen Antworten, deine Serie, die Coins und dein Fortschritt mit dem
+  Wort. Hast du das Wort in der laufenden Sitzung schon beantwortet, bleibt die Antwort, lässt sich aber nicht mehr
+  **Rückgängig** machen.
+- Du kannst ein Wort auch aus der [Liste der schwierigen Wörter](#gezielt-üben) und aus den
+  [Details einer Karte](#die-details-einer-karte) ausblenden.
+- In der [Bibliothek](#die-bibliothek) bleibt ein ausgeblendetes Wort in seiner Lektion, blass und mit dem Etikett
+  **Ausgeblendet**; du kannst es nicht auswählen. Sind alle Wörter einer Lektion ausgeblendet, steht dort *Alle Wörter
+  ausgeblendet* statt **Lernen**.
+- Ein ausgeblendetes Wort bleibt ausgeblendet, auch wenn das Paket ein Update bekommt, du es neu installierst oder den
+  Lernfortschritt zurücksetzt.
+
+**Wieder einblenden.** Nur unter **Einstellungen › Lernen › Ausgeblendete Wörter** holst du ein Wort zurück. Die Seite
+zeigt die Wörter nach Paket; **Einblenden** bringt eins zurück (mit **Rückgängig** in der Meldung danach), **⋮ → Alle
+einblenden** alle. Das Wort macht mit seinem bisherigen Fortschritt weiter.
+
+Im **Kindermodus** gibt es kein Auge; die Liste ist nur zum Ansehen, und nur Erwachsene können Wörter wieder
+einblenden.
 
 ## Die Antwort eintippen
 
@@ -594,8 +630,8 @@ Ein Tipp auf ein Verb, eine Fehlerart oder **Schwächste Formen üben** übt gen
 Ein Tipp auf eine Karte auf der Seite einer Lektion oder in der Liste der schwierigen Wörter zeigt ihre Details: wann
 sie wieder drankommt, wie wahrscheinlich du sie heute noch weißt, wie lange sie sitzt, eine **Vergessenskurve** für die
 nächsten zwei Monate und jede Antwort, die sie bekommen hat. Dort kannst du sie mit **Kann ich – seltener abfragen**
-markieren, ihre **Antworten vergessen**, um sie neu zu lernen, oder sie **Bearbeiten** (ein Wort eines installierten
-Pakets [korrigierst](#ein-wort-korrigieren) du).
+markieren, ihre **Antworten vergessen**, um sie neu zu lernen, sie **Bearbeiten** (ein Wort eines installierten
+Pakets [korrigierst](#ein-wort-korrigieren) du) oder das Wort [ausblenden](#ein-wort-ausblenden).
 
 ![Die Details einer Karte](../../images/de/65-card-detail.png)
 
@@ -830,7 +866,7 @@ Ergebnis hell und dunkel.
 
 ### Lernen
 
-Die Seite hat vier Abschnitte: Antworten, Gespräche, Tägliche Wiederholung und Erweitert.
+Die Seite hat fünf Abschnitte: Antworten, Gespräche, Tägliche Wiederholung, Wörter und Erweitert.
 
 - **Antwortart**: **Umdrehen**, **Eintippen** oder **Sprechen** für jede Sitzung: die heutige Wiederholung, Lernpläne,
   das [gezielte Üben](#gezielt-üben) und Lektionen. Lektionen und gezieltes Üben können es beim Start für diese eine
@@ -849,6 +885,11 @@ Die Seite hat vier Abschnitte: Antworten, Gespräche, Tägliche Wiederholung und
   Tag** begrenzen, wie viel die tägliche Wiederholung enthält. „+ weitere neue Wörter“ auf Heute bringt so viele, wie
   dieses Limit sagt.
 - **Tägliche Erinnerung** und ihre **Uhrzeit**: siehe [Erinnerung und Widget](#erinnerung-und-widget).
+
+#### Wörter
+
+- **Ausgeblendete Wörter** mit ihrer Zahl öffnet die Liste der Wörter, die du ausgeblendet hast; dort blendest du sie
+  wieder ein. Siehe [Ein Wort ausblenden](#ein-wort-ausblenden).
 
 #### Erweitert
 

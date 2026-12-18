@@ -8,7 +8,7 @@ wörds works offline, needs no account and shows no ads. It comes with Italian f
 120 everyday words); more language packs can be added from a file or from GitHub, and you can make your own,
 also from photos of a word list.
 
-This guide describes wörds 3.6.0. The screenshots show the Ocean color scheme, which wörds starts with after
+This guide describes wörds 3.7.0. The screenshots show the Ocean color scheme, which wörds starts with after
 installing; your app may use other colors.
 
 ## Getting started
@@ -161,8 +161,8 @@ the **Answer**: **Flip**, **Type** or, when turned on, **Speak**. The sheet show
 count for your reviews.
 
 **The difficult words.** With **Difficult** chosen, **See the list of difficult words** opens them. From a word's menu
-(⋮) you can **Edit** it (a word of an installed pack is [corrected](#correcting-a-word) in place, with your progress), or
-**Reset progress** to learn it from scratch. A word leaves the list once you remember it for three weeks. In the
+(⋮) you can **Edit** it (a word of an installed pack is [corrected](#correcting-a-word) in place, with your progress),
+**Reset progress** to learn it from scratch, or [hide](#hiding-a-word) it (**Hide word**). A word leaves the list once you remember it for three weeks. In the
 library, the editor and on the answer side of a card, these words are marked **Difficult**.
 
 ## Practising articles
@@ -295,6 +295,8 @@ lesson into entries: a word, or a verb with all its forms.
 - Once you have answered something in a lesson, a line such as *3 of 20 words learned* stands under its name, with a
   bar of the words' [stages](#progress). For verbs it counts forms (*12 of 96 forms learned*). Tap the line for the
   [lesson's page](#the-lesson-page).
+- [Hidden words](#hiding-a-word) stay dimmed and marked **Hidden** in their lesson and do not count; a tap tells you
+  where to show them again.
 - With two or more language pairs installed, tap the pair under the title to switch between them.
 - The **package icon** at the top right opens the [language packs](#language-packs).
 
@@ -368,6 +370,7 @@ More on the card screen:
   it; with TalkBack you hear the grade and a hint to it.
 - The **pencil** next to **Undo** corrects a mistake in a vocabulary card's word; see
   [Correcting a word](#correcting-a-word).
+- The **crossed-out eye** left of the pencil hides a word you do not need; see [Hiding a word](#hiding-a-word).
 - The **arrows** at the card's sides go back to earlier cards and forward again; see
   [Looking back and correcting](#looking-back-and-correcting).
 - The tag at the top left shows the direction, for example *DE → IT*.
@@ -425,6 +428,31 @@ the author. The pack installed on your device stays as it is, with your correcti
 a link or GitHub before wörds 3.6.0 needs to be imported once more first; wörds tells you.
 
 ![Merging corrections into the pack](../../images/en/77-merge-corrections.png)
+
+## Hiding a word
+
+Some words you do not need, for example an article on its own or a word you will never use. Tap the **crossed-out
+eye** (*Hide word*) at the top of a vocabulary card and confirm with **Hide**. wörds then no longer asks the word, in
+any direction or session, and leaves it out of every count: your progress, today's portion and your study plan. The
+session goes on with the next card.
+
+![Hiding a word](../../images/en/78-hide-word.png) ![Hidden words](../../images/en/79-hidden-words.png)
+
+- **I know this or hide?** A word you already know well is better marked **I know this – ask rarely**: it then comes
+  back only rarely and counts as consolidated. Hiding is for words you do not want to learn at all.
+- What you did stays: your answers so far, your streak, the coins and your progress with the word. If you already
+  answered the word in the running session, the answer stays but can no longer be taken back with **Undo**.
+- You can also hide a word from the [list of difficult words](#targeted-practice) and from a
+  [card's details](#a-cards-details).
+- In the [library](#the-library) a hidden word stays in its lesson, dimmed and marked **Hidden**; it cannot be
+  selected. When all words of a lesson are hidden, it says *All words hidden* instead of **Study**.
+- A hidden word stays hidden when the pack is updated, when you install it again and when you reset your progress.
+
+**Showing a word again.** Only **Settings › Learning › Hidden words** brings a word back. The page lists the words by
+pack; **Show again** brings one back (with **Undo** in the message after it), **⋮ → Show all again** all of them. The
+word goes on with the progress it had.
+
+In **kid mode** there is no eye; the list can only be looked at, and only an adult can show words again.
 
 ## Typing the answer
 
@@ -562,8 +590,8 @@ bottom opens the [sheet](#targeted-practice) with every source.
 
 Tap a card on a lesson's page or in the list of difficult words for its details: when it comes up next, how likely
 you still know it today, how long it stays remembered, a **forgetting curve** for the coming two months and every
-answer it got. There you can mark it **I know this – ask rarely**, **Forget answers** to learn it from scratch, or
-**Edit** it ([correct](#correcting-a-word) a word of an installed pack).
+answer it got. There you can mark it **I know this – ask rarely**, **Forget answers** to learn it from scratch,
+**Edit** it ([correct](#correcting-a-word) a word of an installed pack) or [hide](#hiding-a-word) the word.
 
 ![A card's details](../../images/en/65-card-detail.png)
 
@@ -780,7 +808,7 @@ light and dark.
 
 ### Learning
 
-The page has four sections: Answers, Dialogues, Daily review and Advanced.
+The page has five sections: Answers, Dialogues, Daily review, Words and Advanced.
 
 - **Answer mode**: **Flip**, **Type** or **Speak** for every session: today's review, study plans,
   [targeted practice](#targeted-practice) and lessons. Lessons and targeted practice can change it for one session
@@ -797,6 +825,11 @@ The page has four sections: Answers, Dialogues, Daily review and Advanced.
 - **New words per day** (10 unless you change it; for verbs each form counts) and **Reviews per day at most** limit
   how much each day's review contains. "+ more new words" on Today brings as many as this limit.
 - **Daily reminder** and its **Time**: see [Reminder and widget](#reminder-and-widget).
+
+#### Words
+
+- **Hidden words** with their number opens the list of words you hid; show them again there. See
+  [Hiding a word](#hiding-a-word).
 
 #### Advanced
 
