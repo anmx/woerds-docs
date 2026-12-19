@@ -8,7 +8,7 @@ wörds funktioniert offline, braucht kein Konto und zeigt keine Werbung. Mitgeli
 Deutschsprachige (Verben A1 und 120 Wörter des Alltags); weitere Sprachpakete lassen sich aus einer Datei oder von
 GitHub hinzufügen, und du kannst eigene erstellen, auch aus Fotos einer Wortliste.
 
-Dieses Handbuch beschreibt wörds 3.7.0. Die Bildschirmfotos zeigen das Farbschema Ozean, mit dem wörds nach der
+Dieses Handbuch beschreibt wörds 3.8.0. Die Bildschirmfotos zeigen das Farbschema Ozean, mit dem wörds nach der
 Installation startet; deine App kann andere Farben haben.
 
 ## Erste Schritte
@@ -41,7 +41,7 @@ das auch.
 
 Heute beantwortet eine Frage: Was mache ich jetzt? Von oben nach unten zeigt es:
 
-![Heute mit der heutigen Wiederholung](../../images/de/36-today.png) ![Für heute geschafft](../../images/de/37-today-done.png)
+![Heute mit der heutigen Wiederholung](../../images/de/36-today.png) ![Für heute geschafft, mit dem Menü zum Nochmal-Üben](../../images/de/37-today-done.png)
 
 - **Offene Sitzungen.** Jede Sitzung, die du vor ihrer letzten Karte verlassen hast, hat eine Zeile: *Offene Sitzung*
   über ihrem Namen (das Paket einer Lektion, *Heutige Wiederholung* oder *Übung*), wie viele Wörter sie (noch) hat,
@@ -67,8 +67,11 @@ Heute beantwortet eine Frage: Was mache ich jetzt? Von oben nach unten zeigt es:
     Wiederholungen in den nächsten Tagen. **10 weitere lernen** legt los, mit **Abbrechen** warten sie bis morgen.
 - **Für heute geschafft**, sobald nichts mehr wartet und du heute gelernt hast, mit der Zahl der heute geübten Wörter
   (und Formen).
-  **Heutige neue Wörter nochmal üben** geht die Wörter, die du heute zum ersten Mal gelernt hast, über alle Pakete noch
-  einmal durch. **+ 10 weitere neue Wörter** steht auch hier.
+  **Neue nochmal üben** geht die Wörter, die du heute zum ersten Mal gelernt hast, über alle Pakete noch einmal durch.
+  Hast du heute auch wiederholt, öffnet der Pfeil rechts am Knopf ein Menü: **Nur die 18 neuen**, **Alle 59 von heute**
+  und, wenn du heute etwas falsch hattest, **Die 7 falschen von heute**. Hast du heute nur wiederholt, heißt der Knopf
+  **Alle nochmal üben**. Diese Übungen zählen für deine Wiederholungen wie jede andere Antwort: Vergisst du dabei ein
+  Wort, das du schon konntest, rückt es näher an *schwierig*. **+ 10 weitere neue Wörter** steht auch hier.
 - **Gerade nichts fällig**, an einem Tag, an dem nichts fällig ist und du noch nicht gelernt hast. **Zur Bibliothek**
   führt zu neuen Inhalten.
 - **Fang an**, bevor du im Sprachpaar etwas gelernt hast: die erste Lektion mit ihrem Paket, wie viele Wörter sie
@@ -78,7 +81,9 @@ Heute beantwortet eine Frage: Was mache ich jetzt? Von oben nach unten zeigt es:
   siehe [Gezielt üben](#gezielt-üben) und [Zahlen üben](#zahlen-üben). Eine Zeile erscheint erst, wenn sie etwas hat:
   schwierige Wörter, sobald es welche gibt, Artikel, sobald die Pakete mindestens fünf Nomen mit Artikel haben,
   Verbformen, sobald du einige beantwortet hast. **Zahlen** steht schon vor der ersten Lektion da.
-- **Lernpläne**: jeder Plan mit der Zahl der neuen Wörter, die er noch hat, und wann er fertig ist, oder *Pausiert*.
+- **Lernpläne**: jeder Plan mit der Zahl der neuen Wörter, die er noch hat, und wann er fertig ist, oder *Pausiert*
+  (mit Datum: *Pausiert · neue Wörter ab 7. Jan.*). Läuft ein pausierter Plan an seinem Datum wieder, sagt das
+  *Lernplan läuft wieder* mit **OK**, auch wenn du wörds erst Tage später öffnest.
   Ein Tipp darauf ändert, pausiert oder löscht ihn. **Lernplan anlegen** plant das erste Paket und die erste Art von
   Inhalt, die noch keinen Plan haben; hat jede einen, fehlt der Knopf. Siehe [Lernpläne](#lernpläne).
 - **Coins**, im Kindermodus, mit **Einlösen** (siehe [Kindermodus und Coins](#kindermodus-und-coins)).
@@ -144,8 +149,13 @@ entscheidest, ob du schneller lernst oder ein neues Datum wählst. Wörter, die 
 den Plan mit.
 
 Tippe auf einen Plan auf Heute oder auf die Plan-Zeile in der Bibliothek, um **Plan ändern**, **Pausieren** oder
-**Plan löschen** zu wählen. Pausieren stoppt neue Wörter, Wiederholungen laufen weiter; beim Löschen bleibt, was du
-gelernt hast.
+**Plan löschen** zu wählen. Beim Löschen bleibt, was du gelernt hast.
+
+**Pausieren** stoppt neue Wörter dieses Plans, Wiederholungen laufen weiter, und das Enddatum verschiebt sich. Du
+wählst **Bis ich fortsetze** oder **Fortsetzen am …** mit einem Datum, frühestens dem nächsten Lerntag – etwa für
+Schulferien. Ab diesem Datum (ab 4 Uhr morgens, wie jeder Lerntag) bringt der Plan von selbst wieder neue Wörter;
+Erinnerung und Widget zählen sie mit, ohne dass du wörds öffnest. Der Plan zeigt dann *Pausiert · neue Wörter ab
+7. Jan. · Wiederholungen laufen weiter*. **Fortsetzen** beendet die Pause sofort.
 
 ## Gezielt üben
 
@@ -170,7 +180,8 @@ Unter **Wörter** wählst du, woher sie kommen – jeweils mit der Zahl der Wör
 Dann wählst du, wie viele Wörter höchstens (**Höchstens** 10, 20 oder 40), die **Richtung** (eine der beiden oder
 **Gemischt**) und die **Antwort**: **Umdrehen**, **Eintippen** oder, wenn eingeschaltet, **Sprechen**. Das Blatt zeigt, wie viele Wörter das sind und wie
 lange es etwa dauert; tippe auf **Starten**. Die Wörter, die du am ehesten vergessen hast, kommen zuerst. Die Sitzung
-läuft wie jede andere, und ihre Antworten zählen für deine Wiederholungen.
+läuft wie jede andere, und ihre Antworten zählen für deine Wiederholungen. Bringen die Wörter mehr Karten, weil sie in
+beide Richtungen kommen, nennt das Blatt beides, etwa *20 Wörter · 24 Karten · ca. 3 Min.*
 
 **Die schwierigen Wörter.** Ist **Schwierig** gewählt, öffnet **Liste der schwierigen Wörter ansehen** sie. Im Menü (⋮)
 eines Worts kannst du es **Bearbeiten** (ein Wort eines installierten Pakets [korrigierst](#ein-wort-korrigieren) du an Ort und Stelle,
@@ -178,6 +189,14 @@ mit deinem Fortschritt), seinen **Fortschritt zurücksetzen**, um es von vorn zu
 [ausblenden](#ein-wort-ausblenden) (**Wort ausblenden**). Ein Wort
 verschwindet aus der Liste, sobald du es drei Wochen lang behältst. In der Bibliothek, im Editor und auf der
 Antwortseite einer Karte sind diese Wörter als **Schwierig** markiert.
+
+Oben sagt die Liste, wie viele schwierige Wörter du hast und was sich diese Woche getan hat, etwa *Diese Woche: 2 neu,
+1 zurück, 3 geschafft* (*zurück* heißt: schon einmal geschafft und wieder schwierig). Der **Verlauf** zeigt, wie viele
+es in den letzten acht Wochen jeweils waren. Bei jedem Wort steht für jede Richtung, wie lange du es etwa behältst, etwa
+*hält etwa 5 von 21 Tagen*, mit einem Balken bis zu den drei Wochen, ab denen es nicht mehr schwierig ist. Am meisten
+hilft eine richtige Antwort, wenn das Wort fällig ist; ein Fehler zählt auch beim zusätzlichen Üben. Für den Verlauf
+geht wörds deine Antworten durch: Wörter ausgeblendeter Pakete zählen nicht, ein ausgeblendetes Wort verlässt die Liste
+an dem Tag, an dem du es ausgeblendet hast, und nach **Fortschritt zurücksetzen** beginnt ein Wort von vorn.
 
 ## Artikel üben
 
@@ -224,11 +243,13 @@ die man leicht verwechselt, wie 13 und 30 oder 16 und 60. Beim Hören spielt die
 sie, **Langsam** spricht sie langsamer. Tippe die Ziffern ohne Punkte oder mit, aber ohne Komma, und dann auf
 **Prüfen**:
 
+- Das Ergebnis steht in der Karte selbst: Sie färbt sich grün, gelb oder rot, oben stehen Symbol und Titel, darunter
+  die Lösung und deine durchgestrichene Eingabe. **Prüfen** und **Weiter** bleiben über der Tastatur.
 - Richtige Ziffern gehen nach einem kurzen Moment von selbst weiter.
-- Bei falschen zeigt wörds die Lösung, bis du auf **Weiter** tippst; stimmen die Ziffern nur in anderer Reihenfolge,
-  weist es auf den Zahlendreher hin.
+- Bei falschen zeigt wörds die Lösung, bis du auf **Weiter** tippst (oder auf ✓ der Tastatur); stimmen die Ziffern nur
+  in anderer Reihenfolge, weist es auf den Zahlendreher hin.
 - Ein eingetipptes Zahlwort, dem nur ein Akzent fehlt (*ventitre* statt *ventitré*) oder das getrennt geschrieben ist,
-  gilt als **fast richtig** und zählt als richtig. Der Knopf **é** unter dem Feld fügt den Akzent ein.
+  gilt als **fast richtig** und zählt als richtig. Der Knopf **é** über den Knöpfen fügt den Akzent ein.
 - **Lösung zeigen** gibt die Zahl auf; sie zählt dann als falsch.
 
 Was beim ersten Mal nicht richtig war, kommt am Ende der Runde noch einmal. Zum Schluss siehst du, wie viele Zahlen du
@@ -268,10 +289,11 @@ Ein Gespräch hat drei Stufen:
   Stimme für die Sprache heißt die Stufe **Lesen**, und du tippst auf **Fertig gelesen**.
 - **Lücken**: Einige Formen der Lektion fehlen. Beim ersten Mal wählst du aus drei Formen, **Hinweis** zeigt Verb und
   Person. **Noch eine Runde – Lücken eintippen** übt sie danach eingetippt; fehlt nur ein Akzent, gilt die Antwort als
-  richtig.
+  richtig. Das Ergebnis steht in der Sprechblase der Zeile: Sie färbt sich und zeigt Titel, Lösung und deine Eingabe.
 - **Rolle**: Du sprichst eine der beiden Personen. Die letzte Zeile der anderen steht über der Aufgabe, deine Zeile auf
   Deutsch darunter. **Eintippen** prüft deinen Satz (Satzzeichen, Groß- und Kleinschreibung und ein Tippfehler zählen
-  nicht), **Umdrehen** zeigt ihn, und du bewertest dich mit **Richtig** oder **Falsch**.
+  nicht), **Umdrehen** zeigt ihn, und du bewertest dich mit **Richtig** oder **Falsch**. Nach dem Prüfen färbt sich die
+  Aufgabe und zeigt das Ergebnis mit der Lösung.
 
 Tippe auf eine Zeile oder nutze **Wörter erklären**: Ein Blatt zeigt alle Wörter der Zeile mit Übersetzung und woher sie
 kommen. Was du in einer Lücke oder Rolle gerade suchst, bleibt dort **noch offen**.
@@ -284,7 +306,7 @@ bringen Coins wie das Artikeltraining.
 
 ## Erinnerung und Widget
 
-**Einstellungen → Lernen → Tägliche Erinnerung** schickt zur gewählten Uhrzeit eine Benachrichtigung
+**Einstellungen → Lernen → Erinnerung → Tägliche Erinnerung** schickt zur gewählten **Uhrzeit der Erinnerung** eine Benachrichtigung
 (19:00 Uhr, wenn du nichts änderst), aber nur an Tagen, an denen die heutige Wiederholung noch Wörter für dich hat.
 Beim Einschalten fragt sie nach der Erlaubnis für Benachrichtigungen; die Benachrichtigung nennt keine Wörter. Ein Tipp
 darauf startet die heutige Wiederholung.
@@ -506,7 +528,8 @@ wörds vergleicht deine Antwort mit der Lösung und sagt, was es gefunden hat:
 Groß- und Kleinschreibung, zusätzliche Leerzeichen und Satzzeichen spielen nie eine Rolle. Bietet eine Lösung
 Alternativen an (*lui/lei è*), ist jede davon richtig, und ein Subjektpronomen, mit dem die Lösung beginnt, darf fehlen
 (*sono* für *io sono*). Unter dem Ergebnis zeigt die Lösung, was gefehlt hat oder anders war, und deine Eingabe, was
-falsch war.
+falsch war. Das alles steht auf der Karte selbst, die sich nach dem Ergebnis grün, gelb oder rot färbt; das Feld bleibt
+lesbar, und **Weiter** bleibt über der Tastatur.
 
 Liegt wörds daneben, tippe auf **Ich hatte recht**, dann zählt die Antwort als gewusst. Nach einer richtigen Antwort
 steht an derselben Stelle **Kann ich**: Damit markierst du die Karte als sicher gewusst. **Lösung zeigen** gibt eine
@@ -559,7 +582,8 @@ umdrehen** auch die Antwortart für alle weiteren Sitzungen auf Umdrehen.
 Jede Sitzung fragt ihre Karten in gemischter Reihenfolge ab, damit du ein Wort nicht vom vorigen ableiten kannst. Fragt
 eine Sitzung beide Richtungen ab – etwa die heutige Wiederholung –, kommt erst jede Karte aus deiner Sprache, dann jede
 in der anderen Richtung, jede Runde für sich gemischt. Eine Sitzung, die du fortsetzt, behält ihre Reihenfolge. Die
-Karten kommen in Runden zu 20; jede Karte zeigt, zu welcher Lektion oder welchem Verb und welcher Zeit sie gehört. Nach
+Karten kommen in Runden zu 20 (eine letzte Runde unter 10 Karten kommt zur vorigen, eine Runde hat also bis zu 29);
+jede Karte zeigt, zu welcher Lektion oder welchem Verb und welcher Zeit sie gehört. Nach
 jeder Runde zeigt wörds, wie es lief und was als Nächstes kommt. Am Ende siehst du, wie viele Wörter (bei Verben Formen)
 du geübt hast, wie viele du wusstest und wie viele noch nicht (ein Wort in beiden Richtungen zählt als gewusst, wenn du
 es in beide Richtungen wusstest), aufgeteilt nach Lektion oder Verb und Zeit, wenn es mehrere waren. Hat eine andere
@@ -868,7 +892,7 @@ Ergebnis hell und dunkel.
 
 ### Lernen
 
-Die Seite hat fünf Abschnitte: Antworten, Gespräche, Tägliche Wiederholung, Wörter und Erweitert.
+Die Seite hat sechs Abschnitte: Antworten, Gespräche, Tägliche Wiederholung, Erinnerung, Wörter und Erweitert.
 
 - **Antwortart**: **Umdrehen**, **Eintippen** oder **Sprechen** für jede Sitzung: die heutige Wiederholung, Lernpläne,
   das [gezielte Üben](#gezielt-üben) und Lektionen. Lektionen und gezieltes Üben können es beim Start für diese eine
@@ -883,10 +907,13 @@ Die Seite hat fünf Abschnitte: Antworten, Gespräche, Tägliche Wiederholung, W
 - **Wie gründlich**: wie sicher du eine Karte noch können sollst, wenn sie wiederkommt: **Entspannt** (85 %),
   **Normal** (90 %, voreingestellt) oder **Gründlich** (95 %). Gründlicher heißt häufiger wiederholen. Einen genauen
   Wert stellst du unter [Erweitert](#erweitert) ein.
-- **Neue Wörter pro Tag** (10, wenn du nichts änderst; bei Verben zählt jede Form) und **Höchstens Wiederholungen pro
-  Tag** begrenzen, wie viel die tägliche Wiederholung enthält. „+ weitere neue Wörter“ auf Heute bringt so viele, wie
-  dieses Limit sagt.
-- **Tägliche Erinnerung** und ihre **Uhrzeit**: siehe [Erinnerung und Widget](#erinnerung-und-widget).
+- **Neue Wörter pro Tag** (10, wenn du nichts änderst; bei Verben zählt jede Form) begrenzt, wie viele neue Wörter die
+  tägliche Wiederholung enthält. „+ weitere neue Wörter“ auf Heute bringt so viele, wie dieses Limit sagt.
+
+#### Erinnerung
+
+- **Tägliche Erinnerung** und, wenn sie an ist, die **Uhrzeit der Erinnerung**: siehe
+  [Erinnerung und Widget](#erinnerung-und-widget).
 
 #### Wörter
 
@@ -898,6 +925,9 @@ Die Seite hat fünf Abschnitte: Antworten, Gespräche, Tägliche Wiederholung, W
 Feineinstellungen, die die meisten nie brauchen.
 
 - **Behalten**: der genaue Wert, 80 bis 97 %; der Abschnitt Tägliche Wiederholung bietet ihn in drei Stufen an.
+- **Höchstens Wiederholungen pro Tag**: 50, 100, 200 (voreingestellt), 500 oder **Unbegrenzt**. Mit einer Grenze kommen
+  weitere fällige Wörter am nächsten Tag; mit **Unbegrenzt** kommen alle fälligen Wörter am selben Tag, auch nach Tagen
+  ohne Lernen.
 - **Pfeile zurück und vor**: ob die Pfeile auf einer Karte **Seite für Seite** oder **Karte für Karte** blättern; siehe
   [Zurückblättern und korrigieren](#zurückblättern-und-korrigieren).
 - **Gefestigte Karten in Lektionen**: ob eine Lektionssitzung gefestigte Karten **Immer**, als **Stichprobe** von
@@ -948,13 +978,17 @@ Diese Zeile öffnet direkt die [Paketverwaltung](#sprachpakete).
 
 ### Experimentell
 
-**Antworten sprechen** macht **Sprechen** als Antwortart wählbar (siehe
+Diese Funktionen sind noch in Erprobung und können sich ändern. Die Seite hat zwei Gruppen.
+
+**Sprechen**: **Antworten sprechen** macht **Sprechen** als Antwortart wählbar (siehe
 [Antworten sprechen](#antworten-sprechen-experimentell)). Es ist anfangs aus.
 
-**Pakete in der Nähe teilen** schaltet das [Teilen mit jemandem neben dir](#eigene-pakete) ein. Es ist anfangs aus. Beim
+**In der Nähe teilen**: **Pakete in der Nähe teilen** (über Bluetooth und QR-Code, nicht unabhängig geprüft, auf eigenes
+Risiko) schaltet das [Teilen mit jemandem neben dir](#eigene-pakete) ein. Es ist anfangs aus. Beim
 Einschalten sagt wörds, was das bedeutet: Dein Gerät kann dann über Bluetooth Verbindungen mit anderen Geräten aufbauen,
 und die damit verbundenen Risiken liegen allein bei dir. Eingeschaltet wird es nur, wenn du einwilligst, und nach jedem
-Ausschalten fragt wörds beim Einschalten erneut.
+Ausschalten fragt wörds beim Einschalten erneut. Die Funktion braucht Android 12 oder neuer; auf älteren Geräten ist der
+Schalter ausgegraut. Ist sie aus, nutzt wörds kein Bluetooth. Im Kindermodus ist die Gruppe ausgegraut.
 
 **Automatisch ausschalten nach** legt fest, wann sich das Teilen von selbst ausschaltet: nach **10**, **30** oder **60
 Minuten** (voreingestellt sind 10) oder **Nie**. Die Zeit läuft ab dem Einschalten und beginnt neu, wenn du sie änderst.

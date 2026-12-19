@@ -8,7 +8,7 @@ wörds works offline, needs no account and shows no ads. It comes with Italian f
 120 everyday words); more language packs can be added from a file or from GitHub, and you can make your own,
 also from photos of a word list.
 
-This guide describes wörds 3.7.0. The screenshots show the Ocean color scheme, which wörds starts with after
+This guide describes wörds 3.8.0. The screenshots show the Ocean color scheme, which wörds starts with after
 installing; your app may use other colors.
 
 ## Getting started
@@ -40,7 +40,7 @@ word. Only the [detailed statistics](#detailed-statistics) count cards, one per 
 
 Today answers one question: what should I do now? It shows, from top to bottom:
 
-![Today with today's review](../../images/en/36-today.png) ![Done for today](../../images/en/37-today-done.png)
+![Today with today's review](../../images/en/36-today.png) ![Done for today, with the practise-again menu](../../images/en/37-today-done.png)
 
 - **Open sessions.** Each session you left before its last card has a row: *Open session* above its name (a lesson's
   pack, *Today's review* or *Practice*), how many words it has (left), **Continue** and **✕**. **✕** discards it after
@@ -62,8 +62,11 @@ Today answers one question: what should I do now? It shows, from top to bottom:
     your daily limit, wörds asks first: more new words today mean more reviews in the next days. **Study 10 more**
     goes ahead, **Cancel** lets them wait until tomorrow.
 - **Done for today**, once nothing waits and you have studied today, with how many words (and forms) you practised.
-  **Practise today's new words again** goes once more through the words you first studied today, across all packs.
-  **+ 10 more new words** is here too.
+  **Practise new again** goes once more through the words you first studied today, across all packs. If you also
+  reviewed today, the arrow on the right of the button opens a menu: **Only the 18 new ones**, **All 59 from today** and,
+  if you got some wrong today, **The 7 missed today**. If you only reviewed today, the button says **Practise all
+  again**. These sessions count for your reviews like any other answer: forgetting a word you already knew moves it
+  closer to *difficult*. **+ 10 more new words** is here too.
 - **Nothing due right now**, on a day when nothing is due and nothing studied yet. **To the library** leads to new
   content.
 - **Get started**, before you have learned anything in the language pair: the first lesson with its pack, how many
@@ -73,7 +76,9 @@ Today answers one question: what should I do now? It shows, from top to bottom:
   practise**; see [Targeted practice](#targeted-practice) and [Practising numbers](#practising-numbers). A row appears
   only when it has something: difficult words once there are some, articles once the packs have at least five nouns
   with their article, verb forms once you have answered some. **Numbers** is there even before the first lesson.
-- **Study plans**: each plan with how many new words it has left and when it will be done, or *Paused*. Tap one to
+- **Study plans**: each plan with how many new words it has left and when it will be done, or *Paused* (with a date:
+  *Paused · new words from Jan 7*). When a paused plan runs again on its date, *Study plan running again* says so with
+  **OK**, even if you open wörds only days later. Tap one to
   change, pause or delete it. **Make a study plan** plans the first pack and kind of content that has no plan yet; it
   is not offered once each has one. See [Study plans](#study-plans).
 - **Coins**, in kid mode, with **Trade in** (see [Kid mode and coins](#kid-mode-and-coins)).
@@ -133,8 +138,13 @@ come; reviews stay available. If you miss a day, nothing piles up: the portion s
 If a date you chose can no longer be reached, the plan says so, and you decide whether to go faster or pick a new
 date. Words you learn in a lesson count towards the plan.
 
-Tap a plan on Today, or the plan line in the library, to **Change plan**, **Pause** or **Delete plan**. Pausing stops
-new words, reviews go on; deleting a plan keeps what you have learned.
+Tap a plan on Today, or the plan line in the library, to **Change plan**, **Pause** or **Delete plan**. Deleting a plan
+keeps what you have learned.
+
+**Pause** stops this plan's new words, reviews go on, and the end date moves. Choose **Until I resume** or **Resume on
+…** with a date, at the earliest the next review day – for school holidays, say. From that date (from 4 in the morning,
+like every review day) the plan brings new words again by itself; the reminder and the widget count them without you
+opening wörds. The plan then shows *Paused · new words from Jan 7 · reviews go on*. **Resume** ends the pause at once.
 
 ## Targeted practice
 
@@ -158,12 +168,20 @@ Under **Words**, choose where they come from – each with its number of words:
 Then choose how many words at most (**At most** 10, 20 or 40), the **Direction** (one of the two, or **Mixed**) and
 the **Answer**: **Flip**, **Type** or, when turned on, **Speak**. The sheet shows how many words that makes and about how long it takes; tap
 **Start**. The words you are least likely to remember come first. The session works like any other, and its answers
-count for your reviews.
+count for your reviews. When the words bring more cards because they come both ways, the sheet names both, such as
+*20 words · 24 cards · about 3 min*.
 
 **The difficult words.** With **Difficult** chosen, **See the list of difficult words** opens them. From a word's menu
 (⋮) you can **Edit** it (a word of an installed pack is [corrected](#correcting-a-word) in place, with your progress),
 **Reset progress** to learn it from scratch, or [hide](#hiding-a-word) it (**Hide word**). A word leaves the list once you remember it for three weeks. In the
 library, the editor and on the answer side of a card, these words are marked **Difficult**.
+
+At the top, the list says how many difficult words you have and what moved this week, such as *This week: 2 new,
+1 back, 3 mastered* (*back* means: mastered once and difficult again). **Over time** shows how many there were in each of the
+last eight weeks. Each word shows, per direction, about how long you remember it, such as *lasts about 5 of 21 days*,
+with a bar up to the three weeks from which it is no longer difficult. A correct answer helps most when the word is due;
+a mistake counts in extra practice too. For the course, wörds goes through your answers: words of hidden packs do not
+count, a hidden word leaves the list on the day you hid it, and after **Reset progress** a word starts again.
 
 ## Practising articles
 
@@ -209,11 +227,13 @@ are easily confused, such as 13 and 30 or 16 and 60. When listening, the number 
 and **Slowly** says it more slowly. Type the digits with or without group separators, but without a decimal comma, then
 tap **Check**:
 
+- The verdict is in the card itself: it turns green, yellow or red, with an icon and title at the top, then the answer
+  and your input struck through. **Check** and **Continue** stay above the keyboard.
 - Right digits move on by themselves after a short moment.
-- After wrong ones, wörds shows the answer until you tap **Continue**; when the digits are right but in another order,
-  it points out the swap.
+- After wrong ones, wörds shows the answer until you tap **Continue** (or ✓ on the keyboard); when the digits are right
+  but in another order, it points out the swap.
 - A typed number word that only lacks an accent (*ventitre* for *ventitré*) or is written apart counts as **almost
-  right**, which counts as right. The **é** button under the field inserts the accent.
+  right**, which counts as right. The **é** button above the buttons inserts the accent.
 - **Show answer** gives the number up; it then counts as wrong.
 
 Whatever was not right the first time comes once more at the end of the round. At the end you see how many numbers
@@ -249,10 +269,12 @@ A dialogue has three stages:
   the lines in your language. Afterwards, **Did you get it?** asks one or two things about it. Without a voice
   for the language, the stage is called **Read**, and you tap **Done reading**.
 - **Gaps**: some forms of the lesson are missing. The first time, you pick one of three forms; **Hint** shows verb and
-  person. **Another round: type the gaps** then has you type them; an answer missing only an accent counts as right.
+  person. **Another round: type the gaps** then has you type them; an answer missing only an accent counts as right. The
+  verdict is in the line's bubble: it takes the verdict's colour and shows title, answer and your input.
 - **Role**: you play one of the two people. The other's last line stands above the task, your line in your language
   below it. **Type** checks your sentence (punctuation, capitals and one typo don't count), **Flip** shows it, and you
-  grade yourself with **Right** or **Wrong**.
+  grade yourself with **Right** or **Wrong**. Once checked, the task takes the verdict's colour and shows it with the
+  answer.
 
 Tap a line or use **Explain words**: a sheet lists all its words with their meaning and where they come from. What you
 are looking for in a gap or the role stays **still open** there.
@@ -265,7 +287,7 @@ drill.
 
 ## Reminder and widget
 
-**Settings → Learning → Daily reminder** sends a notification at the time you choose (19:00 unless you change it),
+**Settings → Learning → Reminder → Daily reminder** sends a notification at the **Reminder time** you choose (19:00 unless you change it),
 but only on days when today's review still has words for you. It asks for permission to show notifications when you
 turn it on; the notification names no words. Tapping it starts today's review.
 
@@ -472,7 +494,9 @@ wörds compares your answer with the solution and says what it found:
 
 Capital letters, extra spaces and punctuation never matter. Where a solution offers alternatives (*lui/lei è*), each
 of them is right, and a subject pronoun the solution starts with may be left out (*sono* for *io sono*). Under the
-verdict, the solution shows what was missing or different, and your answer shows what was wrong.
+verdict, the solution shows what was missing or different, and your answer shows what was wrong. All of it is on the
+card itself, which turns green, yellow or red with the verdict; the field stays readable, and **Continue** stays above
+the keyboard.
 
 If wörds got it wrong, tap **I was right** to count the answer as known. After a right answer, **I know this** in the
 same place marks the card as known well. **Show answer** gives up on a card; it then
@@ -522,8 +546,8 @@ sessions to flip.
 
 Every session asks its cards in mixed order, so you cannot guess a word from the one before it. Where a session asks
 both directions – today's review, for example – it first asks every card from your language, then every card the other
-way round, each round mixed on its own. A session you continue keeps its order. The cards come in rounds of 20; each
-card shows the lesson or verb and tense it belongs to. After each round wörds shows how it went and what comes next. At
+way round, each round mixed on its own. A session you continue keeps its order. The cards come in rounds of 20 (a last round under 10
+cards joins the one before, so a round has up to 29); each card shows the lesson or verb and tense it belongs to. After each round wörds shows how it went and what comes next. At
 the end you see how many words (for verbs, forms) you practised, how many you knew and how many not yet (a word asked in
 both directions counts as known when you knew it both ways), per lesson or verb and tense when there was more than one.
 If another kind of content still has words for today's review, the summary offers it as the next step.
@@ -810,7 +834,7 @@ light and dark.
 
 ### Learning
 
-The page has five sections: Answers, Dialogues, Daily review, Words and Advanced.
+The page has six sections: Answers, Dialogues, Daily review, Reminder, Words and Advanced.
 
 - **Answer mode**: **Flip**, **Type** or **Speak** for every session: today's review, study plans,
   [targeted practice](#targeted-practice) and lessons. Lessons and targeted practice can change it for one session
@@ -824,9 +848,12 @@ The page has five sections: Answers, Dialogues, Daily review, Words and Advanced
 - **How thoroughly**: how sure you want to be that you still know a card when it comes back: **Relaxed** (85 %),
   **Normal** (90 %, the default) or **Thorough** (95 %). More thorough means more frequent reviews. An exact value can be
   set under [Advanced](#advanced).
-- **New words per day** (10 unless you change it; for verbs each form counts) and **Reviews per day at most** limit
-  how much each day's review contains. "+ more new words" on Today brings as many as this limit.
-- **Daily reminder** and its **Time**: see [Reminder and widget](#reminder-and-widget).
+- **New words per day** (10 unless you change it; for verbs each form counts) limits how many new words each day's
+  review contains. "+ more new words" on Today brings as many as this limit.
+
+#### Reminder
+
+- **Daily reminder** and, while it is on, the **Reminder time**: see [Reminder and widget](#reminder-and-widget).
 
 #### Words
 
@@ -838,6 +865,8 @@ The page has five sections: Answers, Dialogues, Daily review, Words and Advanced
 Fine tuning most learners never need.
 
 - **Remember**: the exact retention, 80 to 97 %; the Daily review section offers it in three steps.
+- **Reviews per day at most**: 50, 100, 200 (the default), 500 or **Unlimited**. With a limit, more due words come the
+  next day; with **Unlimited**, all due words come the same day, also after days without studying.
 - **Back and forward arrows**: whether the arrows on a card go **one side at a time** or **one card at a time**; see
   [Looking back and correcting](#looking-back-and-correcting).
 - **Consolidated cards in lessons**: whether a lesson session asks consolidated cards **Always**, a **Sample** of a
@@ -884,13 +913,17 @@ This row opens the [pack management](#language-packs) directly.
 
 ### Experimental
 
-**Speak answers** lets you choose **Speak** as the answer mode (see
+These features are still being tried out and may change. The page has two groups.
+
+**Speaking**: **Speak answers** lets you choose **Speak** as the answer mode (see
 [Speaking the answers](#speaking-the-answers-experimental)). It is off by default.
 
-**Share packs nearby** turns on [sharing a pack with someone next to you](#your-own-packs). It is off by default. Turning
+**Sharing nearby**: **Share packs nearby** (over Bluetooth and a QR code, not independently reviewed, at your own risk)
+turns on [sharing a pack with someone next to you](#your-own-packs). It is off by default. Turning
 it on shows what that means: your device can then make connections with other devices over Bluetooth, and the risks that
 come with it are yours alone. It only turns on if you agree, and wörds asks again each time you turn it on after turning
-it off.
+it off. The feature needs Android 12 or newer; on older devices the switch is greyed out. While it is off, wörds does
+not use Bluetooth. In kid mode the group is greyed out.
 
 **Turn off automatically after** sets when sharing turns itself off: after **10**, **30** or **60 minutes** (10 by
 default) or **Never**. The time counts from turning it on and starts again when you change it. An exchange in progress
