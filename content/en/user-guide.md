@@ -726,9 +726,11 @@ header to move it into that lesson. Touch and hold a word to select several; the
 to another lesson (**Move to lesson**), into a new one (**New lesson**), or deletes them (**Delete**). With
 TalkBack, the same actions are in the actions menu of each word and lesson.
 
-**Edit an installed pack.** Installed packs cannot be changed. Their menu (⋮) offers **Duplicate to edit**: wörds
-makes an editable copy that keeps your learning progress, and hides the original, marked *Hidden*. **Show**
-brings it back. Your own packs are marked *Editable*; their menu has **Edit**, **Export to file**, **Share**, **Share nearby (experimental)**,
+**Edit an installed pack.** Installed packs cannot be changed. You correct a wrong word with the pencil while
+studying and hide an unneeded one with the eye; both keep the pack with its study plan, dialogues and updates. To
+make an own pack from it, choose **Duplicate** in its menu (⋮): wörds makes an editable copy without learning
+progress, and the original stays as it is. If an earlier version hid the original when duplicating, deleting the copy
+shows it again. Your own packs are marked *Editable*; their menu has **Edit**, **Export to file**, **Share**, **Share nearby (experimental)**,
 **Duplicate**, **Hide** and **Delete**. Imported packs also have **Share nearby (experimental)** if they contain words.
 
 **Export and share.** **Export to file** saves your pack as a `.linguapack` file in a folder you choose, **Share**

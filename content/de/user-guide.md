@@ -776,9 +776,11 @@ gedrückt, um mehrere auszuwählen; die Leiste unten verschiebt sie dann in eine
 verschieben**) oder in eine neue (**Neue Lektion**) oder löscht sie (**Löschen**). Mit TalkBack findest du dieselben
 Aktionen im Aktionsmenü jedes Worts und jeder Lektion.
 
-**Ein installiertes Paket bearbeiten.** Installierte Pakete lassen sich nicht ändern. Ihr Menü (⋮) bietet **Zum
-Bearbeiten duplizieren**: wörds legt eine bearbeitbare Kopie an, die deinen Lernfortschritt behält, und blendet das
-Original aus (*Ausgeblendet*). **Einblenden** holt es zurück. Deine eigenen Pakete sind als *Bearbeitbar*
+**Ein installiertes Paket bearbeiten.** Installierte Pakete lassen sich nicht ändern. Ein falsches Wort korrigierst
+du mit dem Stift beim Lernen, ein unnötiges blendest du mit dem Auge aus; beides behält das Paket mit Lernplan,
+Gesprächen und Updates. Willst du ein eigenes Paket daraus machen, wähle im Menü (⋮) **Duplizieren**: wörds legt eine
+bearbeitbare Kopie ohne Lernfortschritt an, und das Original bleibt, wie es ist. Hat eine frühere Version beim
+Duplizieren das Original ausgeblendet, blendet das Löschen der Kopie es wieder ein. Deine eigenen Pakete sind als *Bearbeitbar*
 markiert; ihr Menü hat **Bearbeiten**, **Als Datei exportieren**, **Teilen**, **In der Nähe teilen (experimentell)**, **Duplizieren**, **Ausblenden** und **Löschen**. Importierte Pakete haben außerdem **In der Nähe teilen (experimentell)**, wenn sie Wörter enthalten.
 
 **Exportieren und teilen.** **Als Datei exportieren** speichert dein Paket als `.linguapack`-Datei in einem Ordner
