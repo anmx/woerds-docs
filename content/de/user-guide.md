@@ -8,7 +8,7 @@ wörds funktioniert offline, braucht kein Konto und zeigt keine Werbung. Mitgeli
 Deutschsprachige (Verben A1 und 120 Wörter des Alltags); weitere Sprachpakete lassen sich aus einer Datei oder von
 GitHub hinzufügen, und du kannst eigene erstellen, auch aus Fotos einer Wortliste.
 
-Dieses Handbuch beschreibt wörds 3.9.0. Die Bildschirmfotos zeigen das Farbschema Ozean, mit dem wörds nach der
+Dieses Handbuch beschreibt wörds 3.9.1. Die Bildschirmfotos zeigen das Farbschema Ozean, mit dem wörds nach der
 Installation startet; deine App kann andere Farben haben.
 
 ## Erste Schritte
@@ -245,7 +245,8 @@ sie, **Langsam** spricht sie langsamer. Tippe die Ziffern ohne Punkte oder mit, 
 **Prüfen**:
 
 - Das Ergebnis steht in der Karte selbst: Sie färbt sich grün, gelb oder rot, oben stehen Symbol und Titel, darunter
-  die Lösung und deine durchgestrichene Eingabe. **Prüfen** und **Weiter** bleiben über der Tastatur.
+  die Lösung und deine durchgestrichene Eingabe. Das Eingabefeld ist so lange ausgeblendet, die Tastatur bleibt offen.
+  **Prüfen** und **Weiter** bleiben über der Tastatur.
 - Richtige Ziffern gehen nach 2 Sekunden von selbst weiter. Unter **Einstellungen › Lernen › Richtige Antwort zeigen**
   wählst du 1, 2 oder 3 Sekunden oder **Bis „Weiter“**: Dann bleibt auch eine richtige Antwort stehen, bis du tippst.
 - Bei falschen zeigt wörds die Lösung, bis du auf **Weiter** tippst (oder auf ✓ der Tastatur); stimmen die Ziffern nur

@@ -8,7 +8,7 @@ wörds works offline, needs no account and shows no ads. It comes with Italian f
 120 everyday words); more language packs can be added from a file or from GitHub, and you can make your own,
 also from photos of a word list.
 
-This guide describes wörds 3.9.0. The screenshots show the Ocean color scheme, which wörds starts with after
+This guide describes wörds 3.9.1. The screenshots show the Ocean color scheme, which wörds starts with after
 installing; your app may use other colors.
 
 ## Getting started
@@ -229,7 +229,8 @@ and **Slowly** says it more slowly. Type the digits with or without group separa
 tap **Check**:
 
 - The verdict is in the card itself: it turns green, yellow or red, with an icon and title at the top, then the answer
-  and your input struck through. **Check** and **Continue** stay above the keyboard.
+  and your input struck through. The input field is hidden meanwhile; the keyboard stays open. **Check** and
+  **Continue** stay above the keyboard.
 - Right digits move on by themselves after 2 seconds. Under **Settings › Learning › Show a right answer** you choose 1,
   2 or 3 seconds or **Until “Continue”**: then a right answer also stays until you tap.
 - After wrong ones, wörds shows the answer until you tap **Continue** (or ✓ on the keyboard); when the digits are right
