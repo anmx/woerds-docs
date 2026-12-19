@@ -8,7 +8,7 @@ wörds works offline, needs no account and shows no ads. It comes with Italian f
 120 everyday words); more language packs can be added from a file or from GitHub, and you can make your own,
 also from photos of a word list.
 
-This guide describes wörds 3.8.0. The screenshots show the Ocean color scheme, which wörds starts with after
+This guide describes wörds 3.9.0. The screenshots show the Ocean color scheme, which wörds starts with after
 installing; your app may use other colors.
 
 ## Getting started
@@ -193,7 +193,8 @@ the ticked nouns and skips other words.
 
 ![Practising articles](../../images/en/27-articles.png)
 
-A round has up to 20 nouns. After a right answer the next noun follows by itself; after a wrong one, wörds shows the
+A round has up to 20 nouns. After a right answer the next noun follows by itself, after 2 seconds or as long as you set under
+**Settings › Learning › Show a right answer**; after a wrong one, wörds shows the
 right article until you tap **Continue**, and asks that noun once more at the end of the round. The nouns of a round come
 in mixed order, and the next round includes the nouns you got wrong.
 
@@ -229,7 +230,8 @@ tap **Check**:
 
 - The verdict is in the card itself: it turns green, yellow or red, with an icon and title at the top, then the answer
   and your input struck through. **Check** and **Continue** stay above the keyboard.
-- Right digits move on by themselves after a short moment.
+- Right digits move on by themselves after 2 seconds. Under **Settings › Learning › Show a right answer** you choose 1,
+  2 or 3 seconds or **Until “Continue”**: then a right answer also stays until you tap.
 - After wrong ones, wörds shows the answer until you tap **Continue** (or ✓ on the keyboard); when the digits are right
   but in another order, it points out the swap.
 - A typed number word that only lacks an accent (*ventitre* for *ventitré*) or is written apart counts as **almost
@@ -841,6 +843,9 @@ The page has six sections: Answers, Dialogues, Daily review, Reminder, Words and
   when they start. **Speak** is greyed out while it is off under Experimental or kid mode is on.
 - **Accept missing accents** counts an answer that differs only in accents as almost right; turned off, it is wrong.
 - **Accept a missing article** counts a noun without its article as almost right; turned off, it is wrong.
+- **Show a right answer** sets how long numbers and articles show a right answer before moving on by themselves: **1**,
+  **2** (default) or **3 seconds**, or **Until “Continue”**. After a mistake, the card always waits until you tap
+  **Continue**.
 - **Show dialogues** switches on [practising dialogues](#practising-dialogues); turned off, dialogues show nowhere.
 
 #### Daily review

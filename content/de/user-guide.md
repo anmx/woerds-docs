@@ -8,7 +8,7 @@ wörds funktioniert offline, braucht kein Konto und zeigt keine Werbung. Mitgeli
 Deutschsprachige (Verben A1 und 120 Wörter des Alltags); weitere Sprachpakete lassen sich aus einer Datei oder von
 GitHub hinzufügen, und du kannst eigene erstellen, auch aus Fotos einer Wortliste.
 
-Dieses Handbuch beschreibt wörds 3.8.0. Die Bildschirmfotos zeigen das Farbschema Ozean, mit dem wörds nach der
+Dieses Handbuch beschreibt wörds 3.9.0. Die Bildschirmfotos zeigen das Farbschema Ozean, mit dem wörds nach der
 Installation startet; deine App kann andere Farben haben.
 
 ## Erste Schritte
@@ -208,7 +208,8 @@ Artikel-Zeichen fragt nur die angehakten Nomen und überspringt andere Wörter.
 
 ![Artikel üben](../../images/de/27-articles.png)
 
-Eine Runde hat bis zu 20 Nomen. Nach einer richtigen Antwort folgt das nächste Nomen von selbst; nach einer falschen
+Eine Runde hat bis zu 20 Nomen. Nach einer richtigen Antwort folgt das nächste Nomen von selbst, nach 2 Sekunden oder so lange, wie du es unter
+**Einstellungen › Lernen › Richtige Antwort zeigen** festlegst; nach einer falschen
 zeigt wörds den richtigen Artikel, bis du auf **Weiter** tippst, und fragt das Nomen am Ende der Runde noch einmal. Die
 Nomen einer Runde kommen in gemischter Reihenfolge, und die nächste Runde enthält die Nomen, die falsch waren.
 
@@ -245,7 +246,8 @@ sie, **Langsam** spricht sie langsamer. Tippe die Ziffern ohne Punkte oder mit, 
 
 - Das Ergebnis steht in der Karte selbst: Sie färbt sich grün, gelb oder rot, oben stehen Symbol und Titel, darunter
   die Lösung und deine durchgestrichene Eingabe. **Prüfen** und **Weiter** bleiben über der Tastatur.
-- Richtige Ziffern gehen nach einem kurzen Moment von selbst weiter.
+- Richtige Ziffern gehen nach 2 Sekunden von selbst weiter. Unter **Einstellungen › Lernen › Richtige Antwort zeigen**
+  wählst du 1, 2 oder 3 Sekunden oder **Bis „Weiter“**: Dann bleibt auch eine richtige Antwort stehen, bis du tippst.
 - Bei falschen zeigt wörds die Lösung, bis du auf **Weiter** tippst (oder auf ✓ der Tastatur); stimmen die Ziffern nur
   in anderer Reihenfolge, weist es auf den Zahlendreher hin.
 - Ein eingetipptes Zahlwort, dem nur ein Akzent fehlt (*ventitre* statt *ventitré*) oder das getrennt geschrieben ist,
@@ -900,6 +902,9 @@ Die Seite hat sechs Abschnitte: Antworten, Gespräche, Tägliche Wiederholung, E
 - **Fehlende Akzente akzeptieren** lässt eine Antwort, die sich nur in Akzenten unterscheidet, als fast richtig
   gelten; ausgeschaltet ist sie falsch.
 - **Fehlenden Artikel akzeptieren** lässt ein Nomen ohne Artikel als fast richtig gelten; ausgeschaltet ist es falsch.
+- **Richtige Antwort zeigen** legt fest, wie lange Zahlen und Artikel eine richtige Antwort zeigen, bevor es von selbst
+  weitergeht: **1**, **2** (Vorgabe) oder **3 Sekunden**, oder **Bis „Weiter“**. Nach einem Fehler wartet die Karte
+  immer, bis du **Weiter** tippst.
 - **Gespräche anzeigen** schaltet [Gespräche üben](#gespräche-üben) ein; ausgeschaltet erscheinen Gespräche nirgends.
 
 #### Tägliche Wiederholung
