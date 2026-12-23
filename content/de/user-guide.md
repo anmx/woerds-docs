@@ -8,7 +8,7 @@ wörds funktioniert offline, braucht kein Konto und zeigt keine Werbung. Mitgeli
 Deutschsprachige (Verben A1 und 120 Wörter des Alltags); weitere Sprachpakete lassen sich aus einer Datei oder von
 GitHub hinzufügen, und du kannst eigene erstellen, auch aus Fotos einer Wortliste.
 
-Dieses Handbuch beschreibt wörds 3.9.2. Die Bildschirmfotos zeigen das Farbschema Ozean, mit dem wörds nach der
+Dieses Handbuch beschreibt wörds 3.10.0. Die Bildschirmfotos zeigen das Farbschema Ozean, mit dem wörds nach der
 Installation startet; deine App kann andere Farben haben.
 
 ## Erste Schritte
@@ -884,7 +884,8 @@ Einstellungen gelten für jedes Sprachpaar.
 
 ### Darstellung und Sprache
 
-- **App-Sprache**: wie im System, oder immer Deutsch oder Englisch.
+- **App-Sprache** (ab Android 13): wie im System, oder immer Deutsch, Englisch, Spanisch, Französisch oder Italienisch.
+  Das betrifft die Menüs; was du lernst, bestimmt das Sprachpaket. Dieses Handbuch gibt es auf Deutsch und Englisch.
 - **Design**: hell, dunkel oder wie auf deinem Gerät eingestellt.
 - **Farbschema**: die Farben deines Hintergrundbilds (ab Android 12), eines von sechs Farbschemata oder eine eigene
   Farbe. Die Farben folgen der Kontrasteinstellung des Systems (ab Android 14). Eine neue Installation startet mit

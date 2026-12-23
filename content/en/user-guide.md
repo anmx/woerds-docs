@@ -8,7 +8,7 @@ wörds works offline, needs no account and shows no ads. It comes with Italian f
 120 everyday words); more language packs can be added from a file or from GitHub, and you can make your own,
 also from photos of a word list.
 
-This guide describes wörds 3.9.2. The screenshots show the Ocean color scheme, which wörds starts with after
+This guide describes wörds 3.10.0. The screenshots show the Ocean color scheme, which wörds starts with after
 installing; your app may use other colors.
 
 ## Getting started
@@ -827,7 +827,8 @@ unfolded foldable, the open area shows next to the overview. Every setting appli
 
 ### Appearance and language
 
-- **App language**: follow the system, or always German or English.
+- **App language** (Android 13 and later): follow the system, or always German, English, Spanish, French or Italian.
+  This is about the menus; what you learn is up to the language pack. This guide comes in German and English.
 - **Theme**: light, dark, or as set on your device.
 - **Color scheme**: the colors of your wallpaper (Android 12 and later), one of six schemes, or a color of your
   own. Colors follow the system's contrast setting (Android 14 and later). A new install starts with Ocean, the blue
