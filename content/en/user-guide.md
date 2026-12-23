@@ -827,7 +827,8 @@ unfolded foldable, the open area shows next to the overview. Every setting appli
 
 ### Appearance and language
 
-- **App language** (Android 13 and later): follow the system, or always German, English, Spanish, French or Italian.
+- **App language** (Android 13 and later): follow the system, or always German, English, Spanish, French,
+  Italian, Dutch, Polish, Portuguese (Brazil), Turkish or Ukrainian.
   This is about the menus; what you learn is up to the language pack. This guide comes in German and English.
 - **Theme**: light, dark, or as set on your device.
 - **Color scheme**: the colors of your wallpaper (Android 12 and later), one of six schemes, or a color of your

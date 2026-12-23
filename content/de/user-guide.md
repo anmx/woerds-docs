@@ -884,7 +884,8 @@ Einstellungen gelten für jedes Sprachpaar.
 
 ### Darstellung und Sprache
 
-- **App-Sprache** (ab Android 13): wie im System, oder immer Deutsch, Englisch, Spanisch, Französisch oder Italienisch.
+- **App-Sprache** (ab Android 13): wie im System, oder immer Deutsch, Englisch, Spanisch,
+  Französisch, Italienisch, Niederländisch, Polnisch, Portugiesisch (Brasilien), Türkisch oder Ukrainisch.
   Das betrifft die Menüs; was du lernst, bestimmt das Sprachpaket. Dieses Handbuch gibt es auf Deutsch und Englisch.
 - **Design**: hell, dunkel oder wie auf deinem Gerät eingestellt.
 - **Farbschema**: die Farben deines Hintergrundbilds (ab Android 12), eines von sechs Farbschemata oder eine eigene
