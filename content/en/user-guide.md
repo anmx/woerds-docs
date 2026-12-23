@@ -8,7 +8,7 @@ wörds works offline, needs no account and shows no ads. It comes with Italian f
 120 everyday words); more language packs can be added from a file or from GitHub, and you can make your own,
 also from photos of a word list.
 
-This guide describes wörds 3.9.1. The screenshots show the Ocean color scheme, which wörds starts with after
+This guide describes wörds 3.9.2. The screenshots show the Ocean color scheme, which wörds starts with after
 installing; your app may use other colors.
 
 ## Getting started
@@ -573,7 +573,10 @@ The **Progress** tab shows how your learning goes, for the whole language pair:
   and with several packs a thin bar per pack that says what is left in it (*12 new · 3 shaky*). Tap it for the
   detailed statistics.
 - **See the lessons in the library**: the lessons, with how much of each you have learned, are in the library.
-- **Next 7 days**: how many words and forms are due each day, counted as Today counts them; overdue ones count today.
+- **Next 7 days**: how many words and forms are due each day. **Today** also holds the words still
+  open from earlier days; a line then says how many (*Today: 19 from earlier days, 12 from today*). The Today tab may
+  show fewer, because your daily review limit applies there. What today leaves over and new words are not counted in
+  the later days.
 - **Last 12 weeks**: a calendar of the days you studied; the darker a day, the more answers you gave.
 
 Every chart has **Show as list** to read its figures as a table; screen readers hear a summary.

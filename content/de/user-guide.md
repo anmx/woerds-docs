@@ -8,7 +8,7 @@ wörds funktioniert offline, braucht kein Konto und zeigt keine Werbung. Mitgeli
 Deutschsprachige (Verben A1 und 120 Wörter des Alltags); weitere Sprachpakete lassen sich aus einer Datei oder von
 GitHub hinzufügen, und du kannst eigene erstellen, auch aus Fotos einer Wortliste.
 
-Dieses Handbuch beschreibt wörds 3.9.1. Die Bildschirmfotos zeigen das Farbschema Ozean, mit dem wörds nach der
+Dieses Handbuch beschreibt wörds 3.9.2. Die Bildschirmfotos zeigen das Farbschema Ozean, mit dem wörds nach der
 Installation startet; deine App kann andere Farben haben.
 
 ## Erste Schritte
@@ -611,8 +611,10 @@ Der Tab **Fortschritt** zeigt, wie dein Lernen läuft, für das ganze Sprachpaar
   Ein Tipp öffnet die Statistik im Detail.
 - **Lektionen in der Bibliothek ansehen**: Die Lektionen, mit dem, was du von jeder gelernt hast, stehen in der
   Bibliothek.
-- **Die nächsten 7 Tage**: wie viele Wörter und Formen an jedem Tag fällig sind, gezählt wie auf Heute; überfällige
-  zählen für heute.
+- **Die nächsten 7 Tage**: wie viele Wörter und Formen an jedem Tag fällig sind. **Heute** enthält auch
+  die Wörter, die von früheren Tagen noch offen sind; eine Zeile sagt dann, wie viele es sind (*Heute: 19 aus früheren
+  Tagen, 12 von heute*). Die Seite Heute kann weniger zeigen, weil dort dein Tageslimit für Wiederholungen gilt. Was
+  heute übrig bleibt, und neue Wörter sind bei den späteren Tagen nicht mitgezählt.
 - **Die letzten 12 Wochen**: ein Kalender der Tage, an denen du gelernt hast; je dunkler ein Tag, desto mehr Antworten.
 
 Jedes Diagramm hat **Als Liste zeigen**, um seine Zahlen als Tabelle zu lesen; Screenreader hören eine Zusammenfassung.
