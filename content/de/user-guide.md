@@ -935,7 +935,7 @@ Die Seite hat sechs Abschnitte: Antworten, Gespräche, Tägliche Wiederholung, E
 Feineinstellungen, die die meisten nie brauchen.
 
 - **Behalten**: der genaue Wert, 80 bis 97 %; der Abschnitt Tägliche Wiederholung bietet ihn in drei Stufen an.
-- **Höchstens Wiederholungen pro Tag**: 50, 100, 200 (voreingestellt), 500 oder **Unbegrenzt**. Mit einer Grenze kommen
+- **Maximale Wiederholungen pro Tag**: 50, 100, 200 (voreingestellt), 500 oder **Unbegrenzt**. Mit einer Grenze kommen
   weitere fällige Wörter am nächsten Tag; mit **Unbegrenzt** kommen alle fälligen Wörter am selben Tag, auch nach Tagen
   ohne Lernen.
 - **Pfeile zurück und vor**: ob die Pfeile auf einer Karte **Seite für Seite** oder **Karte für Karte** blättern; siehe

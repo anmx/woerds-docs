@@ -189,7 +189,7 @@ count, a hidden word leaves the list on the day you hid it, and after **Reset pr
 **Articles** on Today (all packs of the language pair), with **Practise articles** in the library under *Vocabulary*
 (the selected pack), or on a lesson's page (that lesson's nouns), once there are at least five nouns with their
 article. To practise only some nouns, choose them in the library: the small button with the article sign asks just
-the ticked nouns and skips other words.
+the selected nouns and skips other words.
 
 ![Practising articles](../../images/en/27-articles.png)
 
@@ -273,10 +273,10 @@ A dialogue has three stages:
   for the language, the stage is called **Read**, and you tap **Done reading**.
 - **Gaps**: some forms of the lesson are missing. The first time, you pick one of three forms; **Hint** shows verb and
   person. **Another round: type the gaps** then has you type them; an answer missing only an accent counts as right. The
-  verdict is in the line's bubble: it takes the verdict's colour and shows title, answer and your input.
+  verdict is in the line's bubble: it takes the verdict's color and shows title, answer and your input.
 - **Role**: you play one of the two people. The other's last line stands above the task, your line in your language
   below it. **Type** checks your sentence (punctuation, capitals and one typo don't count), **Flip** shows it, and you
-  grade yourself with **Right** or **Wrong**. Once checked, the task takes the verdict's colour and shows it with the
+  grade yourself with **Right** or **Wrong**. Once checked, the task takes the verdict's color and shows it with the
   answer.
 
 Tap a line or use **Explain words**: a sheet lists all its words with their meaning and where they come from. What you
@@ -356,7 +356,7 @@ choice per language pair and starts the next lessons with it:
 - **Tenses** (verbs only): choose which tenses to practise.
 - **Answer**: **Flip** the card and grade yourself, or **Type** the answer (see [Typing the answer](#typing-the-answer)).
   wörds remembers your choice for each language pair.
-- **Ask consolidated cards too** appears when some of the chosen cards are *consolidated*: you have known them for
+- **Include consolidated cards** appears when some of the chosen cards are *consolidated*: you have known them for
   weeks, or marked them **I know this**. A lesson session leaves them out, apart from a few that come up now and then;
   today's review still asks for them when they are due. Turn the switch on to practise all of them this once. How many
   are left out is set in [Settings](#advanced) → **Consolidated cards in lessons**.
@@ -601,7 +601,7 @@ The detailed statistics have three tabs:
 
 - **Learning state**: all cards as one bar of stages, then each pack with its lessons. A pack also says when all its
   new words will have been introduced at your daily limit. Tap a lesson to open its
-  [page](#the-lesson-page) in the library. Under the packs, **Recognising and producing** compares the two
+  [page](#the-lesson-page) in the library. Under the packs, **Recognizing and producing** compares the two
   directions, and **Mistakes when typing** shows what went wrong in typed answers of the last 90 days: wrong, typos,
   accents or articles.
 - **Conjugation** (with verb packs): a grid of tenses and persons. Each cell shows how often that form was right; the
@@ -876,8 +876,8 @@ The page has six sections: Answers, Dialogues, Daily review, Reminder, Words and
 Fine tuning most learners never need.
 
 - **Remember**: the exact retention, 80 to 97 %; the Daily review section offers it in three steps.
-- **Reviews per day at most**: 50, 100, 200 (the default), 500 or **Unlimited**. With a limit, more due words come the
-  next day; with **Unlimited**, all due words come the same day, also after days without studying.
+- **Maximum reviews per day**: 50, 100, 200 (the default), 500 or **Unlimited**. With a limit, due words beyond it come
+  the next day; with **Unlimited**, all due words come the same day, also after days without studying.
 - **Back and forward arrows**: whether the arrows on a card go **one side at a time** or **one card at a time**; see
   [Looking back and correcting](#looking-back-and-correcting).
 - **Consolidated cards in lessons**: whether a lesson session asks consolidated cards **Always**, a **Sample** of a
@@ -894,7 +894,7 @@ of practising articles and numbers. Installed packs and kid mode coins stay. wö
 - **Speech rate** makes the voice slower or faster.
 - **Voices** opens the voices of every language of your packs, see below.
 - **Online speech recognition** appears only once you allowed it for speaking your answers, with the service and
-  **Take back**.
+  **Withdraw**.
 
 **Voices** shows every language of your installed packs, learned and known languages, whichever language pair is
 active: the active pair's languages at the top, the others in alphabetical order. If you learn Italian and Spanish,
