@@ -8,7 +8,7 @@ wörds works offline, needs no account and shows no ads. It comes with Italian f
 120 everyday words); more language packs can be added from a file or from GitHub, and you can make your own,
 also from photos of a word list.
 
-This guide describes wörds 3.10.0. The screenshots show the Ocean color scheme, which wörds starts with after
+This guide describes wörds 3.10.1. The screenshots show the Ocean color scheme, which wörds starts with after
 installing; your app may use other colors.
 
 ## Getting started
@@ -225,8 +225,9 @@ and wörds remembers your choice for next time.
 
 A round has 20 numbers (fewer when the range is smaller). Small and large numbers come mixed, along with numbers that
 are easily confused, such as 13 and 30 or 16 and 60. When listening, the number plays by itself; **Play** repeats it
-and **Slowly** says it more slowly. Type the digits with or without group separators, but without a decimal comma, then
-tap **Check**:
+and **Slowly** says it more slowly. Type the digits, then tap **Check**. You may group thousands with a period
+or a comma (*1.000* or *1,000*). Anywhere else, as in *1.5*, a hint says that only whole numbers are asked for; that does
+not count as a mistake.
 
 - The verdict is in the card itself: it turns green, yellow or red, with an icon and title at the top, then the answer
   and your input struck through. The input field is hidden meanwhile; the keyboard stays open. **Check** and

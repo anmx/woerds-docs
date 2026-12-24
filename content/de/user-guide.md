@@ -8,7 +8,7 @@ wörds funktioniert offline, braucht kein Konto und zeigt keine Werbung. Mitgeli
 Deutschsprachige (Verben A1 und 120 Wörter des Alltags); weitere Sprachpakete lassen sich aus einer Datei oder von
 GitHub hinzufügen, und du kannst eigene erstellen, auch aus Fotos einer Wortliste.
 
-Dieses Handbuch beschreibt wörds 3.10.0. Die Bildschirmfotos zeigen das Farbschema Ozean, mit dem wörds nach der
+Dieses Handbuch beschreibt wörds 3.10.1. Die Bildschirmfotos zeigen das Farbschema Ozean, mit dem wörds nach der
 Installation startet; deine App kann andere Farben haben.
 
 ## Erste Schritte
@@ -241,8 +241,9 @@ Runde, und wörds merkt sich deine Wahl für das nächste Mal.
 
 Eine Runde hat 20 Zahlen (weniger, wenn der Bereich kleiner ist). Kleine und große Zahlen kommen gemischt, dazu Zahlen,
 die man leicht verwechselt, wie 13 und 30 oder 16 und 60. Beim Hören spielt die Zahl von selbst; **Abspielen** wiederholt
-sie, **Langsam** spricht sie langsamer. Tippe die Ziffern ohne Punkte oder mit, aber ohne Komma, und dann auf
-**Prüfen**:
+sie, **Langsam** spricht sie langsamer. Gib die Ziffern ein und tippe dann auf **Prüfen**. Tausender darfst du mit Punkt
+oder Komma trennen (*1.000* oder *1,000*). An anderer Stelle, etwa bei *1,5*, sagt ein Hinweis, dass nur ganze Zahlen
+gefragt sind; das zählt nicht als Fehler.
 
 - Das Ergebnis steht in der Karte selbst: Sie färbt sich grün, gelb oder rot, oben stehen Symbol und Titel, darunter
   die Lösung und deine durchgestrichene Eingabe. Das Eingabefeld ist so lange ausgeblendet, die Tastatur bleibt offen.
